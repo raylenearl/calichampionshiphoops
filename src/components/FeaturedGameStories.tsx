@@ -23,6 +23,7 @@ import sdsVsFreGray3PtImg from '../assets/images/NBA 2K26 2026-10-16 14-45-57.pn
 import sjVsCalSloanVsRodmanImg from '../assets/images/NBA 2K26 2026-10-16 16-48-01-1.png';
 import sjVsAnaCoverImg from '../assets/images/NBA 2K26 for Xbox Series X_S-2026_10_23-05_01_07.png';
 import sdsVsCalNov19Img from '../assets/images/NBA 2K26 2026-11-02 23-29-23.png';
+import gsVsLbNov21Img from '../assets/images/NBA 2K26 for Xbox Series X_S-2026_11_11-07_30_42.png';
 
 interface FeaturedGameStoriesProps {
   onNavigateToNews: (articleId: string) => void;
@@ -94,10 +95,67 @@ const getYouTubeEmbedSrc = (url?: string, embedUrl?: string) => {
 
 const FEATURED_STORIES: GameStory[] = [
   {
+    id: 's4-g31-enterprise-vs-vipers',
+    articleId: 's4-g31-enterprise-cruise-past-vipers-daugherty-barkley-record',
+    badgeTag: '★ S4 REGULAR SEASON • COVER STORY & RECORD ALERT',
+    badgeColor: 'border-amber-500/60 bg-amber-500/20 text-amber-300',
+    title: 'Daugherty and Barkley Dominate as Enterprise Cruise Past Vipers, 69-56',
+    subtitle:
+      'Carlton Daugherty pours in a game-high 28 points while center Cameron Barkley shatters the all-time CCH single-game rebounding record with 18 boards (12 PTS, 6-6 FG, 5 AST, 2 BLK) as Golden State improves to 3-1.',
+    date: 'Nov 21 • Season 4 Regular Season',
+    youtubeUrl: 'https://www.youtube.com/watch?v=Oj0JLaFJIBw',
+    youtubeEmbedUrl: 'https://www.youtube.com/embed/Oj0JLaFJIBw?si=OuDV3NrsAWiIrQPj',
+    image: gsVsLbNov21Img,
+    imageCaption:
+      'Golden State Enterprise center Cameron Barkley (#43) rises high above the rim at Long Beach Arena during his historic 12-point, league-record 18-rebound double-double in the Enterprise’s 69-56 victory over the Vipers.',
+    winner: {
+      id: 'golden-state-enterprise',
+      name: 'Golden State Enterprise',
+      city: 'Golden State',
+      nickname: 'Enterprise',
+      score: 69,
+      record: '3-1 (3rd)',
+      isHome: false,
+    },
+    loser: {
+      id: 'long-beach-vipers',
+      name: 'Long Beach Vipers',
+      city: 'Long Beach',
+      nickname: 'Vipers',
+      score: 56,
+      record: '0-3 (11th)',
+      isHome: true,
+    },
+    quarterScores: [
+      { period: 'Q1', team1: 17, team2: 7 },
+      { period: 'Q2', team1: 14, team2: 18 },
+      { period: 'Q3', team1: 23, team2: 15 },
+      { period: 'Q4', team1: 15, team2: 16 },
+    ],
+    starPlayer: {
+      name: 'Carlton Daugherty & Cameron Barkley',
+      team: 'Golden State Enterprise',
+      statline: 'Daugherty: 28 PTS, 3 STL • Barkley: 12 PTS, 18 REB (CCH Record), 6-6 FG, 5 AST, 2 BLK',
+      highlight:
+        'Daugherty led all scorers with 28 points while Barkley shattered Dorell Kabal’s Season 1 single-game rebounding record (15) by pulling down 18 rebounds on perfect 6-of-6 shooting.',
+    },
+    keyStats: [
+      { label: 'Cameron Barkley Record', value: '18 REB, 12 PTS', desc: 'Breaks CCH single-game record (15 REB by Dorell Kabal, S1); 6-6 FG, 5 AST, 2 BLK' },
+      { label: 'Carlton Daugherty (POTG)', value: '28 PTS, 3 STL', desc: '10-21 FG, 5-6 FT in a dominant two-way clinic' },
+      { label: 'Points in Paint', value: '38 - 22 GSE', desc: 'Enterprise dominated the interior (+16) and shot 51% FG (26/51)' },
+      { label: 'Free Throw Efficiency', value: '87% (13/15) GSE', desc: 'Enterprise capitalized at the line while holding LB to 3/6 FT (50%)' },
+    ],
+    quote: {
+      speaker: 'Cameron Barkley',
+      role: 'Center • Golden State Enterprise (New CCH Single-Game Record: 18 Rebounds)',
+      text: 'Breaking a record held by a legend like Dorell Kabal is a huge honor. My mindset tonight was simple: own the paint, clean every defensive board, and trigger our break for Carlton and the wings.',
+    },
+  },
+  {
     id: 's4-strykers-unbeaten-leaders-roster-update',
     articleId: 's4-strykers-unbeaten-leaders-roster-update',
-    badgeTag: '★ S4 REGULAR SEASON • COVER STORY',
-    badgeColor: 'border-amber-500/60 bg-amber-500/20 text-amber-300',
+    badgeTag: '★ S4 REGULAR SEASON • NOV 19',
+    badgeColor: 'border-orange-500/60 bg-orange-500/20 text-orange-300',
     title: 'Season 4 Update: Strykers Remain Unbeaten, League Leaders Emerge, and Roster Shakeups',
     subtitle:
       'The San Diego Strykers stay perfect at 6-0 behind suffocating perimeter defense in a 65-52 win over California, while Season 4 leaderboards take shape and front offices execute key signings and waivers.',

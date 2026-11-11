@@ -21,6 +21,7 @@ import sdsVsFreGray3PtImg from '../assets/images/NBA 2K26 2026-10-16 14-45-57.pn
 import sjVsCalSloanVsRodmanImg from '../assets/images/NBA 2K26 2026-10-16 16-48-01-1.png';
 import sjVsAnaCoverImg from '../assets/images/NBA 2K26 for Xbox Series X_S-2026_10_23-05_01_07.png';
 import sdsVsCalNov19Img from '../assets/images/NBA 2K26 2026-11-02 23-29-23.png';
+import gsVsLbNov21Img from '../assets/images/NBA 2K26 for Xbox Series X_S-2026_11_11-07_30_42.png';
 import sdReboundS4Img from '../assets/images/SD_Rebound_S4.png';
 import hintonVsJmjS4Img from '../assets/images/Hinton_vs_JMJs4.png';
 import aMaraiS4_1Img from '../assets/images/AMaraiS4_1.png';
@@ -128,13 +129,81 @@ export interface CCHNewsArticle {
 
 export const CCH_NEWS_ARTICLES: CCHNewsArticle[] = [
   {
+    id: 's4-g31-enterprise-cruise-past-vipers-daugherty-barkley-record',
+    title: 'Daugherty and Barkley Dominate as Enterprise Cruise Past Vipers, 69-56',
+    subtitle: 'Carlton Daugherty erupts for a game-high 28 points while center Cameron Barkley shatters the all-time CCH single-game rebounding record with 18 boards (12 PTS, 6-6 FG, 5 AST, 2 BLK) as Golden State improves to 3-1.',
+    date: 'Season 4 Recap • Nov 21',
+    season: 4,
+    category: 'recap',
+    featured: true,
+    author: 'CCH Game Recap Desk • Long Beach Beat',
+    readTime: '4 min read',
+    imageUrl: gsVsLbNov21Img,
+    imageCaption: 'Golden State Enterprise center Cameron Barkley (#43) rises high above the rim at Long Beach Arena during his historic 12-point, league-record 18-rebound double-double in the Enterprise’s 69-56 victory over the Vipers.',
+    youtubeUrl: 'https://www.youtube.com/embed/Oj0JLaFJIBw?si=OuDV3NrsAWiIrQPj',
+    teams: {
+      team1: 'Golden State Enterprise',
+      team1Id: 'golden-state-enterprise',
+      score1: 69,
+      team2: 'Long Beach Vipers',
+      team2Id: 'long-beach-vipers',
+      score2: 56,
+    },
+    quarterScores: [
+      { period: 'Q1', team1: 17, team2: 7 },
+      { period: 'Q2', team1: 14, team2: 18 },
+      { period: 'Q3', team1: 23, team2: 15 },
+      { period: 'Q4', team1: 15, team2: 16 },
+    ],
+    headlineQuote: 'While Carlton Daugherty powered the offense with a game-high 28 points, center Cameron Barkley made league history with 12 points (6-6 FG) and a league-record 18 rebounds, shattering Dorell Kabal’s Season 1 mark of 15.',
+    contentParagraphs: [
+      'Long Beach, CA – The Golden State Enterprise (3-1) made a statement on the road, defeating the Long Beach Vipers (0-3) 69-56 behind a massive scoring night from Carlton Daugherty and a historic rebounding performance from Cameron Barkley.',
+      'HOW THE GAME WAS WON:\nThe Enterprise came out of the gates on fire, completely stifling the Vipers\' offense in the first quarter. Golden State jumped out to a commanding 17-7 lead after the first 12 minutes and never looked back. While Long Beach\'s bench kept them within striking distance in the second quarter, the Enterprise put the game out of reach with a dominant 23-point third quarter, extending their lead to as many as 17 points.',
+      'PLAYER OF THE GAME: CARLTON DAUGHERTY\nDaugherty was the engine for the Enterprise offense, pouring in a game-high 28 points on 10-of-21 shooting from the field. He was aggressive getting to the rim and the free-throw line, knocking down 5-of-6 from the charity stripe, while also adding 3 steals on the defensive end.',
+      'HISTORIC NIGHT ON THE GLASS:\nWhile Daugherty handled the scoring, center Cameron Barkley made league history. Barkley recorded a massive double-double with 12 points and a league-record 18 rebounds. He shot a perfect 6-of-6 from the field and added 5 assists and 2 blocks.\n\nBarkley\'s 18 boards shatter the previous CCH single-game league record of 15, which was set by Dorell Kabal of the Sacramento Stallions against San Jose back on November 5th in Season 1.',
+      'VIPERS STRUGGLE TO FIND RHYTHM:\nThe Vipers were led by Rickey Dunleavy, who provided a spark off the bench with 14 points (6-of-9 FG, 2-of-4 3PT). Ronald Brady also chipped in 11 points in just 14 minutes of play. Long Beach\'s bench actually outscored the Enterprise bench 23-6, but it wasn\'t enough to overcome the starters\' deficit. Star player Maxwell Mayo had a nightmare outing, scoring just 1 point on 0-of-9 shooting from the field.',
+      'TEAM STATISTICS BREAKDOWN:\n• Field Goal Percentage: Enterprise shot a highly efficient 51% (26/51) compared to the Vipers\' 41% (23/56).\n• Points in the Paint: Enterprise dominated inside, outscoring Long Beach 38-22.\n• Free Throws: The Enterprise capitalized at the line, hitting 13-of-15 (87%), while the Vipers struggled at 3-of-6 (50%).\n• Rebounding: Golden State controlled the glass, pulling down 35 total rebounds (28 defensive) to Long Beach\'s 28.',
+      'AROUND THE LEAGUE: TRANSACTIONS & NOTES:\n• Renegades Bolster Frontcourt: The Oakland Renegades have signed Center Shaun Perry (6\'11", Connors State College) to a 1-year, $1.45M contract.\n• Enterprise Transactions: The Enterprise have waived C Damian Brady and signed SF Tommy Clayton to a 1-year deal.\n• Injury Report: Golden State\'s Ralph Gilyard is listed as doubtful with a sore back (a few days).'
+    ],
+    quotes: [
+      {
+        speaker: 'Cameron Barkley',
+        title: 'Center • Golden State Enterprise (New CCH Single-Game Record: 18 Rebounds)',
+        quote: 'Breaking a record held by a legend like Dorell Kabal is a huge honor. My mindset tonight was simple: own the paint, clean every defensive board, and trigger our break for Carlton and the wings. Shooting 6-of-6 and grabbing 18 rebounds in a road win feels incredible.'
+      },
+      {
+        speaker: 'Carlton Daugherty',
+        title: 'Small Forward • Golden State Enterprise (Player of the Game • 28 PTS, 3 STL)',
+        quote: 'When Cam is controlling the glass like that and dishing out 5 assists from the post, it makes the game so much easier for everyone on the perimeter. Jumping out 17-7 in the first quarter set the tone for the entire night.'
+      },
+      {
+        speaker: 'Wyatt Zimmerman',
+        title: 'Head Coach • Golden State Enterprise (3-1 Record)',
+        quote: 'To shoot 51 percent on the road, outscore them 38-22 in the paint, and witness Cameron shatter the all-time rebounding record with 18 boards shows what this group is capable of when we play connected basketball.'
+      }
+    ],
+    playerStats: [
+      { player: 'Carlton Daugherty', team: 'Golden State Enterprise', stat: '28 PTS, 3 STL (10-21 FG, 5-6 FT) • Player of the Game' },
+      { player: 'Cameron Barkley', team: 'Golden State Enterprise', stat: '12 PTS, 18 REB (NEW CCH RECORD), 5 AST, 2 BLK (6-6 FG, 100%)' },
+      { player: 'Rickey Dunleavy', team: 'Long Beach Vipers', stat: '14 PTS off the bench (6-9 FG, 2-4 3PT)' },
+      { player: 'Ronald Brady', team: 'Long Beach Vipers', stat: '11 PTS in 14 MIN' },
+      { player: 'Maxwell Mayo', team: 'Long Beach Vipers', stat: '1 PT (0-9 FG)' },
+      { player: 'Field Goal %', team: 'Team Comparison', stat: 'Enterprise 51% (26/51) • Vipers 41% (23/56)' },
+      { player: 'Points in Paint', team: 'Team Comparison', stat: 'Enterprise 38 • Vipers 22 (+16 GSE)' },
+      { player: 'Free Throws', team: 'Team Comparison', stat: 'Enterprise 13/15 (87%) • Vipers 3/6 (50%)' },
+      { player: 'Total Rebounds', team: 'Team Comparison', stat: 'Enterprise 35 (28 DR / 7 OR) • Vipers 28' },
+      { player: 'Bench Points', team: 'Team Comparison', stat: 'Vipers 23 • Enterprise 6 (+17 LB)' },
+      { player: 'Biggest Lead', team: 'Team Comparison', stat: 'Enterprise 17 (17-7 Q1 & 23-PT Q3 surge)' }
+    ]
+  },
+  {
     id: 's4-strykers-unbeaten-leaders-roster-update',
     title: 'Season 4 Update: Strykers Remain Unbeaten, League Leaders Emerge, and Roster Shakeups',
     subtitle: 'The race for the Cali Championship Hoops (CCH) title is heating up as teams approach the quarter-mark of Season 4. The San Diego Strykers continue to dominate the standings, while front offices across the league are making strategic roster moves to bolster their depth.',
     date: 'Season 4 Update • Nov 19',
     season: 4,
     category: 'recap',
-    featured: true,
+    featured: false,
     author: 'CCH League Media Desk • State of the League',
     readTime: '4 min read',
     imageUrl: sdsVsCalNov19Img,

@@ -69,14 +69,14 @@ export const SINGLE_GAME_INDIVIDUAL: SingleGameRecord[] = [
   },
   {
     category: 'Most Rebounds',
-    player: 'Dorell Kabal',
-    team: 'Sacramento Stallions',
-    teamId: 'sacramento-stallions',
-    stat: '15',
-    opponent: 'vs SJ',
-    date: '11/5',
-    season: 'Season 1',
-    previousRecord: 'Inaugural Season Benchmark',
+    player: 'Cameron Barkley',
+    team: 'Golden State Enterprise',
+    teamId: 'golden-state-enterprise',
+    stat: '18',
+    opponent: '@ LB',
+    date: '11/21',
+    season: 'Season 4',
+    previousRecord: 'Dorell Kabal (15 REB, Season 1 vs SJ on 11/5)',
   },
   {
     category: 'Most Assists',
@@ -498,6 +498,12 @@ export const REGULAR_SEASON_CAREER_TOTALS: CareerTotalRecord[] = [
 
 // Legacy exports preserved for backwards compatibility
 export const RECORD_BREAKERS: RecordBreaker[] = [
+  {
+    brokenRecord: 'Single‑Game Rebounds',
+    oldMark: 'Dorell Kabal (15 vs SJ on 11/5, S1)',
+    newMark: 'Cameron Barkley (18 @ LB on 11/21)',
+    season: 'Season 4',
+  },
   {
     brokenRecord: 'Single‑Game 3‑Pointers Made',
     oldMark: 'Kirk Tinsley (9 vs SF, S3) / Jack McMichael Jr. (8 vs SJ, S1)',

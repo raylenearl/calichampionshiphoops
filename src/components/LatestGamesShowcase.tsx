@@ -39,6 +39,7 @@ import sdsVsFreGray3PtImg from '../assets/images/NBA 2K26 2026-10-16 14-45-57.pn
 import sjVsCalSloanVsRodmanImg from '../assets/images/NBA 2K26 2026-10-16 16-48-01-1.png';
 import sjVsAnaCoverImg from '../assets/images/NBA 2K26 for Xbox Series X_S-2026_10_23-05_01_07.png';
 import sdsVsCalNov19Img from '../assets/images/NBA 2K26 2026-11-02 23-29-23.png';
+import gsVsLbNov21Img from '../assets/images/NBA 2K26 for Xbox Series X_S-2026_11_11-07_30_42.png';
 import hintonVsJmjS4Img from '../assets/images/Hinton_vs_JMJs4.png';
 import rjRush1Img from '../assets/images/RJRush1.png';
 import cDaughertyVsSdImg from '../assets/images/CDaugherty_vs_SD.png';
@@ -89,6 +90,60 @@ interface GameHighlight {
 }
 
 const HIGHLIGHT_GAMES: GameHighlight[] = [
+  {
+    id: 'game-32',
+    articleId: 's4-g31-enterprise-cruise-past-vipers-daugherty-barkley-record',
+    date: 'Nov 21 • Season 4',
+    youtubeUrl: 'https://www.youtube.com/watch?v=Oj0JLaFJIBw',
+    headline: 'Golden State Enterprise 69, Long Beach Vipers 56',
+    subheadline: 'Daugherty Pours in 28 PTS; Cameron Barkley Shatters CCH Record With 18 Rebounds (12 PTS, 6-6 FG)',
+    narrative:
+      'The Golden State Enterprise (3-1) rolled to a 69-56 road win over the Long Beach Vipers (0-3) behind a game-high 28 points and 3 steals from #1 pick Carlton Daugherty (10-21 FG, 5-6 FT) and a historic performance on the glass from Cameron Barkley. Barkley posted 12 points on 6-of-6 shooting, 5 assists, 2 blocks, and a league-record 18 rebounds, shattering Dorell Kabal’s Season 1 record of 15. Golden State jumped ahead 17-7 in Q1 and outscored Long Beach 38-22 in the paint.',
+    winner: {
+      id: 'golden-state-enterprise',
+      name: 'Golden State Enterprise',
+      score: 69,
+      record: '3-1 (3rd)',
+      isHome: false,
+    },
+    loser: {
+      id: 'long-beach-vipers',
+      name: 'Long Beach Vipers',
+      score: 56,
+      record: '0-3 (11th)',
+      isHome: true,
+    },
+    quarters: [
+      { period: 'Q1', team1: 17, team2: 7 },
+      { period: 'Q2', team1: 14, team2: 18 },
+      { period: 'Q3', team1: 23, team2: 15 },
+      { period: 'Q4', team1: 15, team2: 16 },
+    ],
+    starPlayer: {
+      name: 'Carlton Daugherty',
+      number: '#28',
+      team: 'Golden State Enterprise',
+      position: 'SF',
+      statline: '28 PTS (10-21 FG, 5-6 FT) • 3 STL • POTG | Barkley: 12 PTS, 18 REB (Record)',
+      highlightPill: 'POTG 28 PTS • Barkley 18 REB League Record',
+      image: gsVsLbNov21Img,
+    },
+    keyStats: [
+      { label: 'Cameron Barkley (GSE)', value: '18 REB, 12 PTS', desc: 'New all-time CCH single-game rebounding record (6-6 FG, 5 AST, 2 BLK)' },
+      { label: 'Carlton Daugherty (GSE)', value: '28 PTS, 3 STL', desc: '10-21 FG, 5-6 FT as Player of the Game' },
+      { label: 'Points in Paint', value: '38 - 22 GSE', desc: 'Enterprise dominated inside and shot 51% FG (26/51)' },
+      { label: 'Free Throws', value: '13/15 (87%) GSE', desc: 'Enterprise converted 87% FT compared to Vipers 3/6 (50%)' },
+    ],
+    secondaryPerformers: [
+      { name: 'Cameron Barkley', team: 'GSE', stat: '12 PTS, 18 REB (CCH Record), 5 AST, 2 BLK (6-6 FG)' },
+      { name: 'Rickey Dunleavy', team: 'LB', stat: '14 PTS off bench (6-9 FG, 2-4 3PT)' },
+      { name: 'Ronald Brady', team: 'LB', stat: '11 PTS in 14 MIN' },
+      { name: 'Maxwell Mayo', team: 'LB', stat: '1 PT (0-9 FG)' },
+    ],
+    badgeColor: 'from-amber-600 to-slate-900',
+    tagIcon: 'sparkles',
+    tagText: 'New CCH Record: Barkley 18 REB',
+  },
   {
     id: 'game-31',
     articleId: 's4-strykers-unbeaten-leaders-roster-update',

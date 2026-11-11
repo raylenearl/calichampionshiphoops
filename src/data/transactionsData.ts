@@ -793,4 +793,14 @@ export const TRANSACTIONS_DATA: Transaction[] = [
     impact: 'Adds a high-caliber 82 OVR wing scorer and defender to complement rookie sensation Carlton Daugherty.',
     highlight: true,
   },
+  {
+    id: 's4-signing-perry',
+    season: 4,
+    date: '11/21/2029',
+    type: 'signing',
+    title: 'Oakland Renegades Sign Center Shaun Perry',
+    teams: [{ id: 'oakland-renegades', name: 'Oakland Renegades' }],
+    description: 'The Oakland Renegades have bolstered their frontcourt by signing center Shaun Perry (6\'11", Connors State College) to a 1-year, $1.45 million contract.',
+    impact: 'Provides interior size and rim-protecting depth behind starting center Joshua Bowen for the undefeated Renegades.',
+  },
 ];
