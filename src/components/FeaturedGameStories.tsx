@@ -24,6 +24,8 @@ import sjVsCalSloanVsRodmanImg from '../assets/images/NBA 2K26 2026-10-16 16-48-
 import sjVsAnaCoverImg from '../assets/images/NBA 2K26 for Xbox Series X_S-2026_10_23-05_01_07.png';
 import sdsVsCalNov19Img from '../assets/images/NBA 2K26 2026-11-02 23-29-23.png';
 import gsVsLbNov21Img from '../assets/images/NBA 2K26 for Xbox Series X_S-2026_11_11-07_30_42.png';
+import oaklandVsSfNov22Img from '../assets/images/NBA 2K26 for Xbox Series X_S-2026_11_16-03_08_50.png';
+import laVsSacNov22Img from '../assets/images/NBA 2K26 for Xbox Series X_S-2026_11_16-02_12_56.png';
 
 interface FeaturedGameStoriesProps {
   onNavigateToNews: (articleId: string) => void;
@@ -95,60 +97,117 @@ const getYouTubeEmbedSrc = (url?: string, embedUrl?: string) => {
 
 const FEATURED_STORIES: GameStory[] = [
   {
-    id: 's4-g31-enterprise-vs-vipers',
-    articleId: 's4-g31-enterprise-cruise-past-vipers-daugherty-barkley-record',
-    badgeTag: '★ S4 REGULAR SEASON • COVER STORY & RECORD ALERT',
+    id: 's4-g32-renegades-vs-knights',
+    articleId: 's4-g32-renegades-steamroll-knights-reece',
+    badgeTag: '★ S4 REGULAR SEASON • COVER STORY',
     badgeColor: 'border-amber-500/60 bg-amber-500/20 text-amber-300',
-    title: 'Daugherty and Barkley Dominate as Enterprise Cruise Past Vipers, 69-56',
+    title: 'Renegades Stay Perfect at 7-0, Steamroll Knights 76-51 Behind Alonzo Reece’s 21 Points',
     subtitle:
-      'Carlton Daugherty pours in a game-high 28 points while center Cameron Barkley shatters the all-time CCH single-game rebounding record with 18 boards (12 PTS, 6-6 FG, 5 AST, 2 BLK) as Golden State improves to 3-1.',
-    date: 'Nov 21 • Season 4 Regular Season',
-    youtubeUrl: 'https://www.youtube.com/watch?v=Oj0JLaFJIBw',
-    youtubeEmbedUrl: 'https://www.youtube.com/embed/Oj0JLaFJIBw?si=OuDV3NrsAWiIrQPj',
-    image: gsVsLbNov21Img,
+      'Alonzo Reece leads all scorers with 21 points (4-6 3PT) as the Oakland Renegades put on a passing clinic with 26 assists to overwhelm the winless San Francisco Knights.',
+    date: 'Nov 22 • Season 4 Regular Season',
+    youtubeUrl: 'https://www.youtube.com/watch?v=6XsM3vQ8sjU',
+    youtubeEmbedUrl: 'https://www.youtube.com/embed/6XsM3vQ8sjU?si=js5WgQDu_gL65ZRq',
+    image: oaklandVsSfNov22Img,
     imageCaption:
-      'Golden State Enterprise center Cameron Barkley (#43) rises high above the rim at Long Beach Arena during his historic 12-point, league-record 18-rebound double-double in the Enterprise’s 69-56 victory over the Vipers.',
+      'Oakland Renegades guard Alonzo Reece (#22) orchestrates the offense on his way to a game-high 21 points (4-6 3PT) in the Renegades’ dominant 76-51 road victory over the San Francisco Knights to improve to 7-0.',
     winner: {
-      id: 'golden-state-enterprise',
-      name: 'Golden State Enterprise',
-      city: 'Golden State',
-      nickname: 'Enterprise',
-      score: 69,
-      record: '3-1 (3rd)',
+      id: 'oakland-renegades',
+      name: 'Oakland Renegades',
+      city: 'Oakland',
+      nickname: 'Renegades',
+      score: 76,
+      record: '7-0 (1st)',
       isHome: false,
     },
     loser: {
-      id: 'long-beach-vipers',
-      name: 'Long Beach Vipers',
-      city: 'Long Beach',
-      nickname: 'Vipers',
-      score: 56,
-      record: '0-3 (11th)',
+      id: 'san-francisco-knights',
+      name: 'San Francisco Knights',
+      city: 'San Francisco',
+      nickname: 'Knights',
+      score: 51,
+      record: '0-8 (12th)',
       isHome: true,
     },
     quarterScores: [
-      { period: 'Q1', team1: 17, team2: 7 },
-      { period: 'Q2', team1: 14, team2: 18 },
-      { period: 'Q3', team1: 23, team2: 15 },
-      { period: 'Q4', team1: 15, team2: 16 },
+      { period: 'Q1', team1: 18, team2: 12 },
+      { period: 'Q2', team1: 16, team2: 13 },
+      { period: 'Q3', team1: 18, team2: 14 },
+      { period: 'Q4', team1: 24, team2: 12 },
     ],
     starPlayer: {
-      name: 'Carlton Daugherty & Cameron Barkley',
-      team: 'Golden State Enterprise',
-      statline: 'Daugherty: 28 PTS, 3 STL • Barkley: 12 PTS, 18 REB (CCH Record), 6-6 FG, 5 AST, 2 BLK',
+      name: 'Alonzo Reece',
+      team: 'Oakland Renegades',
+      statline: '21 PTS (4-6 3PT) • Game-High Scorer',
       highlight:
-        'Daugherty led all scorers with 28 points while Barkley shattered Dorell Kabal’s Season 1 single-game rebounding record (15) by pulling down 18 rebounds on perfect 6-of-6 shooting.',
+        'Led all scorers with 21 points on efficient shooting, anchoring a 26-assist team performance as Oakland improved to 7-0.',
     },
     keyStats: [
-      { label: 'Cameron Barkley Record', value: '18 REB, 12 PTS', desc: 'Breaks CCH single-game record (15 REB by Dorell Kabal, S1); 6-6 FG, 5 AST, 2 BLK' },
-      { label: 'Carlton Daugherty (POTG)', value: '28 PTS, 3 STL', desc: '10-21 FG, 5-6 FT in a dominant two-way clinic' },
-      { label: 'Points in Paint', value: '38 - 22 GSE', desc: 'Enterprise dominated the interior (+16) and shot 51% FG (26/51)' },
-      { label: 'Free Throw Efficiency', value: '87% (13/15) GSE', desc: 'Enterprise capitalized at the line while holding LB to 3/6 FT (50%)' },
+      { label: 'Alonzo Reece (OAK)', value: '21 PTS, 4-6 3PT', desc: 'Game-high scorer leading undefeated Renegades' },
+      { label: 'Team Passing', value: '26 AST vs 15 SF', desc: 'Brilliant ball movement and 51% team FG shooting' },
+      { label: 'Fourth Quarter Surge', value: '24 - 12 OAK', desc: 'Renegades put the game completely out of reach late' },
+      { label: 'Erik Higgins (SF)', value: '15 PTS, 5 REB', desc: 'Lone bright spot for Knights with 5-10 FG and 2 BLK' },
     ],
     quote: {
-      speaker: 'Cameron Barkley',
-      role: 'Center • Golden State Enterprise (New CCH Single-Game Record: 18 Rebounds)',
-      text: 'Breaking a record held by a legend like Dorell Kabal is a huge honor. My mindset tonight was simple: own the paint, clean every defensive board, and trigger our break for Carlton and the wings.',
+      speaker: 'Alonzo Reece',
+      role: 'Guard • Oakland Renegades (7-0 Record)',
+      text: 'Moving the ball is what our offense is built on. When we rack up 26 assists and get stops on the defensive end, everyone gets involved.',
+    },
+  },
+  {
+    id: 's4-g33-dynamics-vs-stallions',
+    articleId: 's4-g33-dynamics-rout-stallions-mcmichael',
+    badgeTag: '★ S4 REGULAR SEASON • NOV 22',
+    badgeColor: 'border-blue-500/60 bg-blue-500/20 text-blue-300',
+    title: 'Jack McMichael Jr. Erupts for 29 Points as Dynamics Rout Stallions 66-44',
+    subtitle:
+      'Jack McMichael Jr. drops a masterclass with 29 points (7-9 3PT) and Mo Alexander records a 14-point, 15-rebound double-double as the Los Angeles Dynamics improve to 6-2.',
+    date: 'Nov 22 • Season 4 Regular Season',
+    youtubeUrl: 'https://www.youtube.com/watch?v=RHWbArNkbvg',
+    youtubeEmbedUrl: 'https://www.youtube.com/embed/RHWbArNkbvg?si=nn35NoH_4DP_ytSS',
+    image: laVsSacNov22Img,
+    imageCaption:
+      'Los Angeles Dynamics star guard Jack McMichael Jr. (#14) fires from downtown during his blistering 29-point performance (7-9 3PT) in the Dynamics’ dominant 66-44 victory over the Sacramento Stallions.',
+    winner: {
+      id: 'los-angeles-dynamics',
+      name: 'Los Angeles Dynamics',
+      city: 'Los Angeles',
+      nickname: 'Dynamics',
+      score: 66,
+      record: '6-2 (3rd)',
+      isHome: true,
+    },
+    loser: {
+      id: 'sacramento-stallions',
+      name: 'Sacramento Stallions',
+      city: 'Sacramento',
+      nickname: 'Stallions',
+      score: 44,
+      record: '1-6 (10th)',
+      isHome: false,
+    },
+    quarterScores: [
+      { period: 'Q1', team1: 15, team2: 10 },
+      { period: 'Q2', team1: 18, team2: 11 },
+      { period: 'Q3', team1: 19, team2: 12 },
+      { period: 'Q4', team1: 14, team2: 11 },
+    ],
+    starPlayer: {
+      name: 'Jack McMichael Jr. & Mo Alexander',
+      team: 'Los Angeles Dynamics',
+      statline: 'McMichael Jr.: 29 PTS, 7-9 3PT • Alexander: 14 PTS, 15 REB, 5 AST, 3 STL, 2 BLK',
+      highlight:
+        'McMichael Jr. scorched the nets with 7-of-9 from deep for 29 points while Mo Alexander dominated with a 14-point, 15-rebound double-double.',
+    },
+    keyStats: [
+      { label: 'Jack McMichael Jr. (LA)', value: '29 PTS, 7-9 3PT', desc: '10-16 FG shooting masterclass from guard' },
+      { label: 'Mo Alexander (LA)', value: '14 PTS, 15 REB', desc: 'Monster double-double with 5 AST, 3 STL, 2 BLK' },
+      { label: 'Three-Point Shooting', value: '56% - 10% LA', desc: 'Dynamics shot 9/16 3PT while holding SAC to 2/20' },
+      { label: 'Adrian Pognotti (SAC)', value: '14 PTS, 7 REB', desc: 'Led Stallions with 4 steals and a block' },
+    ],
+    quote: {
+      speaker: 'Jack McMichael Jr.',
+      role: 'Guard • Los Angeles Dynamics (29 PTS, 7-9 3PT)',
+      text: 'My teammates found me in rhythm all night. When Mo is controlling the glass like that and giving us second-chance opportunities, it opens up everything on the perimeter.',
     },
   },
   {

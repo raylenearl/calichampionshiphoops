@@ -40,6 +40,8 @@ import sjVsCalSloanVsRodmanImg from '../assets/images/NBA 2K26 2026-10-16 16-48-
 import sjVsAnaCoverImg from '../assets/images/NBA 2K26 for Xbox Series X_S-2026_10_23-05_01_07.png';
 import sdsVsCalNov19Img from '../assets/images/NBA 2K26 2026-11-02 23-29-23.png';
 import gsVsLbNov21Img from '../assets/images/NBA 2K26 for Xbox Series X_S-2026_11_11-07_30_42.png';
+import oaklandVsSfNov22Img from '../assets/images/NBA 2K26 for Xbox Series X_S-2026_11_16-03_08_50.png';
+import laVsSacNov22Img from '../assets/images/NBA 2K26 for Xbox Series X_S-2026_11_16-02_12_56.png';
 import hintonVsJmjS4Img from '../assets/images/Hinton_vs_JMJs4.png';
 import rjRush1Img from '../assets/images/RJRush1.png';
 import cDaughertyVsSdImg from '../assets/images/CDaugherty_vs_SD.png';
@@ -91,12 +93,118 @@ interface GameHighlight {
 
 const HIGHLIGHT_GAMES: GameHighlight[] = [
   {
+    id: 'game-34',
+    articleId: 's4-g32-renegades-steamroll-knights-reece',
+    date: 'Nov 22 • Season 4',
+    youtubeUrl: 'https://www.youtube.com/watch?v=6XsM3vQ8sjU',
+    headline: 'Oakland Renegades 76, San Francisco Knights 51',
+    subheadline: 'Renegades Improve to 7-0 Behind Alonzo Reece’s 21 PTS & 26 Team Assists',
+    narrative:
+      'The Oakland Renegades (7-0) continue to look like the team to beat, steamrolling the winless San Francisco Knights (0-8) on the road 76-51. Oakland was in control from the tip, putting the game completely out of reach with a 24-12 fourth-quarter surge. The Renegades shot 51% from the field, dominated the paint (34-18), and racked up 26 assists. Alonzo Reece led all scorers with 21 points (4-6 3PT), while Erik Higgins paced the Knights with 15 points and 5 rebounds.',
+    winner: {
+      id: 'oakland-renegades',
+      name: 'Oakland Renegades',
+      score: 76,
+      record: '7-0 (1st)',
+      isHome: false,
+    },
+    loser: {
+      id: 'san-francisco-knights',
+      name: 'San Francisco Knights',
+      score: 51,
+      record: '0-8 (12th)',
+      isHome: true,
+    },
+    quarters: [
+      { period: 'Q1', team1: 18, team2: 12 },
+      { period: 'Q2', team1: 16, team2: 13 },
+      { period: 'Q3', team1: 18, team2: 14 },
+      { period: 'Q4', team1: 24, team2: 12 },
+    ],
+    starPlayer: {
+      name: 'Alonzo Reece',
+      number: '#22',
+      team: 'Oakland Renegades',
+      position: 'SG',
+      statline: '21 PTS (4-6 3PT) • Game-High Scorer',
+      highlightPill: 'Game-High 21 PTS • 7-0 Renegades',
+      image: oaklandVsSfNov22Img,
+    },
+    keyStats: [
+      { label: 'Alonzo Reece (OAK)', value: '21 PTS, 4-6 3PT', desc: 'Led all scorers in efficient road victory' },
+      { label: 'Team Ball Movement', value: '26 AST vs 15 SF', desc: 'Renegades racked up 26 team assists on 31 made field goals' },
+      { label: 'Points in Paint', value: '34 - 18 OAK', desc: 'Oakland dominated interior scoring (+16)' },
+      { label: 'Erik Higgins (SF)', value: '15 PTS, 5 REB', desc: 'Lone bright spot for Knights with 2 blocks' },
+    ],
+    secondaryPerformers: [
+      { name: 'Erik Higgins', team: 'SF', stat: '15 PTS, 5 REB, 2 BLK (5-10 FG, 5-5 FT)' },
+      { name: 'Ed Burks', team: 'SF', stat: '10 PTS, 6 REB, 3 AST (3-8 FG, 2-5 3PT)' },
+      { name: 'Marion Payton', team: 'SF', stat: '7 PTS, 3 REB (3-7 FG)' },
+    ],
+    badgeColor: 'from-amber-600 to-slate-900',
+    tagIcon: 'flame',
+    tagText: 'Renegades Move to 7-0',
+  },
+  {
+    id: 'game-33',
+    articleId: 's4-g33-dynamics-rout-stallions-mcmichael',
+    date: 'Nov 22 • Season 4',
+    youtubeUrl: 'https://www.youtube.com/watch?v=RHWbArNkbvg',
+    headline: 'Los Angeles Dynamics 66, Sacramento Stallions 44',
+    subheadline: 'Jack McMichael Jr. Erupts for 29 PTS (7-9 3PT); Mo Alexander Posts 14 PTS & 15 REB Double-Double',
+    narrative:
+      'The Los Angeles Dynamics (6-2) secured a massive home victory, dismantling the Sacramento Stallions (1-6) 66-44 behind a shooting clinic. Jack McMichael Jr. dropped a game-high 29 points on 10-of-16 shooting, including a scorching 7-of-9 from beyond the arc. Mo Alexander dominated with a 14-point, 15-rebound double-double, adding 5 assists, 3 steals, and 2 blocks. Sacramento struggled mightily, shooting just 25% from the field and 10% from three.',
+    winner: {
+      id: 'los-angeles-dynamics',
+      name: 'Los Angeles Dynamics',
+      score: 66,
+      record: '6-2 (3rd)',
+      isHome: true,
+    },
+    loser: {
+      id: 'sacramento-stallions',
+      name: 'Sacramento Stallions',
+      score: 44,
+      record: '1-6 (10th)',
+      isHome: false,
+    },
+    quarters: [
+      { period: 'Q1', team1: 15, team2: 10 },
+      { period: 'Q2', team1: 18, team2: 11 },
+      { period: 'Q3', team1: 19, team2: 12 },
+      { period: 'Q4', team1: 14, team2: 11 },
+    ],
+    starPlayer: {
+      name: 'Jack McMichael Jr.',
+      number: '#14',
+      team: 'Los Angeles Dynamics',
+      position: 'PG',
+      statline: '29 PTS • 7-9 3PT • 10-16 FG | Alexander: 14 PTS, 15 REB',
+      highlightPill: '29 PTS • 7-9 3PT Masterclass',
+      image: laVsSacNov22Img,
+    },
+    keyStats: [
+      { label: 'Jack McMichael Jr. (LA)', value: '29 PTS, 7-9 3PT', desc: 'Scorched nets with 78% 3PT shooting' },
+      { label: 'Mo Alexander (LA)', value: '14 PTS, 15 REB', desc: 'Monster double-double with 5 AST, 3 STL, 2 BLK' },
+      { label: 'Three-Point Shooting', value: '56% - 10% LA', desc: 'Dynamics shot 9/16 from deep while holding SAC to 2/20' },
+      { label: 'Adrian Pognotti (SAC)', value: '14 PTS, 7 REB', desc: 'Led Stallions with 4 steals and a block' },
+    ],
+    secondaryPerformers: [
+      { name: 'Mo Alexander', team: 'LA', stat: '14 PTS, 15 REB, 5 AST, 3 STL, 2 BLK (7-9 FG)' },
+      { name: 'Adrian Pognotti', team: 'SAC', stat: '14 PTS, 7 REB, 4 STL, 1 BLK (5-11 FG)' },
+      { name: 'Erik Reynolds', team: 'SAC', stat: '11 PTS, 3 REB, 1 STL (4-11 FG)' },
+    ],
+    badgeColor: 'from-amber-600 to-slate-900',
+    tagIcon: 'zap',
+    tagText: 'McMichael Jr. 29 PTS & 7-9 3PT',
+  },
+  {
     id: 'game-32',
     articleId: 's4-g31-enterprise-cruise-past-vipers-daugherty-barkley-record',
     date: 'Nov 21 • Season 4',
     youtubeUrl: 'https://www.youtube.com/watch?v=Oj0JLaFJIBw',
     headline: 'Golden State Enterprise 69, Long Beach Vipers 56',
-    subheadline: 'Daugherty Pours in 28 PTS; Cameron Barkley Shatters CCH Record With 18 Rebounds (12 PTS, 6-6 FG)',
+    subheadline: 'Carlton Daugherty Scores 28 PTS; Cameron Barkley Smashes CCH Record with 18 Rebounds',
     narrative:
       'The Golden State Enterprise (3-1) rolled to a 69-56 road win over the Long Beach Vipers (0-3) behind a game-high 28 points and 3 steals from #1 pick Carlton Daugherty (10-21 FG, 5-6 FT) and a historic performance on the glass from Cameron Barkley. Barkley posted 12 points on 6-of-6 shooting, 5 assists, 2 blocks, and a league-record 18 rebounds, shattering Dorell Kabal’s Season 1 record of 15. Golden State jumped ahead 17-7 in Q1 and outscored Long Beach 38-22 in the paint.',
     winner: {

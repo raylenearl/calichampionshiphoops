@@ -22,6 +22,8 @@ import sjVsCalSloanVsRodmanImg from '../assets/images/NBA 2K26 2026-10-16 16-48-
 import sjVsAnaCoverImg from '../assets/images/NBA 2K26 for Xbox Series X_S-2026_10_23-05_01_07.png';
 import sdsVsCalNov19Img from '../assets/images/NBA 2K26 2026-11-02 23-29-23.png';
 import gsVsLbNov21Img from '../assets/images/NBA 2K26 for Xbox Series X_S-2026_11_11-07_30_42.png';
+import oaklandVsSfNov22Img from '../assets/images/NBA 2K26 for Xbox Series X_S-2026_11_16-03_08_50.png';
+import laVsSacNov22Img from '../assets/images/NBA 2K26 for Xbox Series X_S-2026_11_16-02_12_56.png';
 import sdReboundS4Img from '../assets/images/SD_Rebound_S4.png';
 import hintonVsJmjS4Img from '../assets/images/Hinton_vs_JMJs4.png';
 import aMaraiS4_1Img from '../assets/images/AMaraiS4_1.png';
@@ -129,13 +131,121 @@ export interface CCHNewsArticle {
 
 export const CCH_NEWS_ARTICLES: CCHNewsArticle[] = [
   {
+    id: 's4-g32-renegades-steamroll-knights-reece',
+    title: 'Renegades Stay Perfect at 7-0, Steamroll Knights 76-51 Behind Alonzo Reece’s 21 Points',
+    subtitle: 'Alonzo Reece leads all scorers with 21 points (4-6 3PT) as the Oakland Renegades put on a passing clinic with 26 assists to overwhelm the winless San Francisco Knights.',
+    date: 'Season 4 Recap • Nov 22',
+    season: 4,
+    category: 'recap',
+    featured: true,
+    author: 'CCH Game Recap Desk • Northern California Beat',
+    readTime: '4 min read',
+    imageUrl: oaklandVsSfNov22Img,
+    imageCaption: 'Oakland Renegades guard Alonzo Reece (#22) orchestrates the offense on his way to a game-high 21 points (4-6 3PT) in the Renegades’ dominant 76-51 road victory over the San Francisco Knights to improve to 7-0.',
+    youtubeUrl: 'https://www.youtube.com/embed/6XsM3vQ8sjU?si=js5WgQDu_gL65ZRq',
+    teams: {
+      team1: 'Oakland Renegades',
+      team1Id: 'oakland-renegades',
+      score1: 76,
+      team2: 'San Francisco Knights',
+      team2Id: 'san-francisco-knights',
+      score2: 51,
+    },
+    quarterScores: [
+      { period: 'Q1', team1: 18, team2: 12 },
+      { period: 'Q2', team1: 16, team2: 13 },
+      { period: 'Q3', team1: 18, team2: 14 },
+      { period: 'Q4', team1: 24, team2: 12 },
+    ],
+    headlineQuote: 'The Oakland Renegades controlled the contest from the opening tip, putting the game completely out of reach in a 24-12 fourth quarter behind Alonzo Reece’s 21 points and 26 team assists.',
+    contentParagraphs: [
+      'San Francisco, CA – The Oakland Renegades (7-0) continue to look like the team to beat in Season 4, steamrolling the winless San Francisco Knights (0-8) 76-51 on the road. Oakland controlled the game from the opening tip and never trailed, leading by as many as 27 points.',
+      'HOW THE GAME WAS WON:\nThe Renegades’ offense was operating at peak efficiency, shooting 51% from the field and 40% from three-point range. While the first half was competitive (Oakland led 37-25 at the break), the Renegades put the game away in the third quarter, outscoring the Knights 15-14, before blowing the doors open in the fourth with a 24-12 run. Oakland\'s defense stifled San Francisco all night, holding them to 35% shooting, and the Renegades dominated the paint (34-18) and the fast break (17-10).',
+      'KEY PERFORMERS:\n• Alonzo Reece (OAK): Game-high 21 points on efficient 8-of-12 shooting (4-6 3PT).\n• Joshua Bowen (OAK): Massive double-double with 15 points and 14 rebounds (7-8 FG).\n• Jamar Dean (OAK): Solid all-around game with 8 points, 8 assists, and 3 steals.\n• Shaun Perry (OAK): 6 points, 7 rebounds, 3 steals, 1 block in 12 minutes off the bench.\n• Erik Higgins (SF): Lone bright spot for Knights with 15 points, 5 rebounds, and 2 blocks.\n• Ed Burks (SF): Added 10 points, 6 rebounds, and 3 assists.',
+      'TEAM STATISTICS:\n• Field Goals: OAK 31/61 (51%) | SF 17/48 (35%)\n• 3-Pointers: OAK 10/25 (40%) | SF 5/18 (28%)\n• Free Throws: OAK 4/6 (67%) | SF 12/17 (71%)\n• Points in the Paint: OAK 34 | SF 18\n• Fast Break Points: OAK 17 | SF 10\n• Rebounds: OAK 40 | SF 30\n• Assists: OAK 26 | SF 15\n• Turnovers: OAK 6 | SF 11\n• Biggest Lead: OAK 27 | SF 0'
+    ],
+    quotes: [
+      {
+        speaker: 'Alonzo Reece',
+        title: 'Guard • Oakland Renegades (Game-High 21 PTS)',
+        quote: 'Moving the ball is what our offense is built on. When we rack up 26 assists and get stops on the defensive end, everyone gets involved. Sitting at 7-0 is great, but we have to keep raising our standard.'
+      },
+      {
+        speaker: 'Carson Goodwin',
+        title: 'Head Coach • Oakland Renegades (7-0 Record)',
+        quote: 'That fourth quarter was our best defensive stretch of the night. Holding them to 12 points while sharing the ball for 26 assists shows incredible maturity from this group.'
+      }
+    ],
+    playerStats: [
+      { player: 'Alonzo Reece', team: 'Oakland Renegades', stat: '21 PTS, 4 AST, 8-12 FG, 4-6 3PT' },
+      { player: 'Joshua Bowen', team: 'Oakland Renegades', stat: '15 PTS, 14 REB, 2 AST, 7-8 FG' },
+      { player: 'Jamar Dean', team: 'Oakland Renegades', stat: '8 PTS, 2 REB, 8 AST, 3 STL' },
+      { player: 'Shaun Perry', team: 'Oakland Renegades', stat: '6 PTS, 7 REB, 3 STL, 1 BLK' },
+      { player: 'Erik Higgins', team: 'San Francisco Knights', stat: '15 PTS, 5 REB, 2 BLK, 5-10 FG, 5-5 FT' },
+      { player: 'Ed Burks', team: 'San Francisco Knights', stat: '10 PTS, 6 REB, 3 AST, 3-8 FG' }
+    ]
+  },
+  {
+    id: 's4-g33-dynamics-rout-stallions-mcmichael',
+    title: 'Jack McMichael Jr. Erupts for 29 Points as Dynamics Rout Stallions 66-44',
+    subtitle: 'Jack McMichael Jr. drops a masterclass with 29 points (7-9 3PT) and Mo Alexander records a 14-point, 15-rebound double-double as the Los Angeles Dynamics improve to 6-2.',
+    date: 'Season 4 Recap • Nov 22',
+    season: 4,
+    category: 'recap',
+    featured: false,
+    author: 'CCH Game Recap Desk • Southern California Beat',
+    readTime: '4 min read',
+    imageUrl: laVsSacNov22Img,
+    imageCaption: 'Los Angeles Dynamics star guard Jack McMichael Jr. (#14) fires from downtown during his blistering 29-point performance (7-9 3PT) in the Dynamics’ dominant 66-44 victory over the Sacramento Stallions.',
+    youtubeUrl: 'https://www.youtube.com/embed/RHWbArNkbvg?si=nn35NoH_4DP_ytSS',
+    teams: {
+      team1: 'Los Angeles Dynamics',
+      team1Id: 'los-angeles-dynamics',
+      score1: 66,
+      team2: 'Sacramento Stallions',
+      team2Id: 'sacramento-stallions',
+      score2: 44,
+    },
+    quarterScores: [
+      { period: 'Q1', team1: 15, team2: 10 },
+      { period: 'Q2', team1: 18, team2: 11 },
+      { period: 'Q3', team1: 19, team2: 12 },
+      { period: 'Q4', team1: 14, team2: 11 },
+    ],
+    headlineQuote: 'Jack McMichael Jr. put on a shooting masterclass with 29 points and 7-of-9 shooting from three-point range, while Mo Alexander anchored the paint with 14 points and 15 rebounds in a 66-44 rout of Sacramento.',
+    contentParagraphs: [
+      'Los Angeles, CA – The Los Angeles Dynamics (6-2) secured a massive home victory, dismantling the Sacramento Stallions (1-6) 66-44 behind an otherworldly individual performance.',
+      'HOW THE GAME WAS WON:\nThe story of this game was the sheer inefficiency of opposition offense. The Stallions shot a woeful 25% from the field and an abysmal 10% (2-of-20) from beyond the arc. Meanwhile, the Dynamics caught fire, shooting 50% overall and a blistering 56% from three-point range. The Dynamics pulled away in the second and third quarters, eventually building a 22-point lead.',
+      'KEY PERFORMERS:\n• Jack McMichael Jr. (LA): Put on an absolute masterclass. McMichael Jr. dropped a game-high 29 points on 10-of-16 shooting, including a scorching 7-of-9 from three-point range.\n• Mo Alexander (LA): Dominated the glass with a massive 14-point, 15-rebound double-double, adding 5 assists, 3 steals, and 2 blocks.\n• Adrian Pognotti (SAC): The only Stallion who could get anything going, finishing with 14 points, 7 rebounds, 4 steals, and a block.',
+      'TEAM STATISTICS:\n• Points: SAC 44 | LA 66\n• Field Goals: SAC 14/56 (25%) | LA 25/50 (50%)\n• 3-Pointers: SAC 2/20 (10%) | LA 9/16 (56%)\n• Free Throws: SAC 14/19 (74%) | LA 7/8 (88%)\n• Points in the Paint: SAC 20 | LA 28\n• Rebounds: SAC 32 | LA 41\n• Assists: SAC 9 | LA 18\n• Turnovers: SAC 7 | LA 17'
+    ],
+    quotes: [
+      {
+        speaker: 'Jack McMichael Jr.',
+        title: 'Guard • Los Angeles Dynamics (Game-High 29 PTS, 7-9 3PT)',
+        quote: 'My teammates found me in rhythm all night. When Mo is controlling the glass like that and giving us second-chance opportunities, it opens up everything on the perimeter.'
+      },
+      {
+        speaker: 'Pooh Splitter',
+        title: 'Head Coach • Los Angeles Dynamics (6-2 Record)',
+        quote: 'That was our most complete defensive performance of the season. Holding a team like Sacramento to 25 percent shooting and 2-of-20 from deep takes incredible discipline.'
+      }
+    ],
+    playerStats: [
+      { player: 'Jack McMichael Jr.', team: 'Los Angeles Dynamics', stat: '29 PTS, 4 REB, 7-9 3PT (10-16 FG) • Player of the Game' },
+      { player: 'Mo Alexander', team: 'Los Angeles Dynamics', stat: '14 PTS, 15 REB, 5 AST, 3 STL, 2 BLK (7-9 FG)' },
+      { player: 'Adrian Pognotti', team: 'Sacramento Stallions', stat: '14 PTS, 7 REB, 4 STL, 1 BLK (5-11 FG)' },
+      { player: 'Erik Reynolds', team: 'Sacramento Stallions', stat: '11 PTS, 3 REB, 1 STL (4-11 FG)' }
+    ]
+  },
+  {
     id: 's4-g31-enterprise-cruise-past-vipers-daugherty-barkley-record',
     title: 'Daugherty and Barkley Dominate as Enterprise Cruise Past Vipers, 69-56',
     subtitle: 'Carlton Daugherty erupts for a game-high 28 points while center Cameron Barkley shatters the all-time CCH single-game rebounding record with 18 boards (12 PTS, 6-6 FG, 5 AST, 2 BLK) as Golden State improves to 3-1.',
     date: 'Season 4 Recap • Nov 21',
     season: 4,
     category: 'recap',
-    featured: true,
+    featured: false,
     author: 'CCH Game Recap Desk • Long Beach Beat',
     readTime: '4 min read',
     imageUrl: gsVsLbNov21Img,
