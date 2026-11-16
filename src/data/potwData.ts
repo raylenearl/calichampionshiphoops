@@ -59,7 +59,60 @@ export interface POTWWeek {
 
 export const POTW_WEEKS: POTWWeek[] = [
   // ==========================================
-  // SEASON 4 - WEEK 4 (NOV 12 - NOV 19) [CURRENT LATEST]
+  // SEASON 4 - WEEK 5 (NOV 19 - NOV 25) [CURRENT LATEST]
+  // ==========================================
+  {
+    id: 's4-week-5',
+    season: 4,
+    weekNumber: 5,
+    dateRange: 'Nov 19 – Nov 25',
+    headline: 'Players of the Week: Cameron Barkley & Mo Alexander Earn Weekly Honors',
+    subheadline: 'Cameron Barkley shatters CCH rebounding records with 18 boards in Northern Cali, while Mo Alexander secures his second consecutive POTW award in Southern Cali.',
+    overview: 'The CCH League Office has officially announced the Players of the Week for Nov 19 – Nov 25. Golden State Enterprise center Cameron Barkley claimed Northern Cali honors after shattering the all-time CCH single-game rebounding record with 18 boards in a statement win over Long Beach. In Southern Cali, Los Angeles Dynamics center Mo Alexander captured his second consecutive weekly honor, dominating with a 14-point, 15-rebound monster double-double in a blowout win over Sacramento.',
+    status: 'awarded',
+    newsArticleId: 's4-g31-enterprise-cruise-past-vipers-daugherty-barkley-record',
+    northernWinner: {
+      player: 'Cameron Barkley',
+      team: 'Golden State Enterprise',
+      teamId: 'golden-state-enterprise',
+      jersey: '#43',
+      position: 'C',
+      ovr: 88,
+      conference: 'Northern',
+      record: '2-0 Stretch',
+      statSummary: '12.0 PPG • 15.0 RPG • 3.5 BPG • 100% FG',
+      keyGame: '12 PTS, 18 REB (CCH Record), 5 AST, 2 BLK vs Long Beach',
+      imageUrl: carltonDaughertyImg,
+      blurb: 'Barkley put on a legendary rebounding clinic, shattering Dorell Kabal’s all-time single-game CCH record with 18 rebounds while shooting a perfect 6-for-6 from the field.',
+      stats: [
+        { label: 'PPG', value: '12.0', sub: 'Points Per Game' },
+        { label: 'RPG', value: '15.0', sub: 'Rebounds Per Game' },
+        { label: 'BPG', value: '3.5', sub: 'Blocks Per Game' },
+        { label: 'FG%', value: '100%', sub: 'Field Goal %' }
+      ]
+    },
+    southernWinner: {
+      player: 'Mo Alexander',
+      team: 'Los Angeles Dynamics',
+      teamId: 'los-angeles-dynamics',
+      jersey: '#48',
+      position: 'C',
+      ovr: 94,
+      conference: 'Southern',
+      record: '2-0 Stretch',
+      statSummary: '12.0 PPG • 14.5 RPG • 4.5 APG • 2.5 BPG',
+      keyGame: '14 PTS, 15 REB, 5 AST, 3 STL, 2 BLK vs Sacramento',
+      blurb: 'Alexander earned his second consecutive Player of the Week award, anchoring the Dynamics with dominant interior scoring, elite passing out of the post, and relentless defensive presence.',
+      stats: [
+        { label: 'PPG', value: '12.0', sub: 'Points Per Game' },
+        { label: 'RPG', value: '14.5', sub: 'Rebounds Per Game' },
+        { label: 'APG', value: '4.5', sub: 'Assists Per Game' },
+        { label: 'BPG', value: '2.5', sub: 'Blocks Per Game' }
+      ]
+    }
+  },
+  // ==========================================
+  // SEASON 4 - WEEK 4 (NOV 12 - NOV 19)
   // ==========================================
   {
     id: 's4-week-4',
