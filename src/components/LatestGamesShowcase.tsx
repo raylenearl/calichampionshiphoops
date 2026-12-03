@@ -42,6 +42,9 @@ import sdsVsCalNov19Img from '../assets/images/NBA 2K26 2026-11-02 23-29-23.png'
 import gsVsLbNov21Img from '../assets/images/NBA 2K26 for Xbox Series X_S-2026_11_11-07_30_42.png';
 import oaklandVsSfNov22Img from '../assets/images/NBA 2K26 for Xbox Series X_S-2026_11_16-03_08_50.png';
 import laVsSacNov22Img from '../assets/images/NBA 2K26 for Xbox Series X_S-2026_11_16-02_12_56.png';
+import ajHintonVsVipersImg from '../assets/images/AJHintonVsVipers.png';
+import jackMcMichaelJrVsAnaheimImg from '../assets/images/JackMcMichaelJrVSanaheim.png';
+import pognottiVsFresnoImg from '../assets/images/PognottiVSfresno.png';
 import hintonVsJmjS4Img from '../assets/images/Hinton_vs_JMJs4.png';
 import rjRush1Img from '../assets/images/RJRush1.png';
 import cDaughertyVsSdImg from '../assets/images/CDaugherty_vs_SD.png';
@@ -92,6 +95,172 @@ interface GameHighlight {
 }
 
 const HIGHLIGHT_GAMES: GameHighlight[] = [
+  {
+    id: 'game-36',
+    articleId: 's4-g36-strykers-stay-unbeaten-vipers-hinton',
+    date: 'Nov 26 • Season 4',
+    youtubeUrl: 'https://www.youtube.com/watch?v=bsyaMcrToY4',
+    headline: 'San Diego Strykers 79, Long Beach Vipers 69',
+    subheadline: 'Strykers Stay Unbeaten (7-0) Behind A.J. Hinton’s 19 PTS (5-11 3PT), 24 Team Assists & Just 3 Turnovers',
+    narrative:
+      'The San Diego Strykers (7-0) protected home court with a wire-to-wire 79-69 win over the Long Beach Vipers (0-4). San Diego buried 11-of-28 threes and dished 24 assists against only 3 turnovers behind A.J. Hinton (19 PTS, 7 REB, 5 AST, 2 BLK), Ray Gamble (16 PTS, 4-8 3PT, 6 AST), DeAnte Gray (14 PTS, 8 REB, 5 AST), and Ben Best (11 PTS, 4-5 FG). New signing Edmond Reynolds debuted with 2 points and 3 rebounds, while Grok Wilkens paced Long Beach with 17 points and 7 rebounds.',
+    winner: {
+      id: 'san-diego-strykers',
+      name: 'San Diego Strykers',
+      score: 79,
+      record: '7-0 (1st)',
+      isHome: true,
+    },
+    loser: {
+      id: 'long-beach-vipers',
+      name: 'Long Beach Vipers',
+      score: 69,
+      record: '0-4 (11th)',
+      isHome: false,
+    },
+    quarters: [
+      { period: 'Q1', team1: 25, team2: 14 },
+      { period: 'Q2', team1: 22, team2: 18 },
+      { period: 'Q3', team1: 14, team2: 19 },
+      { period: 'Q4', team1: 18, team2: 18 },
+    ],
+    starPlayer: {
+      name: 'A.J. Hinton',
+      number: '#21',
+      team: 'San Diego Strykers',
+      position: 'SG/PG • 99 OVR',
+      statline: '19 PTS • 7 REB • 5 AST • 2 BLK • 0 TO (5-11 3PT)',
+      highlightPill: 'POTG • 7-0 Strykers • 5 Threes',
+      image: ajHintonVsVipersImg,
+    },
+    keyStats: [
+      { label: 'A.J. Hinton (SDS)', value: '19 PTS, 5-11 3PT', desc: '7 REB, 5 AST, 2 BLK with 0 turnovers' },
+      { label: 'Ray Gamble (SDS)', value: '16 PTS, 6 AST', desc: '4-8 3PT fueling 24 team assists' },
+      { label: 'Three-Point Edge', value: '11/28 vs 2/16', desc: 'Strykers shot 39% from deep vs Vipers 12%' },
+      { label: 'Ball Security', value: '3 TO (SDS)', desc: 'Only 3 turnovers all game; led by as many as 19' },
+    ],
+    secondaryPerformers: [
+      { name: 'DeAnte Gray', team: 'SDS', stat: '14 PTS, 8 REB, 5 AST, 0 TO (6-11 FG)' },
+      { name: 'Ben Best', team: 'SDS', stat: '11 PTS, 4 AST, 1 BLK (4-5 FG, 1-1 3PT)' },
+      { name: 'Edmond Reynolds', team: 'SDS', stat: '2 PTS, 3 REB (1-1 FG • Strykers Debut)' },
+      { name: 'Grok Wilkens', team: 'LB', stat: '17 PTS, 7 REB, 1 BLK (5-11 FG)' },
+      { name: 'Rickey Dunleavy', team: 'LB', stat: '14 PTS, 3 AST, 2 STL (4-10 FG)' },
+      { name: 'Ronald Brady', team: 'LB', stat: '11 PTS, 3 REB, 2 AST (4-7 FG)' },
+    ],
+    badgeColor: 'from-amber-600 to-slate-900',
+    tagIcon: 'flame',
+    tagText: 'Strykers Move to 7-0',
+  },
+  {
+    id: 'game-35',
+    articleId: 's4-g34-dynamics-blow-out-admirals-mcmichael',
+    date: 'Nov 26 • Season 4',
+    youtubeUrl: 'https://www.youtube.com/watch?v=GV5wifEcABw',
+    headline: 'Los Angeles Dynamics 70, Anaheim Admirals 43',
+    subheadline: 'McMichael Jr. Drops 25 PTS (6-13 3PT) & Alexander Goes 7-8 FG as Dynamics Win 4th Straight',
+    narrative:
+      'The Los Angeles Dynamics (7-2) rolled to a fourth straight win with a 70-43 road dismantling of the Anaheim Admirals (1-4). LA jumped out 25-13 in Q1 on 6-of-9 three-point shooting with zero turnovers and led 40-22 at the half. Jack McMichael Jr. paced all scorers with 25 points (6-13 3PT) and 5 assists, Mo Alexander chipped in 15 points (7-8 FG) and 8 rebounds, Reggie Forte logged 4 steals and 2 blocks, and newcomer Ronnie George debuted with 2 points and 2 assists.',
+    winner: {
+      id: 'los-angeles-dynamics',
+      name: 'Los Angeles Dynamics',
+      score: 70,
+      record: '7-2 (3rd)',
+      isHome: false,
+    },
+    loser: {
+      id: 'anaheim-admirals',
+      name: 'Anaheim Admirals',
+      score: 43,
+      record: '1-4 (10th)',
+      isHome: true,
+    },
+    quarters: [
+      { period: 'Q1', team1: 25, team2: 13 },
+      { period: 'Q2', team1: 15, team2: 9 },
+      { period: '2H', team1: 30, team2: 21 },
+    ],
+    starPlayer: {
+      name: 'Jack McMichael Jr.',
+      number: '#14',
+      team: 'Los Angeles Dynamics',
+      position: 'PG/SG • 97 OVR',
+      statline: '25 PTS • 6-13 3PT • 5 AST (20 MIN) | Alexander: 15 PTS, 8 REB (7-8 FG)',
+      highlightPill: '25 PTS • 6 Threes • 4-Game Win Streak',
+      image: jackMcMichaelJrVsAnaheimImg,
+    },
+    keyStats: [
+      { label: 'Jack McMichael Jr. (LA)', value: '25 PTS, 6-13 3PT', desc: 'Added 5 assists in 20 minutes' },
+      { label: 'Mo Alexander (LA)', value: '15 PTS, 8 REB', desc: '7-8 FG (1-1 3PT) with 0 turnovers' },
+      { label: 'Opening Blitz (Q1)', value: '25 - 13 LA', desc: '6-9 3PT, 10 fast-break points, 0 turnovers' },
+      { label: 'Reggie Forte (LA)', value: '4 STL, 2 BLK', desc: 'Helped hold every Admiral under 10 points' },
+    ],
+    secondaryPerformers: [
+      { name: 'Mo Alexander', team: 'LA', stat: '15 PTS, 8 REB, 2 AST (7-8 FG, 1-1 3PT)' },
+      { name: 'R.J. Rush', team: 'LA', stat: '8 PTS, 2 REB, 4 AST, 1 STL (4-9 FG)' },
+      { name: 'Robert Riley', team: 'LA', stat: '5 PTS, 7 REB, 2 AST, 2 STL, 1 BLK' },
+      { name: 'Ronnie George', team: 'LA', stat: '2 PTS, 2 AST (7 MIN • Dynamics Debut)' },
+      { name: 'Pete Dantley', team: 'ANA', stat: '8 PTS, 3 REB, 1 STL, 2 BLK (2-5 FG)' },
+      { name: 'Tracy Howard', team: 'ANA', stat: '7 PTS, 6 REB, 3 AST (2-6 FG)' },
+    ],
+    badgeColor: 'from-blue-600 to-slate-900',
+    tagIcon: 'zap',
+    tagText: 'Dynamics 7-2 • 27-Pt Road Rout',
+  },
+  {
+    id: 'game-35b',
+    articleId: 's4-g35-stallions-rally-past-mad-dogs-pognotti-21-reb-record',
+    date: 'Nov 26 • Season 4',
+    youtubeUrl: 'https://www.youtube.com/watch?v=tpFwKlWrOwg',
+    headline: 'Sacramento Stallions 53, Fresno Mad Dogs 46',
+    subheadline: 'Adrian Pognotti Shatters All-Time CCH Record with 21 Rebounds (26 PTS) in 33-19 2nd-Half Comeback',
+    narrative:
+      'Adrian Pognotti authored a historic masterpiece with 26 points (11-17 FG, 2-2 3PT) and an all-time CCH single-game record 21 rebounds—breaking Cameron Barkley’s five-day-old mark of 18—to power Sacramento past Fresno 53-46. Trailing 27-20 at halftime, the Stallions erupted for a 33-19 second half on 62% shooting and a 22-2 edge in paint points while clamping Lloyd Boomer to 1-of-11 shooting.',
+    winner: {
+      id: 'sacramento-stallions',
+      name: 'Sacramento Stallions',
+      score: 53,
+      record: '2-6 (9th)',
+      isHome: true,
+    },
+    loser: {
+      id: 'fresno-mad-dogs',
+      name: 'Fresno Mad Dogs',
+      score: 46,
+      record: '4-3 (5th)',
+      isHome: false,
+    },
+    quarters: [
+      { period: 'Q1', team1: 16, team2: 13 },
+      { period: 'Q2', team1: 4, team2: 14 },
+      { period: 'Q3', team1: 19, team2: 11 },
+      { period: 'Q4', team1: 14, team2: 8 },
+    ],
+    starPlayer: {
+      name: 'Adrian Pognotti',
+      number: '#44',
+      team: 'Sacramento Stallions',
+      position: 'C • 87 OVR',
+      statline: '26 PTS • 21 REB (ALL-TIME CCH RECORD) • 11-17 FG • 2-2 3PT',
+      highlightPill: 'ALL-TIME RECORD 21 REB • 26 PTS POTG',
+      image: pognottiVsFresnoImg,
+    },
+    keyStats: [
+      { label: 'Adrian Pognotti (SAC)', value: '26 PTS, 21 REB', desc: 'All-time CCH single-game rebounding record (11-17 FG)' },
+      { label: '2nd Half Surge', value: '33 - 19 SAC', desc: '62% FG (15-24) and 22-2 paint dominance after halftime' },
+      { label: 'Gemini Jackson (SAC)', value: '11 PTS, 8 AST', desc: '5-7 FG fueling 19 team assists' },
+      { label: 'Luke Davidson (FRE)', value: '19 PTS, 3-4 3PT', desc: '8-13 FG; Boomer held to 1-11 FG (0-5 3PT)' },
+    ],
+    secondaryPerformers: [
+      { name: 'Gemini Jackson', team: 'SAC', stat: '11 PTS, 8 AST, 1 REB (5-7 FG, 1-2 3PT)' },
+      { name: 'Isaac Livingston', team: 'SAC', stat: '10 PTS, 1 REB, 1 AST (4-5 FG, 2-3 FT)' },
+      { name: 'Luke Davidson', team: 'FRE', stat: '19 PTS, 2 REB, 1 AST, 1 STL (8-13 FG, 3-4 3PT)' },
+      { name: 'Carson Graham', team: 'FRE', stat: '8 PTS, 3 REB, 1 AST, 1 STL (3-5 FG)' },
+      { name: 'Geraldo Jones', team: 'FRE', stat: '4 PTS, 5 REB, 4 BLK, 1 STL' },
+    ],
+    badgeColor: 'from-purple-600 to-slate-900',
+    tagIcon: 'sparkles',
+    tagText: 'New CCH Record: Pognotti 21 REB',
+  },
   {
     id: 'game-34',
     articleId: 's4-g32-renegades-steamroll-knights-reece',

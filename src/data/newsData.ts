@@ -24,6 +24,9 @@ import sdsVsCalNov19Img from '../assets/images/NBA 2K26 2026-11-02 23-29-23.png'
 import gsVsLbNov21Img from '../assets/images/NBA 2K26 for Xbox Series X_S-2026_11_11-07_30_42.png';
 import oaklandVsSfNov22Img from '../assets/images/NBA 2K26 for Xbox Series X_S-2026_11_16-03_08_50.png';
 import laVsSacNov22Img from '../assets/images/NBA 2K26 for Xbox Series X_S-2026_11_16-02_12_56.png';
+import ajHintonVsVipersImg from '../assets/images/AJHintonVsVipers.png';
+import jackMcMichaelJrVsAnaheimImg from '../assets/images/JackMcMichaelJrVSanaheim.png';
+import pognottiVsFresnoImg from '../assets/images/PognottiVSfresno.png';
 import sdReboundS4Img from '../assets/images/SD_Rebound_S4.png';
 import hintonVsJmjS4Img from '../assets/images/Hinton_vs_JMJs4.png';
 import aMaraiS4_1Img from '../assets/images/AMaraiS4_1.png';
@@ -131,13 +134,284 @@ export interface CCHNewsArticle {
 
 export const CCH_NEWS_ARTICLES: CCHNewsArticle[] = [
   {
+    id: 's4-g36-strykers-stay-unbeaten-vipers-hinton',
+    title: 'Strykers Stay Perfect at 7-0 as Hinton’s 5 Threes & Ball Security Top Vipers 79-69',
+    subtitle: 'A.J. Hinton fills the stat sheet (19 PTS, 7 REB, 5 AST, 2 BLK, 5-11 3PT), Ray Gamble adds 16 points and 6 assists, and San Diego commits just 3 turnovers to stay unbeaten while welcoming debutant Edmond Reynolds.',
+    date: 'Season 4 Recap • Nov 26',
+    season: 4,
+    category: 'recap',
+    featured: true,
+    author: 'CCH Game Recap Desk • Southern California Beat',
+    readTime: '5 min read',
+    imageUrl: ajHintonVsVipersImg,
+    imageCaption: 'San Diego Strykers superstar A.J. Hinton (#21) rises up from deep against Long Beach on his way to 19 points (5-11 3PT), 7 rebounds, 5 assists, and 2 blocks in the Strykers’ 79-69 home win to improve to 7-0.',
+    youtubeUrl: 'https://www.youtube.com/embed/bsyaMcrToY4?si=uHHfC2-x6C-sEOjh',
+    secondaryImage: '/assets/aistudio/NBA_2K26_for_Xbox_Series_X_S-2026_12_03-09_31_14_db4518af.png',
+    secondaryImageCaption: 'Ray Gamble (#84) knocks down a jumper over Sean McMahon (#81). Gamble erupted for 16 points (4-8 3PT) and a game-high 6 assists as San Diego drained 11 three-pointers.',
+    galleryImages: [
+      {
+        url: '/assets/aistudio/NBA_2K26_for_Xbox_Series_X_S-2026_12_03-09_31_56_63133fb1.png',
+        caption: 'A.J. Hinton (#21) drills one of his five three-pointers over Long Beach guard Sean McMahon (#81).',
+        tag: 'POTG Highlight',
+      },
+      {
+        url: '/assets/aistudio/NBA_2K26_for_Xbox_Series_X_S-2026_12_03-09_31_14_db4518af.png',
+        caption: 'Ray Gamble (#84) connects from the perimeter on his way to 16 points (4-8 3PT) and 6 assists.',
+        tag: 'Perimeter Barrage',
+      },
+      {
+        url: '/assets/aistudio/NBA_2K26_for_Xbox_Series_X_S-2026_12_03-09_30_54_2d05e961.png',
+        caption: 'Ray Gamble (#84), A.J. Hinton (#21), and Johnny Galloway (#13) celebrate as San Diego builds a 19-point cushion.',
+        tag: '7-0 Strykers',
+      },
+      {
+        url: '/assets/aistudio/NBA_2K26_for_Xbox_Series_X_S-2026_12_03-09_31_43_29080062.png',
+        caption: 'A.J. Hinton (#21) elevates over Rickey Dunleavy (#31) during a blistering 47-point first half.',
+        tag: 'Scoring Showcase',
+      },
+      {
+        url: '/assets/aistudio/NBA_2K26_for_Xbox_Series_X_S-2026_12_03-09_32_40_e14e9711.png',
+        caption: 'Newly signed Strykers center Edmond Reynolds contests Grok Wilkens at the rim in his San Diego debut.',
+        tag: 'Debut & Paint Battle',
+      },
+      {
+        url: '/assets/aistudio/NBA_2K26_for_Xbox_Series_X_S-2026_12_03-09_33_16_94cf4ea3.png',
+        caption: 'Opening tip-off under the San Diego arena lights between Joe Grantham (#22) and J.C. McMillan (#30).',
+        tag: 'Tip-Off',
+      },
+      {
+        url: '/assets/aistudio/NBA_2K26_for_Xbox_Series_X_S-2026_12_03-09_29_06_0f9daf84.png',
+        caption: 'Full-game Team Comparison showing San Diego’s 11-28 3PT edge, 24 assists, and just 3 turnovers.',
+        tag: 'Team Stats',
+      },
+    ],
+    teams: {
+      team1: 'San Diego Strykers',
+      team1Id: 'san-diego-strykers',
+      score1: 79,
+      team2: 'Long Beach Vipers',
+      team2Id: 'long-beach-vipers',
+      score2: 69,
+    },
+    quarterScores: [
+      { period: 'Q1', team1: 25, team2: 14 },
+      { period: 'Q2', team1: 22, team2: 18 },
+      { period: 'Q3', team1: 14, team2: 19 },
+      { period: 'Q4', team1: 18, team2: 18 },
+    ],
+    headlineQuote: 'San Diego never trailed, burying 11 three-pointers and dishing 24 assists against just 3 turnovers to climb to a spotless 7-0.',
+    contentParagraphs: [
+      'San Diego, CA – The San Diego Strykers (7-0) kept their unblemished Season 4 campaign rolling on Nov 26, defending home court with a wire-to-wire 79-69 victory over the Long Beach Vipers (0-4). San Diego opened with a ferocious 25-14 first quarter, stretched its lead to as many as 19 points, and never once allowed Long Beach to take the lead.',
+      'HOW THE GAME WAS WON:\nThe contest was decided from beyond the arc and in the turnover column. San Diego shot 39% from three-point land (11-of-28) behind A.J. Hinton (5-11 3PT) and Ray Gamble (4-8 3PT), while Long Beach froze at 12% from deep (2-of-16). The Strykers also showcased surgical ball movement with 24 assists to only 3 turnovers (and a 38-34 rebounding edge). Long Beach stayed competitive in the third quarter (19-14) by getting to the stripe relentlessly—converting 21-of-26 free throws (81%) compared to San Diego’s 6-of-7—but could never erase the Strykers’ 47-32 halftime cushion.',
+      'SAN DIEGO STRYKERS BOX SCORE:\n• A.J. Hinton (POTG): 19 PTS, 7 REB, 5 AST, 2 BLK, 0 TO (7-20 FG, 5-11 3PT, 22 MIN)\n• Ray Gamble: 16 PTS, 3 REB, 6 AST, 1 STL (6-12 FG, 4-8 3PT, 25 MIN)\n• DeAnte Gray: 14 PTS, 8 REB, 5 AST, 0 TO (6-11 FG, 1-4 3PT, 26 MIN)\n• Ben Best: 11 PTS, 4 AST, 1 BLK (4-5 FG, 1-1 3PT, 17 MIN)\n• Carl Marshall: 8 PTS, 3 REB, 2 AST (4-6 FG, 17 MIN)\n• Joe Grantham: 5 PTS, 1 REB, 1 AST (1-5 FG, 15 MIN)\n• Rod Hammonds: 4 PTS, 2 REB (2-2 FG, 6 MIN)\n• Edmond Reynolds (Strykers Debut): 2 PTS, 3 REB (1-1 FG, 11 MIN)\n• Johnny Galloway: 0 PTS, 7 REB, 1 AST, 2 STL (0-4 FG, 23 MIN)',
+      'LONG BEACH VIPERS BOX SCORE:\n• Grok Wilkens: 17 PTS, 7 REB, 1 BLK (5-11 FG, 0-4 3PT, 22 MIN)\n• Rickey Dunleavy: 14 PTS, 1 REB, 3 AST, 2 STL (4-10 FG, 1-4 3PT, 24 MIN)\n• Ronald Brady: 11 PTS, 3 REB, 2 AST, 1 STL (4-7 FG, 1-2 3PT, 13 MIN)\n• Sean McMahon: 9 PTS, 2 REB, 5 AST, 1 BLK (2-9 FG, 0-3 3PT, 23 MIN)\n• J.C. McMillan: 8 PTS, 9 REB, 1 AST, 2 BLK (4-6 FG, 28 MIN)\n• Gregory Henderson Sr.: 4 PTS (1-2 FG, 10 MIN)\n• Bruno Popovic: 4 PTS, 1 REB (2-2 FG, 4 MIN)\n• Maxwell Mayo: 2 PTS, 5 REB, 1 AST, 1 BLK (1-5 FG, 21 MIN)\n• Floyd Elliott: 0 PTS, 2 REB, 4 AST (0-0 FG, 11 MIN)',
+      'TEAM STATISTICS:\n• Field Goals: SDS 31/66 (47%) | LB 23/53 (43%)\n• 3-Pointers: SDS 11/28 (39%) | LB 2/16 (12%)\n• Free Throws: SDS 6/7 (86%) | LB 21/26 (81%)\n• Fast Break: SDS 13 | LB 8  •  Paint: SDS 32 | LB 30  •  Bench: SDS 22 | LB 19\n• Rebounds: SDS 38 (6 OREB) | LB 34 (3 OREB)  •  Assists: SDS 24 | LB 17\n• Turnovers (Pts Off): SDS 3 (8) | LB 6 (6)  •  Biggest Lead: SDS 19 | LB 0'
+    ],
+    quotes: [
+      {
+        speaker: 'A.J. Hinton',
+        title: 'Guard • San Diego Strykers (19 PTS, 7 REB, 5 AST, 2 BLK)',
+        quote: 'Twenty-four assists and only three turnovers—that is winning basketball. When Ray, DeAnte, and Ben are spacing the floor and knocking down open shots, it makes our offense nearly impossible to guard.'
+      },
+      {
+        speaker: 'Adam Saunders',
+        title: 'Head Coach • San Diego Strykers (7-0 Record)',
+        quote: 'Getting Edmond Reynolds integrated right away and watching Ben Best give us 11 efficient points off the bench shows how deep this roster is becoming. We weathered their third-quarter free-throw surge and closed like veterans.'
+      }
+    ],
+    playerStats: [
+      { player: 'A.J. Hinton', team: 'San Diego Strykers', stat: '19 PTS, 7 REB, 5 AST, 2 BLK, 5-11 3PT • POTG' },
+      { player: 'Ray Gamble', team: 'San Diego Strykers', stat: '16 PTS, 3 REB, 6 AST, 1 STL, 4-8 3PT' },
+      { player: 'DeAnte Gray', team: 'San Diego Strykers', stat: '14 PTS, 8 REB, 5 AST, 0 TO, 6-11 FG' },
+      { player: 'Ben Best', team: 'San Diego Strykers', stat: '11 PTS, 4 AST, 1 BLK, 4-5 FG' },
+      { player: 'Edmond Reynolds', team: 'San Diego Strykers', stat: '2 PTS, 3 REB, 1-1 FG (11 MIN • Strykers Debut)' },
+      { player: 'Grok Wilkens', team: 'Long Beach Vipers', stat: '17 PTS, 7 REB, 1 BLK (5-11 FG)' },
+      { player: 'Rickey Dunleavy', team: 'Long Beach Vipers', stat: '14 PTS, 3 AST, 2 STL (4-10 FG)' },
+      { player: 'Ronald Brady', team: 'Long Beach Vipers', stat: '11 PTS, 3 REB, 2 AST (4-7 FG in 13 MIN)' },
+      { player: 'J.C. McMillan', team: 'Long Beach Vipers', stat: '8 PTS, 9 REB, 2 BLK (4-6 FG)' }
+    ]
+  },
+  {
+    id: 's4-g34-dynamics-blow-out-admirals-mcmichael',
+    title: 'McMichael Jr. Torches Admirals with 6 Threes as Dynamics Cruise 70-43 for 4th Straight Win',
+    subtitle: 'Jack McMichael Jr. erupts for 25 points (6-13 3PT) and 5 assists, Mo Alexander adds 15 points on 7-of-8 shooting, and LA locks down Anaheim in a 27-point road rout to improve to 7-2.',
+    date: 'Season 4 Recap • Nov 26',
+    season: 4,
+    category: 'recap',
+    featured: false,
+    author: 'CCH Game Recap Desk • Southern California Beat',
+    readTime: '4 min read',
+    imageUrl: jackMcMichaelJrVsAnaheimImg,
+    imageCaption: 'Los Angeles Dynamics guard Jack McMichael Jr. (#14) torches Anaheim with 25 points (6-13 3PT) and 5 assists as the Dynamics cruise to a 70-43 road victory for their fourth straight win.',
+    youtubeUrl: 'https://www.youtube.com/embed/GV5wifEcABw?si=nUNQGiMqel-uIWm0',
+    secondaryImage: '/assets/aistudio/NBA_2K26_for_Xbox_Series_X_S-2026_12_03-19_29_04_f5168e34.png',
+    secondaryImageCaption: 'Halftime Report: Los Angeles led 40-22 at the break behind 52% shooting, 13 assists, and 14 first-half points from Jack McMichael Jr.',
+    galleryImages: [
+      {
+        url: '/assets/aistudio/NBA_2K26_for_Xbox_Series_X_S-2026_12_03-19_04_52_eff12aa1.png',
+        caption: 'Official Nov 26 starting lineups: LA Dynamics (Rush, McMichael Jr., Riley, Booker, Alexander) at Anaheim Admirals (Tinsley, Sirven, Howard, Dantley, Wingate).',
+        tag: 'Starting Lineups',
+      },
+      {
+        url: '/assets/aistudio/NBA_2K26_for_Xbox_Series_X_S-2026_12_03-19_29_04_f5168e34.png',
+        caption: 'Halftime studio breakdown showing LA’s 40-22 command (52% FG, 13 AST, 5 STL).',
+        tag: 'Halftime Report',
+      },
+      {
+        url: '/assets/aistudio/NBA_2K26_for_Xbox_Series_X_S-2026_12_03-19_54_49_25222912.png',
+        caption: '1st Quarter Team Comparison: LA buried 6-of-9 threes (67%) with 0 turnovers to jump ahead 25-13.',
+        tag: 'Q1 Blitz',
+      },
+      {
+        url: '/assets/aistudio/NBA_2K26_for_Xbox_Series_X_S-2026_12_03-19_54_37_00ab5169.png',
+        caption: 'Los Angeles Dynamics final box score led by Jack McMichael Jr. (25 PTS) and Mo Alexander (15 PTS, 8 REB).',
+        tag: 'LA Box Score',
+      },
+      {
+        url: '/assets/aistudio/NBA_2K26_for_Xbox_Series_X_S-2026_12_03-19_54_32_0e4a5308.png',
+        caption: 'Anaheim Admirals final box score with Pete Dantley (8 PTS) leading a stifled home offense.',
+        tag: 'ANA Box Score',
+      },
+    ],
+    teams: {
+      team1: 'Los Angeles Dynamics',
+      team1Id: 'los-angeles-dynamics',
+      score1: 70,
+      team2: 'Anaheim Admirals',
+      team2Id: 'anaheim-admirals',
+      score2: 43,
+    },
+    quarterScores: [
+      { period: 'Q1', team1: 25, team2: 13 },
+      { period: 'Q2', team1: 15, team2: 9 },
+      { period: '2H', team1: 30, team2: 21 },
+    ],
+    headlineQuote: 'Los Angeles ignited for 25 first-quarter points on 6-of-9 three-point shooting with zero turnovers and never looked back, holding every Admiral under double figures in a 70-43 rout.',
+    contentParagraphs: [
+      'Anaheim, CA – The Los Angeles Dynamics (7-2) extended their winning streak to four straight games with a dominant 70-43 road victory over the Anaheim Admirals (1-4). Riding blistering perimeter shooting early and suffocating defense all night, Los Angeles controlled every phase of the game and held Anaheim without a single double-digit scorer.',
+      'HOW THE GAME WAS WON:\nLos Angeles set the tone immediately in the opening period, blasting out to a 25-13 first-quarter lead behind 6-of-9 shooting from deep (67%), 10 fast-break points, 7 assists, and zero turnovers. By halftime, the Dynamics stretched their advantage to 40-22 on 52% team shooting, 13 assists, and 5 steals, with Jack McMichael Jr. already tallying 14 points and 4 assists. LA outscored Anaheim 30-21 across the second half to cruise to a 27-point victory, while newly signed shooting guard Ronnie George made his Dynamics debut off the bench.',
+      'LOS ANGELES DYNAMICS BOX SCORE:\n• Jack McMichael Jr. (POTG): 25 PTS, 1 REB, 5 AST (8-18 FG, 6-13 3PT, 20 MIN)\n• Mo Alexander: 15 PTS, 8 REB, 2 AST, 0 TO (7-8 FG, 1-1 3PT, 21 MIN)\n• R.J. Rush: 8 PTS, 2 REB, 4 AST, 1 STL (4-9 FG, 20 MIN)\n• Robert Riley: 5 PTS, 7 REB, 2 AST, 2 STL, 1 BLK (2-3 FG, 1-2 3PT, 18 MIN)\n• Bryant Humphries: 5 PTS, 2 REB, 1 AST, 1 BLK (2-3 FG, 1-1 3PT, 21 MIN)\n• Steven Booker: 3 PTS, 3 REB (1-1 FG, 17 MIN)\n• Uwe Kramer: 3 PTS, 1 REB, 1 AST, 1 STL (1-3 FG, 1-2 3PT, 13 MIN)\n• Reggie Forte: 2 PTS, 4 REB, 1 AST, 4 STL, 2 BLK (1-6 FG, 17 MIN)\n• Ronnie George (Dynamics Debut): 2 PTS, 2 AST (1-4 FG, 7 MIN)',
+      'ANAHEIM ADMIRALS BOX SCORE:\n• Pete Dantley: 8 PTS, 3 REB, 1 STL, 2 BLK (2-5 FG, 25 MIN)\n• Tracy Howard: 7 PTS, 6 REB, 3 AST (2-6 FG, 25 MIN)\n• Kirk Tinsley: 6 PTS, 1 REB, 4 AST, 2 STL, 1 BLK (3-7 FG, 28 MIN)\n• Stephan Sirven: 6 PTS, 2 REB, 1 BLK (2-12 FG, 2-6 3PT, 23 MIN)\n• Jesse Wingate: 6 PTS, 6 REB, 1 AST, 1 STL, 1 BLK (3-4 FG, 25 MIN)\n• Michael Jones-Garcia: 4 PTS, 1 REB, 1 AST, 1 BLK (1-1 FG, 8 MIN)\n• Boyd Washburn: 2 PTS, 1 REB (1-2 FG, 8 MIN)\n• Steven Henderson Sr.: 2 PTS (1-3 FG, 10 MIN)\n• Eric Ferguson: 2 PTS, 1 REB (5 MIN)',
+      'KEY SPLITS & STORYLINES:\n• Q1 Blitz: LA 25-13 (6/9 3PT, 10 Fast Break PTS, 0 TO vs ANA 2 TO)\n• Halftime Command: LA 40-22 (52% FG vs 43% FG, 16-12 REB, 13-5 AST, 5-1 STL)\n• Defensive Clamp: Reggie Forte racked up 4 steals and 2 blocks in 17 minutes as LA forced Anaheim’s Stephan Sirven into 2-of-12 shooting.'
+    ],
+    quotes: [
+      {
+        speaker: 'Jack McMichael Jr.',
+        title: 'Guard • Los Angeles Dynamics (25 PTS, 6-13 3PT, 5 AST)',
+        quote: 'Coming out 6-for-9 from three with zero turnovers in the first quarter broke the game open. Mo was automatic at 7-for-8 inside, and our defense completely took away their rhythm.'
+      },
+      {
+        speaker: 'Pooh Splitter',
+        title: 'Head Coach • Los Angeles Dynamics (7-2 Record)',
+        quote: 'Holding a conference opponent to 43 points on their own floor says everything about our defensive buy-in right now. Reggie Forte’s energy off the bench was contagious and getting Ronnie George his first minutes with the group is huge.'
+      }
+    ],
+    playerStats: [
+      { player: 'Jack McMichael Jr.', team: 'Los Angeles Dynamics', stat: '25 PTS, 1 REB, 5 AST, 6-13 3PT (8-18 FG) • POTG' },
+      { player: 'Mo Alexander', team: 'Los Angeles Dynamics', stat: '15 PTS, 8 REB, 2 AST, 0 TO (7-8 FG, 1-1 3PT)' },
+      { player: 'R.J. Rush', team: 'Los Angeles Dynamics', stat: '8 PTS, 2 REB, 4 AST, 1 STL (4-9 FG)' },
+      { player: 'Robert Riley', team: 'Los Angeles Dynamics', stat: '5 PTS, 7 REB, 2 AST, 2 STL, 1 BLK (2-3 FG)' },
+      { player: 'Reggie Forte', team: 'Los Angeles Dynamics', stat: '2 PTS, 4 REB, 4 STL, 2 BLK (17 MIN)' },
+      { player: 'Ronnie George', team: 'Los Angeles Dynamics', stat: '2 PTS, 2 AST (7 MIN • Dynamics Debut)' },
+      { player: 'Pete Dantley', team: 'Anaheim Admirals', stat: '8 PTS, 3 REB, 1 STL, 2 BLK (2-5 FG)' },
+      { player: 'Tracy Howard', team: 'Anaheim Admirals', stat: '7 PTS, 6 REB, 3 AST (2-6 FG)' },
+      { player: 'Kirk Tinsley', team: 'Anaheim Admirals', stat: '6 PTS, 4 AST, 2 STL, 1 BLK (3-7 FG)' }
+    ]
+  },
+  {
+    id: 's4-g35-stallions-rally-past-mad-dogs-pognotti-21-reb-record',
+    title: 'HISTORIC NIGHT: Adrian Pognotti Shatters CCH Rebounding Record with 21 Boards (26 PTS) as Stallions Rally Past Mad Dogs 53-46',
+    subtitle: 'Adrian Pognotti dominates with 26 points (11-17 FG, 2-2 3PT) and an all-time league-record 21 rebounds, fueling a blistering 33-19 second half as Sacramento snaps its skid and hands Fresno its first Northern Cali loss.',
+    date: 'Season 4 Recap • Nov 26',
+    season: 4,
+    category: 'recap',
+    featured: false,
+    author: 'CCH Game Recap Desk • Northern California Beat',
+    readTime: '5 min read',
+    imageUrl: pognottiVsFresnoImg,
+    imageCaption: 'Sacramento Stallions center Adrian Pognotti (#44) commands the interior against Fresno on his way to 26 points (11-17 FG, 2-2 3PT) and an all-time CCH single-game record 21 rebounds in Sacramento’s 53-46 comeback victory.',
+    youtubeUrl: 'https://www.youtube.com/embed/tpFwKlWrOwg?si=Oi7F6ayJ1ubSkWy7',
+    secondaryImage: '/assets/aistudio/NBA_2K26_for_Xbox_Series_X_S-2026_12_03-20_58_58_24a13165.png',
+    secondaryImageCaption: 'Full Stallions Box Score: Adrian Pognotti (26 PTS, 21 REB, 11-17 FG, 2-2 3PT) alongside Gemini Jackson (11 PTS, 8 AST) and Isaac Livingston (10 PTS, 4-5 FG).',
+    galleryImages: [
+      {
+        url: '/assets/aistudio/NBA_2K26_for_Xbox_Series_X_S-2026_12_03-20_58_58_24a13165.png',
+        caption: 'Sacramento Stallions final box score featuring Adrian Pognotti’s historic 26-point, 21-rebound performance.',
+        tag: 'All-Time Record 21 REB',
+      },
+      {
+        url: '/assets/aistudio/NBA_2K26_for_Xbox_Series_X_S-2026_12_03-20_55_06_dbdb0231.png',
+        caption: 'Player of the Game spotlight: Adrian Pognotti (#44) shoots 11-for-17 (2-2 3PT) with 21 boards in 27 minutes.',
+        tag: 'POTG Spotlight',
+      },
+      {
+        url: '/assets/aistudio/NBA_2K26_for_Xbox_Series_X_S-2026_12_03-20_55_11_548c6482.png',
+        caption: 'Fresno Mad Dogs box score led by Luke Davidson (19 PTS, 8-13 FG, 3-4 3PT) while Lloyd Boomer was held to 1-11 FG.',
+        tag: 'Mad Dogs Box Score',
+      },
+      {
+        url: '/assets/aistudio/NBA_2K26_for_Xbox_Series_X_S-2026_12_03-20_55_33_b7f1bc8c.png',
+        caption: '2nd Half Team Comparison: Sacramento erupted for 33-19 on 62% FG (15/24) and a 22-2 edge in points in the paint.',
+        tag: '2nd Half Comeback',
+      },
+      {
+        url: '/assets/aistudio/NBA_2K26_for_Xbox_Series_X_S-2026_12_03-20_55_34_3b8abb14.png',
+        caption: 'Total Game Team Comparison: Stallions shot 51% FG, doubled Fresno in the paint (28-14), and owned the glass 38-25.',
+        tag: 'Full Game Stats',
+      },
+    ],
+    teams: {
+      team1: 'Sacramento Stallions',
+      team1Id: 'sacramento-stallions',
+      score1: 53,
+      team2: 'Fresno Mad Dogs',
+      team2Id: 'fresno-mad-dogs',
+      score2: 46,
+    },
+    quarterScores: [
+      { period: 'Q1', team1: 16, team2: 13 },
+      { period: 'Q2', team1: 4, team2: 14 },
+      { period: 'Q3', team1: 19, team2: 11 },
+      { period: 'Q4', team1: 14, team2: 8 },
+    ],
+    headlineQuote: 'Just five days after Cameron Barkley set the single-game rebounding record with 18 boards, Adrian Pognotti obliterated the mark with 21 rebounds and 26 points to power a stunning 33-19 second-half comeback.',
+    contentParagraphs: [
+      'Sacramento, CA – In a gritty Northern California clash at Golden 1 Arena, the defending champion Sacramento Stallions (2-6) earned their first home victory of Season 4 by rallying past the Fresno Mad Dogs (4-3) 53-46. The night belonged entirely to Stallions center Adrian Pognotti, who turned in one of the most dominant interior performances in CCH history—erupting for 26 points and an all-time single-game record 21 rebounds to shatter Cameron Barkley’s five-day-old mark of 18.',
+      'HOW THE GAME WAS WON:\nAfter Sacramento led 16-13 through one quarter, Fresno clamped down in a wild second quarter, holding the Stallions to just 4 points (1-of-9 FG) to carry a 27-20 lead into halftime while forcing 10 first-half turnovers. Everything flipped after the break. Sacramento unleashed a dominant 33-19 second-half surge, shooting an unstoppable 62% from the field (15-of-24), throwing down 6 dunks, and annihilating Fresno 22-2 in points in the paint across the final two quarters. Meanwhile, Sacramento’s perimeter defense completely froze Mad Dogs star Lloyd Boomer (1-of-11 FG, 0-of-5 3PT) and Donnell Wingate (0-of-7 FG, 0-of-5 3PT), holding Fresno to just 31% shooting for the game.',
+      'SACRAMENTO STALLIONS BOX SCORE:\n• Adrian Pognotti (POTG • ALL-TIME RECORD): 26 PTS, 21 REB (3 OR), 1 AST, 1 STL, 1 TO (11-17 FG, 2-2 3PT, 2-3 FT, 27 MIN)\n• Gemini Jackson: 11 PTS, 1 REB, 8 AST (5-7 FG, 1-2 3PT, 25 MIN)\n• Isaac Livingston: 10 PTS, 1 REB, 1 AST (4-5 FG, 2-3 FT, 15 MIN)\n• Frank Hackett: 4 PTS, 1 REB, 3 AST (2-3 FG, 15 MIN)\n• Jack Grady: 2 PTS, 1 REB (1-2 FG, 6 MIN)\n• George Madsen: 0 PTS, 6 REB (0-3 FG, 24 MIN)\n• Edgar Reynolds: 0 PTS, 1 REB, 5 AST, 1 BLK (0-3 FG, 26 MIN)\n• Leo Bass: 0 PTS, 2 REB (5 MIN)  •  Zac Dawson: 0 PTS, 2 REB, 1 AST, 1 STL (6 MIN)  •  Randall Dunleavy Sr.: 0 PTS, 1 STL (9 MIN)  •  Walter Yorke: 0 PTS (2 MIN)',
+      'FRESNO MAD DOGS BOX SCORE:\n• Luke Davidson: 19 PTS, 2 REB, 1 AST, 1 STL, 0 TO (8-13 FG, 3-4 3PT, 23 MIN)\n• Carson Graham: 8 PTS, 3 REB, 1 AST, 1 STL (3-5 FG, 16 MIN)\n• Lloyd Boomer: 7 PTS, 2 REB, 1 STL, 0 TO (1-11 FG, 0-5 3PT, 27 MIN)\n• Geraldo Jones: 4 PTS, 5 REB, 1 AST, 1 STL, 4 BLK (1-5 FG, 23 MIN)\n• Donnell Wingate: 2 PTS, 3 REB, 2 AST, 1 STL (0-7 FG, 0-5 3PT, 24 MIN)\n• Kaya Izzet: 2 PTS, 2 REB, 1 AST, 3 STL (0-2 FG, 24 MIN)\n• Chuck Sloan: 2 PTS (1-1 FG, 7 MIN)  •  Louis Lucas: 2 PTS, 3 REB, 1 STL (1-1 FG, 7 MIN)  •  Charlie Simms: 0 PTS, 1 REB, 2 AST (10 MIN)',
+      'TEAM STATISTICS:\n• Field Goals: SAC 23/45 (51%) | FRE 15/48 (31%)\n• 3-Pointers: SAC 3/10 (30%) | FRE 3/16 (19%)\n• Free Throws: SAC 4/6 (67%) | FRE 13/18 (72%)\n• Points in the Paint: SAC 28 | FRE 14 (22-2 SAC in 2nd Half)\n• Fast Break: SAC 7 | FRE 9  •  Bench: SAC 12 | FRE 12  •  Dunks: SAC 7 | FRE 4\n• Rebounds: SAC 38 (33 DREB, 5 OREB) | FRE 25 (19 DREB, 6 OREB)\n• Assists: SAC 19 | FRE 9  •  Steals: SAC 3 | FRE 10  •  Blocks: SAC 1 | FRE 4\n• Turnovers (Pts Off): SAC 14 (5) | FRE 5 (14)  •  Biggest Lead: SAC 9 | FRE 9'
+    ],
+    quotes: [
+      {
+        speaker: 'Adrian Pognotti',
+        title: 'Center • Sacramento Stallions (26 PTS, All-Time Record 21 REB)',
+        quote: 'After scoring four points in the second quarter, we challenged each other in the locker room to own the glass and attack the rim. Twenty-one rebounds is a team effort—Gemini kept feeding me in my spots and our defense locked down their guards all second half.'
+      },
+      {
+        speaker: 'Shawn Roberts',
+        title: 'Head Coach • Sacramento Stallions (First Home Win of Season 4)',
+        quote: 'That second half is championship Stallions basketball. Outscoring a tough Fresno team 22-2 in the paint after halftime while Adrian pulls down a league-record 21 rebounds is the spark we needed.'
+      }
+    ],
+    playerStats: [
+      { player: 'Adrian Pognotti', team: 'Sacramento Stallions', stat: '26 PTS, 21 REB (ALL-TIME CCH RECORD), 11-17 FG, 2-2 3PT • POTG' },
+      { player: 'Gemini Jackson', team: 'Sacramento Stallions', stat: '11 PTS, 8 AST, 1 REB (5-7 FG, 1-2 3PT)' },
+      { player: 'Isaac Livingston', team: 'Sacramento Stallions', stat: '10 PTS, 1 REB, 1 AST (4-5 FG, 2-3 FT)' },
+      { player: 'Luke Davidson', team: 'Fresno Mad Dogs', stat: '19 PTS, 2 REB, 1 AST, 1 STL (8-13 FG, 3-4 3PT)' },
+      { player: 'Carson Graham', team: 'Fresno Mad Dogs', stat: '8 PTS, 3 REB, 1 AST, 1 STL (3-5 FG)' },
+      { player: 'Geraldo Jones', team: 'Fresno Mad Dogs', stat: '4 PTS, 5 REB, 4 BLK, 1 STL (1-5 FG)' },
+      { player: 'Lloyd Boomer', team: 'Fresno Mad Dogs', stat: '7 PTS, 2 REB, 1 STL (1-11 FG, 0-5 3PT)' }
+    ]
+  },
+  {
     id: 's4-g32-renegades-steamroll-knights-reece',
     title: 'Renegades Stay Perfect at 7-0, Steamroll Knights 76-51 Behind Alonzo Reece’s 21 Points',
     subtitle: 'Alonzo Reece leads all scorers with 21 points (4-6 3PT) as the Oakland Renegades put on a passing clinic with 26 assists to overwhelm the winless San Francisco Knights.',
     date: 'Season 4 Recap • Nov 22',
     season: 4,
     category: 'recap',
-    featured: true,
+    featured: false,
     author: 'CCH Game Recap Desk • Northern California Beat',
     readTime: '4 min read',
     imageUrl: oaklandVsSfNov22Img,

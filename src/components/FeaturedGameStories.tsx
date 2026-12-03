@@ -26,6 +26,9 @@ import sdsVsCalNov19Img from '../assets/images/NBA 2K26 2026-11-02 23-29-23.png'
 import gsVsLbNov21Img from '../assets/images/NBA 2K26 for Xbox Series X_S-2026_11_11-07_30_42.png';
 import oaklandVsSfNov22Img from '../assets/images/NBA 2K26 for Xbox Series X_S-2026_11_16-03_08_50.png';
 import laVsSacNov22Img from '../assets/images/NBA 2K26 for Xbox Series X_S-2026_11_16-02_12_56.png';
+import ajHintonVsVipersImg from '../assets/images/AJHintonVsVipers.png';
+import jackMcMichaelJrVsAnaheimImg from '../assets/images/JackMcMichaelJrVSanaheim.png';
+import pognottiVsFresnoImg from '../assets/images/PognottiVSfresno.png';
 
 interface FeaturedGameStoriesProps {
   onNavigateToNews: (articleId: string) => void;
@@ -97,9 +100,188 @@ const getYouTubeEmbedSrc = (url?: string, embedUrl?: string) => {
 
 const FEATURED_STORIES: GameStory[] = [
   {
+    id: 's4-g36-strykers-vs-vipers',
+    articleId: 's4-g36-strykers-stay-unbeaten-vipers-hinton',
+    badgeTag: '★ S4 REGULAR SEASON • NOV 26 COVER STORY',
+    badgeColor: 'border-amber-500/60 bg-amber-500/20 text-amber-300',
+    title: 'Strykers Stay Perfect at 7-0 as Hinton’s 5 Threes & Ball Security Top Vipers 79-69',
+    subtitle:
+      'A.J. Hinton posts 19 points (5-11 3PT), 7 rebounds, 5 assists, and 2 blocks while Ray Gamble adds 16 points and 6 assists as San Diego commits just 3 turnovers in a wire-to-wire home win.',
+    date: 'Nov 26 • Season 4 Regular Season',
+    youtubeUrl: 'https://www.youtube.com/watch?v=bsyaMcrToY4',
+    youtubeEmbedUrl: 'https://www.youtube.com/embed/bsyaMcrToY4?si=uHHfC2-x6C-sEOjh',
+    image: ajHintonVsVipersImg,
+    imageCaption:
+      'San Diego Strykers guard A.J. Hinton (#21) rises from beyond the arc against Long Beach on his way to 19 points, 7 rebounds, 5 assists, and 2 blocks as San Diego improves to 7-0.',
+    secondaryImage: '/assets/aistudio/NBA_2K26_for_Xbox_Series_X_S-2026_12_03-09_31_14_db4518af.png',
+    secondaryImageCaption:
+      'Ray Gamble (#84) fires over Sean McMahon (#81) during his 16-point, 6-assist night (4-8 3PT).',
+    winner: {
+      id: 'san-diego-strykers',
+      name: 'San Diego Strykers',
+      city: 'San Diego',
+      nickname: 'Strykers',
+      score: 79,
+      record: '7-0 (1st)',
+      isHome: true,
+    },
+    loser: {
+      id: 'long-beach-vipers',
+      name: 'Long Beach Vipers',
+      city: 'Long Beach',
+      nickname: 'Vipers',
+      score: 69,
+      record: '0-4 (11th)',
+      isHome: false,
+    },
+    quarterScores: [
+      { period: 'Q1', team1: 25, team2: 14 },
+      { period: 'Q2', team1: 22, team2: 18 },
+      { period: 'Q3', team1: 14, team2: 19 },
+      { period: 'Q4', team1: 18, team2: 18 },
+    ],
+    starPlayer: {
+      name: 'A.J. Hinton',
+      team: 'San Diego Strykers',
+      statline: '19 PTS (5-11 3PT) • 7 REB • 5 AST • 2 BLK • 0 TO',
+      highlight:
+        'Anchored a crisp 24-assist, 3-turnover offense with 5 three-pointers and two-way rim protection to keep San Diego spotless at 7-0.',
+    },
+    keyStats: [
+      { label: 'A.J. Hinton (SDS)', value: '19 PTS, 5-11 3PT', desc: '7 REB, 5 AST, 2 BLK, 0 TO as POTG' },
+      { label: 'Ray Gamble (SDS)', value: '16 PTS, 6 AST', desc: '4-8 3PT while leading San Diego’s 24-assist attack' },
+      { label: '3PT & Ball Security', value: '11-28 3PT • 3 TO', desc: 'Strykers outshot Vipers (2-16 3PT) and never trailed' },
+      { label: 'Grok Wilkens (LB)', value: '17 PTS, 7 REB', desc: 'Paced Vipers alongside Dunleavy (14) and 21-26 FT' },
+    ],
+    quote: {
+      speaker: 'A.J. Hinton',
+      role: 'Guard • San Diego Strykers (7-0 Record)',
+      text: 'Twenty-four assists and only three turnovers—that is winning basketball. When Ray, DeAnte, and Ben are spacing the floor and knocking down open shots, it makes our offense nearly impossible to guard.',
+    },
+  },
+  {
+    id: 's4-g34-dynamics-vs-admirals',
+    articleId: 's4-g34-dynamics-blow-out-admirals-mcmichael',
+    badgeTag: '★ S4 REGULAR SEASON • NOV 26 COVER STORY',
+    badgeColor: 'border-blue-500/60 bg-blue-500/20 text-blue-300',
+    title: 'McMichael Jr. Torches Admirals with 6 Threes as Dynamics Cruise 70-43 for 4th Straight Win',
+    subtitle:
+      'Jack McMichael Jr. pours in 25 points (6-13 3PT) and 5 assists, Mo Alexander scores 15 on 7-of-8 shooting, and Los Angeles holds every Anaheim player under double figures to move to 7-2.',
+    date: 'Nov 26 • Season 4 Regular Season',
+    youtubeUrl: 'https://www.youtube.com/watch?v=GV5wifEcABw',
+    youtubeEmbedUrl: 'https://www.youtube.com/embed/GV5wifEcABw?si=nUNQGiMqel-uIWm0',
+    image: jackMcMichaelJrVsAnaheimImg,
+    imageCaption:
+      'Los Angeles Dynamics star Jack McMichael Jr. (#14) pours in 25 points (6-13 3PT) and 5 assists to lead the Dynamics to a commanding 70-43 road victory over Anaheim.',
+    secondaryImage: '/assets/aistudio/NBA_2K26_for_Xbox_Series_X_S-2026_12_03-19_29_04_f5168e34.png',
+    secondaryImageCaption:
+      'Halftime Report: Los Angeles built a 40-22 halftime command behind 52% shooting and 14 first-half points from McMichael Jr.',
+    winner: {
+      id: 'los-angeles-dynamics',
+      name: 'Los Angeles Dynamics',
+      city: 'Los Angeles',
+      nickname: 'Dynamics',
+      score: 70,
+      record: '7-2 (3rd)',
+      isHome: false,
+    },
+    loser: {
+      id: 'anaheim-admirals',
+      name: 'Anaheim Admirals',
+      city: 'Anaheim',
+      nickname: 'Admirals',
+      score: 43,
+      record: '1-4 (10th)',
+      isHome: true,
+    },
+    quarterScores: [
+      { period: 'Q1', team1: 25, team2: 13 },
+      { period: 'Q2', team1: 15, team2: 9 },
+      { period: '2H', team1: 30, team2: 21 },
+    ],
+    starPlayer: {
+      name: 'Jack McMichael Jr. & Mo Alexander',
+      team: 'Los Angeles Dynamics',
+      statline: 'McMichael Jr.: 25 PTS, 6-13 3PT, 5 AST • Alexander: 15 PTS (7-8 FG), 8 REB',
+      highlight:
+        'Ignited a 25-13 first-quarter blitz (6-9 3PT, 0 TO) and led LA to a 40-22 halftime cushion en route to a 4th consecutive victory.',
+    },
+    keyStats: [
+      { label: 'Jack McMichael Jr. (LA)', value: '25 PTS, 6-13 3PT', desc: 'Added 5 assists in 20 minutes as Player of the Game' },
+      { label: 'Mo Alexander (LA)', value: '15 PTS, 8 REB', desc: 'Ultra-efficient 7-8 FG (1-1 3PT) with 0 turnovers' },
+      { label: 'First Quarter Blitz', value: '25 - 13 LA', desc: 'Dynamics opened 6-of-9 from deep with 0 turnovers' },
+      { label: 'Reggie Forte (LA)', value: '4 STL, 2 BLK', desc: 'Anchored lockdown defense holding Anaheim to 43 points' },
+    ],
+    quote: {
+      speaker: 'Jack McMichael Jr.',
+      role: 'Guard • Los Angeles Dynamics (25 PTS, 6-13 3PT)',
+      text: 'Coming out 6-for-9 from three with zero turnovers in the first quarter broke the game open. Mo was automatic at 7-for-8 inside, and our defense completely took away their rhythm.',
+    },
+  },
+  {
+    id: 's4-g35-stallions-vs-mad-dogs',
+    articleId: 's4-g35-stallions-rally-past-mad-dogs-pognotti-21-reb-record',
+    badgeTag: '★ ALL-TIME RECORD • NOV 26 COVER STORY',
+    badgeColor: 'border-purple-500/60 bg-purple-500/20 text-purple-300',
+    title: 'Adrian Pognotti Shatters CCH Rebounding Record with 21 Boards (26 PTS) as Stallions Rally Past Mad Dogs 53-46',
+    subtitle:
+      'Adrian Pognotti erupts for 26 points (11-17 FG, 2-2 3PT) and a league-record 21 rebounds as Sacramento outscores Fresno 33-19 in the second half (22-2 in the paint) for its first home win.',
+    date: 'Nov 26 • Season 4 Regular Season',
+    youtubeUrl: 'https://www.youtube.com/watch?v=tpFwKlWrOwg',
+    youtubeEmbedUrl: 'https://www.youtube.com/embed/tpFwKlWrOwg?si=Oi7F6ayJ1ubSkWy7',
+    image: pognottiVsFresnoImg,
+    imageCaption:
+      'Sacramento Stallions center Adrian Pognotti (#44) dominates Fresno for 26 points and an all-time CCH single-game record 21 rebounds in a 53-46 home comeback.',
+    secondaryImage: '/assets/aistudio/NBA_2K26_for_Xbox_Series_X_S-2026_12_03-20_58_58_24a13165.png',
+    secondaryImageCaption:
+      'Stallions Box Score: Pognotti’s historic 26 PTS & 21 REB led a 33-19 second-half comeback alongside Gemini Jackson (11 PTS, 8 AST) and Isaac Livingston (10 PTS).',
+    winner: {
+      id: 'sacramento-stallions',
+      name: 'Sacramento Stallions',
+      city: 'Sacramento',
+      nickname: 'Stallions',
+      score: 53,
+      record: '2-6 (9th)',
+      isHome: true,
+    },
+    loser: {
+      id: 'fresno-mad-dogs',
+      name: 'Fresno Mad Dogs',
+      city: 'Fresno',
+      nickname: 'Mad Dogs',
+      score: 46,
+      record: '4-3 (5th)',
+      isHome: false,
+    },
+    quarterScores: [
+      { period: 'Q1', team1: 16, team2: 13 },
+      { period: 'Q2', team1: 4, team2: 14 },
+      { period: 'Q3', team1: 19, team2: 11 },
+      { period: 'Q4', team1: 14, team2: 8 },
+    ],
+    starPlayer: {
+      name: 'Adrian Pognotti',
+      team: 'Sacramento Stallions',
+      statline: '26 PTS (11-17 FG, 2-2 3PT) • 21 REB (ALL-TIME CCH RECORD) • 1 STL',
+      highlight:
+        'Shattered Cameron Barkley’s five-day-old single-game rebounding record (18) with 21 boards and powered Sacramento’s 33-19 second-half comeback.',
+    },
+    keyStats: [
+      { label: 'Adrian Pognotti (SAC)', value: '26 PTS, 21 REB', desc: 'New all-time CCH single-game rebounding record (11-17 FG)' },
+      { label: '2nd Half Rally', value: '33 - 19 SAC', desc: 'Stallions shot 62% FG and owned paint 22-2 after break' },
+      { label: 'Gemini Jackson (SAC)', value: '11 PTS, 8 AST', desc: '5-7 FG orchestrating 19 team assists' },
+      { label: 'Luke Davidson (FRE)', value: '19 PTS, 3-4 3PT', desc: '8-13 FG while Boomer was clamped to 1-11 FG' },
+    ],
+    quote: {
+      speaker: 'Adrian Pognotti',
+      role: 'Center • Sacramento Stallions (All-Time Record 21 REB)',
+      text: 'After scoring four points in the second quarter, we challenged each other in the locker room to own the glass and attack the rim. Twenty-one rebounds is a team effort.',
+    },
+  },
+  {
     id: 's4-g32-renegades-vs-knights',
     articleId: 's4-g32-renegades-steamroll-knights-reece',
-    badgeTag: '★ S4 REGULAR SEASON • COVER STORY',
+    badgeTag: '★ S4 REGULAR SEASON • NOV 22',
     badgeColor: 'border-amber-500/60 bg-amber-500/20 text-amber-300',
     title: 'Renegades Stay Perfect at 7-0, Steamroll Knights 76-51 Behind Alonzo Reece’s 21 Points',
     subtitle:
@@ -504,7 +686,7 @@ export const FeaturedGameStories: React.FC<FeaturedGameStoriesProps> = ({
 
   const displayedStories =
     selectedStoryFilter === 'cover' || selectedStoryFilter === 'nov17'
-      ? FEATURED_STORIES.slice(0, 1)
+      ? FEATURED_STORIES.slice(0, 3)
       : selectedStoryFilter === 'all'
       ? FEATURED_STORIES
       : FEATURED_STORIES.filter((s) => s.id === selectedStoryFilter);
@@ -519,11 +701,11 @@ export const FeaturedGameStories: React.FC<FeaturedGameStoriesProps> = ({
               <Flame size={18} />
             </span>
             <h2 className="text-xl sm:text-2xl font-black text-white tracking-tight">
-              Featured Cover Story
+              Featured Cover Stories
             </h2>
             <span className="text-xs font-mono font-bold uppercase tracking-wider bg-amber-500/20 text-amber-300 px-2.5 py-0.5 rounded-full border border-amber-500/30 flex items-center gap-1.5">
               <Sparkles size={11} className="text-amber-400" />
-              LATEST HEADLINE • SEASON 4
+              NOV 26 SLATE • SEASON 4
             </span>
           </div>
         </div>
@@ -539,7 +721,7 @@ export const FeaturedGameStories: React.FC<FeaturedGameStoriesProps> = ({
                   : 'text-slate-400 hover:text-slate-200'
               }`}
             >
-              Cover Story
+              Nov 26 Games (3)
             </button>
             <button
               onClick={() => setSelectedStoryFilter('all')}
@@ -572,12 +754,19 @@ export const FeaturedGameStories: React.FC<FeaturedGameStoriesProps> = ({
 
       {/* Featured Game Story Presentation */}
       <div className={displayedStories.length === 1 ? "max-w-4xl mx-auto w-full" : "grid grid-cols-1 lg:grid-cols-2 gap-6"}>
-        {displayedStories.map((story) => {
+        {displayedStories.map((story, storyIdx) => {
           const isLead = story.id === FEATURED_STORIES[0].id;
+          const spanFull = displayedStories.length === 3 && storyIdx === 0;
+          const embedBase = getYouTubeEmbedSrc(story.youtubeUrl, story.youtubeEmbedUrl);
+          const autoplayEmbedSrc = embedBase
+            ? `${embedBase}${embedBase.includes('?') ? '&' : '?'}autoplay=1`
+            : '';
           return (
             <article
               key={story.id}
               className={`bg-slate-900/95 border rounded-3xl overflow-hidden shadow-2xl flex flex-col justify-between transition-all duration-200 group ${
+                spanFull ? 'lg:col-span-2' : ''
+              } ${
                 isLead
                   ? 'border-amber-500/50 shadow-amber-500/5 ring-1 ring-amber-500/30'
                   : 'border-slate-800 hover:border-amber-500/40'
@@ -585,11 +774,11 @@ export const FeaturedGameStories: React.FC<FeaturedGameStoriesProps> = ({
             >
               {/* Top Banner: Embedded Video Player or Photo with Play Button */}
               {activeVideoStoryId === story.id && (story.youtubeEmbedUrl || story.youtubeUrl) ? (
-                <div className="relative aspect-video w-full overflow-hidden bg-slate-950 border-b border-slate-800">
+                <div className={`relative aspect-video w-full overflow-hidden bg-slate-950 border-b border-slate-800 ${spanFull ? 'lg:max-h-[480px]' : ''}`}>
                   <iframe
                     width="100%"
                     height="100%"
-                    src={`${getYouTubeEmbedSrc(story.youtubeUrl, story.youtubeEmbedUrl)}?autoplay=1`}
+                    src={autoplayEmbedSrc}
                     title="YouTube video player"
                     frameBorder="0"
                     allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
@@ -607,7 +796,7 @@ export const FeaturedGameStories: React.FC<FeaturedGameStoriesProps> = ({
                   </button>
                 </div>
               ) : (
-                <div className="relative aspect-video w-full overflow-hidden bg-slate-950">
+                <div className={`relative aspect-video w-full overflow-hidden bg-slate-950 ${spanFull ? 'lg:max-h-[480px]' : ''}`}>
                   <img
                     src={story.image}
                     alt={story.title}
