@@ -1,6 +1,7 @@
 import { SEASON_1_SCHEDULE } from '../data/s1ScheduleData';
 import { SEASON_2_SCHEDULE } from '../data/s2ScheduleData';
 import { SEASON_3_SCHEDULE } from '../data/s3ScheduleData';
+import { SEASON_4_SCHEDULE } from '../data/s4ScheduleData';
 import { PLAYOFF_HISTORY } from '../data/playoffsData';
 import { TEAMS } from '../data/teamsData';
 import { GameRecord } from '../types';
@@ -79,11 +80,12 @@ export function normalizeTeamId(teamName: string): string {
 export function getAllProcessedGames(): HeadToHeadGame[] {
   const allGames: HeadToHeadGame[] = [];
 
-  // 1. Regular Season Schedules (Seasons 1, 2, 3)
+  // 1. Regular Season Schedules (Seasons 1, 2, 3, 4)
   const regSchedules: { list: GameRecord[]; s: number }[] = [
     { list: SEASON_1_SCHEDULE, s: 1 },
     { list: SEASON_2_SCHEDULE, s: 2 },
     { list: SEASON_3_SCHEDULE, s: 3 },
+    { list: SEASON_4_SCHEDULE, s: 4 },
   ];
 
   regSchedules.forEach(({ list, s }) => {
@@ -323,7 +325,7 @@ export function getAllTimeFranchiseStats(): TeamAllTimeStats[] {
     const winPercentage = totalGames > 0 ? parseFloat((totalWins / totalGames).toFixed(3)) : 0;
 
     let championships = 0;
-    if (t.id === 'sacramento-stallions') championships = 1; // Season 1
+    if (t.id === 'sacramento-stallions') championships = 2; // Season 1 & Season 3
     if (t.id === 'california-reds') championships = 1; // Season 2
 
     let playoffAppearances = 3; // Most teams qualified in S1, S2, S3

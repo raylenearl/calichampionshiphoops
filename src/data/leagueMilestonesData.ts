@@ -109,7 +109,7 @@ export const GALLOWAY_BUZZER_BEATER_ARTICLE: CCHMilestoneArticle = {
       quote: "That is the greatest shot I have ever witnessed in person. Johnny has that clutch gene, and tonight he gave our fans a memory that will last forever."
     },
     {
-      speaker: 'Steve Porter',
+      speaker: 'Sebastian Hawkins',
       title: 'San Francisco Knights Head Coach',
       quote: "We drew up the quick touch, but Johnny made a legendary individual play. In this league, you play to the final tenth of a second."
     },

@@ -26,7 +26,7 @@ export const HeadToHeadView: React.FC = () => {
   const [viewMode, setViewMode] = useState<'matchup' | 'matrix' | 'standings'>('matchup');
   const [team1Id, setTeam1Id] = useState<string>('sacramento-stallions');
   const [team2Id, setTeam2Id] = useState<string>('california-reds');
-  const [seasonFilter, setSeasonFilter] = useState<'all' | '1' | '2' | '3'>('all');
+  const [seasonFilter, setSeasonFilter] = useState<'all' | '1' | '2' | '3' | '4'>('all');
 
   const team1 = useMemo(() => TEAMS.find((t) => t.id === team1Id) || TEAMS[0], [team1Id]);
   const team2 = useMemo(() => TEAMS.find((t) => t.id === team2Id) || TEAMS[1], [team2Id]);
@@ -87,11 +87,11 @@ export const HeadToHeadView: React.FC = () => {
             All-Time Opponent Records & Series History
           </h1>
           <p className="text-sm text-slate-300 font-medium leading-relaxed">
-            Explore complete head-to-head records and game-by-game results for every single matchup in CCH history across Seasons 1, 2, and 3.
+            Explore complete head-to-head records and game-by-game results for every single matchup in CCH history across Seasons 1, 2, 3, and 4.
           </p>
           <div className="inline-flex items-center gap-1.5 text-xs text-amber-300 font-mono bg-amber-950/60 border border-amber-800/60 px-3 py-1 rounded-full mt-2">
             <Sparkles size={13} />
-            Updated through Season 3 – Complete Official Game Logs
+            Updated through Season 4 – Complete Official Game Logs
           </div>
         </div>
 
@@ -370,6 +370,14 @@ export const HeadToHeadView: React.FC = () => {
                   }`}
                 >
                   Season 3
+                </button>
+                <button
+                  onClick={() => setSeasonFilter('4')}
+                  className={`px-3 py-1 rounded-lg cursor-pointer ${
+                    seasonFilter === '4' ? 'bg-amber-500 text-slate-950 font-black' : 'text-slate-400 hover:text-white'
+                  }`}
+                >
+                  Season 4
                 </button>
               </div>
             </div>

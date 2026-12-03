@@ -82,7 +82,6 @@ export const POTW_WEEKS: POTWWeek[] = [
       record: '2-0 Stretch',
       statSummary: '12.0 PPG • 15.0 RPG • 3.5 BPG • 100% FG',
       keyGame: '12 PTS, 18 REB (CCH Record), 5 AST, 2 BLK vs Long Beach',
-      imageUrl: carltonDaughertyImg,
       blurb: 'Barkley put on a legendary rebounding clinic, shattering Dorell Kabal’s all-time single-game CCH record with 18 rebounds while shooting a perfect 6-for-6 from the field.',
       stats: [
         { label: 'PPG', value: '12.0', sub: 'Points Per Game' },
@@ -128,13 +127,13 @@ export const POTW_WEEKS: POTWWeek[] = [
       player: 'Carlton Daugherty',
       team: 'Golden State Enterprise',
       teamId: 'golden-state-enterprise',
-      jersey: '#1',
-      position: 'SG',
-      ovr: 88,
+      jersey: '#28',
+      position: 'SF',
+      ovr: 85,
       conference: 'Northern',
-      record: '2-1 Stretch',
+      record: '1-0 Stretch',
       statSummary: '31.0 PPG • 6.0 RPG • 7.0 3PM • 54.2% 3PT',
-      keyGame: '35 PTS, 7 REB, 8 3PM vs San Jose (W)',
+      keyGame: '31 PTS, 5 REB, 7-12 3PT at San Diego Sabrewolves (65-51 W)',
       imageUrl: carltonDaughertyImg,
       blurb: 'Daugherty has been on an absolute tear, scorching perimeter defenses and setting league rookie scoring marks with 31.0 PPG and 7.0 three-pointers made per contest.',
       stats: [
@@ -148,9 +147,9 @@ export const POTW_WEEKS: POTWWeek[] = [
       player: 'Mo Alexander',
       team: 'Los Angeles Dynamics',
       teamId: 'los-angeles-dynamics',
-      jersey: '#15',
+      jersey: '#48',
       position: 'C',
-      ovr: 81,
+      ovr: 94,
       conference: 'Southern',
       record: '2-1 Stretch',
       statSummary: '8.0 PPG • 11.0 RPG • 3.0 APG • 2.0 SPG',
@@ -301,15 +300,15 @@ export const POTW_WEEKS: POTWWeek[] = [
       position: 'SF / SG',
       ovr: 99,
       conference: 'Southern',
-      record: '2-0 (3-0 Overall)',
-      statSummary: '42.0 PPG • 4.0 RPG • 3.0 APG • 12.0 3PMPG',
+      record: '1-0 (2-0 Overall)',
+      statSummary: '42.0 PPG • 5.0 RPG • 4.0 APG • 12.0 3PMPG',
       keyGame: '42 PTS, 12 3PT (All-Time CCH Record), 5 REB, 4 AST vs California (102-64 W)',
       imageUrl: hintonPOTWImg || hinton42Img,
       blurb: 'Reigning MVP A.J. Hinton produced one of the most prolific scoring stretches in league history, shattering the all-time CCH single-game record with 12 three-pointers (12-14 3PT) on 15-of-17 shooting en route to 42 points vs. California. Hinton averaged 42.0 PPG and an unprecedented 12.0 3PMPG.',
       stats: [
         { label: 'PPG', value: '42.0', sub: 'Points Per Game' },
-        { label: 'RPG', value: '4.0', sub: 'Rebounds Per Game' },
-        { label: 'APG', value: '3.0', sub: 'Assists Per Game' },
+        { label: 'RPG', value: '5.0', sub: 'Rebounds Per Game' },
+        { label: 'APG', value: '4.0', sub: 'Assists Per Game' },
         { label: '3PMPG', value: '12.0', sub: '3-Pointers Made / Game' }
       ]
     },
@@ -319,7 +318,7 @@ export const POTW_WEEKS: POTWWeek[] = [
         team: 'Fresno Mad Dogs',
         teamId: 'fresno-mad-dogs',
         conference: 'Northern',
-        stat: '26.0 PPG, 5.0 RPG, 4.0 APG in 57-50 win over Sacramento'
+        stat: '26.0 PPG, 5.0 RPG, 4.0 APG in 64-48 win over Sacramento'
       },
       {
         player: 'Carlton Daugherty',
@@ -379,7 +378,7 @@ export const POTW_WEEKS: POTWWeek[] = [
       player: 'Jamar Dean',
       team: 'Oakland Renegades',
       teamId: 'oakland-renegades',
-      jersey: '#1',
+      jersey: '#10',
       position: 'SG / PG',
       ovr: 96,
       conference: 'Northern',
@@ -438,48 +437,6 @@ export const POTW_WEEKS: POTWWeek[] = [
         stat: '25.0 PPG, 4.0 RPG, 1.0 APG (6-6 FT)'
       }
     ]
-  },
-
-  // ==========================================
-  // SEASON 4 - UPCOMING CALENDAR SLATES
-  // ==========================================
-  {
-    id: 's4-week-4',
-    season: 4,
-    weekNumber: 4,
-    dateRange: 'Nov 5 – Nov 11',
-    headline: 'Week 4 Player of the Week',
-    subheadline: 'Upcoming mid-November regular season slate.',
-    overview: 'Official honors will be awarded upon completion of Week 4 contests.',
-    status: 'upcoming',
-    northernWinner: {
-      player: 'TBD',
-      team: 'Northern Cali Conference',
-      teamId: 'sacramento-stallions',
-      jersey: '--',
-      position: 'TBD',
-      ovr: 0,
-      conference: 'Northern',
-      record: '--',
-      statSummary: 'Scheduled',
-      keyGame: 'Scheduled',
-      stats: [],
-      blurb: 'Scheduled'
-    },
-    southernWinner: {
-      player: 'TBD',
-      team: 'Southern Cali Conference',
-      teamId: 'los-angeles-dynamics',
-      jersey: '--',
-      position: 'TBD',
-      ovr: 0,
-      conference: 'Southern',
-      record: '--',
-      statSummary: 'Scheduled',
-      keyGame: 'Scheduled',
-      stats: [],
-      blurb: 'Scheduled'
-    }
   }
 ];
 
@@ -499,7 +456,7 @@ export const ALL_TIME_POTW_LEADERS: HistoricalPOTWLeader[] = [
     teamId: 'san-diego-strykers',
     totalAwards: 7,
     seasons: 'Season 2, Season 3, Season 4',
-    highlights: 'Reigning S3 MVP; 42.0 PPG & 12.0 3PMPG in S4 Week 2; 99-point single game in S3.'
+    highlights: 'Reigning S3 MVP; 42.0 PPG & 12.0 3PMPG in S4 Week 2; 99 OVR league superstar.'
   },
   {
     player: 'Lamar Anderson',
@@ -508,6 +465,14 @@ export const ALL_TIME_POTW_LEADERS: HistoricalPOTWLeader[] = [
     totalAwards: 6,
     seasons: 'Season 1, Season 2, Season 3',
     highlights: 'S1 Scoring Champion (25.0 PPG); S2 Finals MVP; Multiple 40-point eruptions.'
+  },
+  {
+    player: 'Mo Alexander',
+    team: 'Los Angeles Dynamics',
+    teamId: 'los-angeles-dynamics',
+    totalAwards: 6,
+    seasons: 'Season 1, Season 2, Season 3, Season 4',
+    highlights: 'Season 1 DPOY & Defensive Triple Crown winner; back-to-back S4 POTW (Weeks 4–5).'
   },
   {
     player: 'Jamar Dean',
@@ -529,17 +494,9 @@ export const ALL_TIME_POTW_LEADERS: HistoricalPOTWLeader[] = [
     player: 'Andor Marai',
     team: 'California Reds',
     teamId: 'california-reds',
-    totalAwards: 4,
+    totalAwards: 5,
     seasons: 'Season 2, Season 3, Season 4',
-    highlights: 'S4 Week 1 Winner (24 PTS, 11 REB, 83.3% FG); 7\'2" interior titan.'
-  },
-  {
-    player: 'Mo Alexander',
-    team: 'Los Angeles Dynamics',
-    teamId: 'los-angeles-dynamics',
-    totalAwards: 4,
-    seasons: 'Season 1, Season 2, Season 3',
-    highlights: '3-time DPOY; Defensive Triple Crown winner; Interior wall for Dynamics.'
+    highlights: 'S4 Week 1 & Week 3 Winner; 7\'2" interior titan for California.'
   },
   {
     player: 'Joshua Bowen',
@@ -563,6 +520,6 @@ export const ALL_TIME_POTW_LEADERS: HistoricalPOTWLeader[] = [
     teamId: 'los-angeles-dynamics',
     totalAwards: 3,
     seasons: 'Season 1, Season 2, Season 3',
-    highlights: 'All-time assists leader; Master floor general with 96 OVR.'
+    highlights: 'All-time 3-pointers made leader (212 3PM); Master floor general with 97 OVR.'
   }
 ];

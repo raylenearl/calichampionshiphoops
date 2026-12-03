@@ -361,7 +361,7 @@ const HIGHLIGHT_GAMES: GameHighlight[] = [
     secondaryPerformers: [
       { name: 'Mo Alexander', team: 'LA', stat: '14 PTS, 15 REB, 5 AST, 3 STL, 2 BLK (7-9 FG)' },
       { name: 'Adrian Pognotti', team: 'SAC', stat: '14 PTS, 7 REB, 4 STL, 1 BLK (5-11 FG)' },
-      { name: 'Erik Reynolds', team: 'SAC', stat: '11 PTS, 3 REB, 1 STL (4-11 FG)' },
+      { name: 'Edgar Reynolds', team: 'SAC', stat: '11 PTS, 3 REB, 1 STL (4-11 FG)' },
     ],
     badgeColor: 'from-amber-600 to-slate-900',
     tagIcon: 'zap',
@@ -429,7 +429,7 @@ const HIGHLIGHT_GAMES: GameHighlight[] = [
     headline: 'San Diego Strykers 65, California Reds 52',
     subheadline: 'Strykers Remain Unbeaten (6-0); Lockdown Defense Holds Reds to 1-of-11 (9%) From Deep',
     narrative:
-      'The San Diego Strykers (6-0) continued their perfect start to Season 4, defeating the California Reds (5-4) 65-52. DeAnte Gray paced the Strykers with 16 points and 6 rebounds, while A.J. Hinton added 13 points, 7 rebounds, 3 assists, and 3 steals. Ray Gamble provided 12 points and 3 blocks. After carrying a 30-29 edge into halftime, the Strykers pulled away with a 35-23 second-half charge and completely clamped the perimeter, holding California to 1-of-11 (9%) from deep. J. Gordon poured in 19 points off the bench for the Reds.',
+      'The San Diego Strykers (6-0) continued their perfect start to Season 4, defeating the California Reds (5-5) 65-52. DeAnte Gray paced the Strykers with 16 points and 6 rebounds, while A.J. Hinton added 13 points, 7 rebounds, 3 assists, and 3 steals. Ray Gamble provided 12 points and 3 blocks. After carrying a 30-29 edge into halftime, the Strykers pulled away with a 35-23 second-half charge and completely clamped the perimeter, holding California to 1-of-11 (9%) from deep. J. Gordon poured in 19 points off the bench for the Reds.',
     winner: {
       id: 'san-diego-strykers',
       name: 'San Diego Strykers',
@@ -441,7 +441,7 @@ const HIGHLIGHT_GAMES: GameHighlight[] = [
       id: 'california-reds',
       name: 'California Reds',
       score: 52,
-      record: '5-4 (6th)',
+      record: '5-5 (6th)',
       isHome: true,
     },
     quarters: [
@@ -637,7 +637,7 @@ const HIGHLIGHT_GAMES: GameHighlight[] = [
     ],
     secondaryPerformers: [
       { name: 'D. Gooden', team: 'SJ', stat: '15 PTS, 2 REB, 2 AST (5-8 FG, 1-1 3PT, 27 MIN)' },
-      { name: 'Austin Sloan', team: 'SJ', stat: '15 PTS, 8 REB, 3 STL, 4 BLK (6-8 FG, 25 MIN)' },
+      { name: 'Al Sloan', team: 'SJ', stat: '15 PTS, 8 REB, 3 STL, 4 BLK (6-8 FG, 25 MIN)' },
       { name: 'Shawn Roberts', team: 'CAL', stat: '15 PTS, 6 AST, 2 STL (4-13 FG, 6-7 FT, 25 MIN)' },
       { name: 'P. Waters', team: 'SJ', stat: '7 PTS, 3 REB, 1 STL (3-4 FG, 9 MIN)' },
       { name: 'D. Pittman', team: 'CAL', stat: '7 PTS, 1 REB (2-5 FG, 1-2 3PT, 6 MIN)' },
@@ -953,9 +953,9 @@ const HIGHLIGHT_GAMES: GameHighlight[] = [
     ],
     starPlayer: {
       name: 'Jamar Dean',
-      number: '#1',
+      number: '#10',
       team: 'Oakland Renegades',
-      position: 'G • 90 OVR',
+      position: 'G • 96 OVR',
       statline: '18 PTS • 6 REB • 4 AST • 1 STL (7-15 FG)',
       highlightPill: 'Game-Winning Surge • 5-0 Record',
       image: jDeanVsSdImg,

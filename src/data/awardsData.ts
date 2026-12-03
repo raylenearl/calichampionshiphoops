@@ -199,7 +199,7 @@ export const ALL_AWARDS: Award[] = [
     category: 'Offensive Player of the Year',
     player: 'Lamar Anderson',
     team: 'California Reds',
-    statDetails: '15.9 PPG | 3.8 APG | Playmaking & Perimeter Mastery',
+    statDetails: '15.9 PPG | 4.8 APG | Playmaking & Perimeter Mastery',
     description: 'Continued his offensive brilliance with elite shot creation, driving the California Reds high-powered offensive system.',
   },
   {
@@ -247,7 +247,7 @@ export const ALL_AWARDS: Award[] = [
     category: 'Coach of the Year',
     player: 'William Walker',
     team: 'California Reds',
-    statDetails: '19-3 Record | League-Best System',
+    statDetails: '16-6 Record | League-Best System',
     description: 'Orchestrated another dominant campaign for the California Reds, leading the association in win percentage.',
   },
   {

@@ -312,8 +312,8 @@ const FEATURED_STORIES: GameStory[] = [
     },
     quarterScores: [
       { period: 'Q1', team1: 18, team2: 12 },
-      { period: 'Q2', team1: 16, team2: 13 },
-      { period: 'Q3', team1: 18, team2: 14 },
+      { period: 'Q2', team1: 19, team2: 13 },
+      { period: 'Q3', team1: 15, team2: 14 },
       { period: 'Q4', team1: 24, team2: 12 },
     ],
     starPlayer: {
@@ -421,7 +421,7 @@ const FEATURED_STORIES: GameStory[] = [
       city: 'California',
       nickname: 'Reds',
       score: 52,
-      record: '5-4 (6th)',
+      record: '5-5 (6th)',
       isHome: true,
     },
     quarterScores: [
@@ -575,7 +575,7 @@ const FEATURED_STORIES: GameStory[] = [
     youtubeEmbedUrl: 'https://www.youtube.com/embed/Ck5v-GZXTGs?si=wa9BAUT5llsBvg1E',
     image: sjVsCalSloanVsRodmanImg,
     imageCaption:
-      'San Jose Tigersharks star Austin Sloan (#1) rises high for a contested mid-range jumper against California Reds forward Donald Rodman (#2). Sloan tallied 15 points, 3 steals, and 4 blocks, but California rallied for a 60-58 win.',
+      'San Jose Tigersharks star Al Sloan (#1) rises high for a contested mid-range jumper against California Reds forward Donald Rodman (#2). Sloan tallied 15 points, 3 steals, and 4 blocks, but California rallied for a 60-58 win.',
     winner: {
       id: 'california-reds',
       name: 'California Reds',
@@ -615,7 +615,7 @@ const FEATURED_STORIES: GameStory[] = [
     quote: {
       speaker: 'William Walker',
       role: 'Head Coach • California Reds (5-4 Record)',
-      text: 'That was gut-check time for our team. San Jose played phenomenal defense and Austin Sloan made everything tough around the rim, but our guys responded with a 19-13 fourth quarter. Andor was flawless with zero turnovers, and our free-throw shooting at 79% came through when we needed it most.',
+      text: 'That was gut-check time for our team. San Jose played phenomenal defense and Al Sloan made everything tough around the rim, but our guys responded with a 19-13 fourth quarter. Andor was flawless with zero turnovers, and our free-throw shooting at 79% came through when we needed it most.',
     },
   },
   {
@@ -669,7 +669,7 @@ const FEATURED_STORIES: GameStory[] = [
       { label: 'Frank Hackett', value: '13 PTS, 4 BLK', desc: '6-of-7 FG shooting, 6 REB, and 2 steals' },
     ],
     quote: {
-      speaker: 'Shawn Roberts',
+      speaker: 'Benjamin Nelson',
       role: 'Head Coach • Sacramento Stallions (1st Season 4 Win)',
       text: 'Our interior play was the difference tonight. Scoring 32 points in the paint, committing only 7 turnovers, and outscoring them 17-4 off turnovers is how we want Stallions basketball to look. Adrian Pognotti anchored us all night.',
     },

@@ -87,7 +87,7 @@ export const StandingsView: React.FC<StandingsViewProps> = ({
             </div>
             <p className="text-xs sm:text-sm text-slate-400 font-medium mt-1">
               {selectedSeason === 4
-                ? 'Official 12-franchise standings table, Top 8 playoff cutoff tracker, and preseason team power ratings.'
+                ? 'Official 12-franchise standings table, Top 8 playoff cutoff tracker, and live Season 4 standings & power rankings.'
                 : `Official regular season standings with playoff seeding markers, conference finishes, and win/loss records.`}
             </p>
           </div>
@@ -664,7 +664,7 @@ export const StandingsView: React.FC<StandingsViewProps> = ({
 
               <div className="pt-2 flex items-center justify-between border-t border-slate-800/60">
                 <span className="text-[11px] font-mono text-slate-400">
-                  {selectedSeason === 4 ? `Pre-Season Proj: ${team.ppg} PPG` : `Record: ${team.wins}-${team.losses}`}
+                  {selectedSeason === 4 ? `${team.wins}-${team.losses} • ${team.ppg.toFixed(1)} PPG` : `Record: ${team.wins}-${team.losses}`}
                 </span>
                 <span className="text-xs font-bold text-amber-400 flex items-center gap-1 group-hover:translate-x-0.5 transition-transform">
                   <span>View Franchise Hub</span>

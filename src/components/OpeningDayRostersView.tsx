@@ -200,7 +200,7 @@ export const OpeningDayRostersView: React.FC<OpeningDayRostersViewProps> = ({
                 Official Season 4
               </span>
               <span className="px-3 py-1 bg-slate-800 text-slate-300 rounded-full text-xs font-bold border border-slate-700">
-                12 Teams • 132 Players
+                12 Teams • {allS4Players.length} Players
               </span>
             </div>
             <h2 className="text-2xl sm:text-4xl font-black text-white tracking-tight">

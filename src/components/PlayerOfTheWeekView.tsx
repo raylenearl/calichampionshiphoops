@@ -25,7 +25,7 @@ export const PlayerOfTheWeekView: React.FC<PlayerOfTheWeekViewProps> = ({
   onSelectTeam,
   onNavigateToTab
 }) => {
-  const [selectedWeekId, setSelectedWeekId] = useState<string>('s4-week-2');
+  const [selectedWeekId, setSelectedWeekId] = useState<string>(POTW_WEEKS[0].id);
   const [copied, setCopied] = useState<boolean>(false);
   const [modalImage, setModalImage] = useState<{ src: string; title: string } | null>(null);
 

@@ -238,7 +238,7 @@ export const TeamSeasonModal: React.FC<TeamSeasonModalProps> = ({
                     {avgOvr ? `${avgOvr} OVR` : '78 OVR'}
                   </p>
                   <span className="text-[10px] text-slate-400 font-semibold">
-                    11-Man Opening Roster
+                    {rosterData?.players.length || 0}-Man Active Roster
                   </span>
                 </div>
 
@@ -259,10 +259,10 @@ export const TeamSeasonModal: React.FC<TeamSeasonModalProps> = ({
                     Rookie Influx
                   </span>
                   <p className="text-xl font-black text-cyan-400 font-mono">
-                    {rookieCount} <span className="text-xs text-slate-400">/ 11</span>
+                    {rookieCount} <span className="text-xs text-slate-400">/ {rosterData?.players.length || 0}</span>
                   </p>
                   <span className="text-[10px] text-slate-500 font-mono">
-                    {Math.round((rookieCount / 11) * 100)}% Roster Turnover
+                    {Math.round((rookieCount / (rosterData?.players.length || 1)) * 100)}% Rookie Share
                   </span>
                 </div>
               </div>
@@ -276,7 +276,7 @@ export const TeamSeasonModal: React.FC<TeamSeasonModalProps> = ({
                   </h4>
                 </div>
                 <p className="text-xs sm:text-sm text-slate-300 leading-relaxed">
-                  The {team.name} enter Season 4 under {rosterData?.coach} ({rosterData?.coachTenure}) with an overhauled 11-man opening day roster. Featuring key franchise anchors and an influx of drafted rookie talent, the team is primed for the new 22-game regular season campaign in the {team.conference} Conference.
+                  The {team.name} enter Season 4 under {rosterData?.coach} ({rosterData?.coachTenure}) with an overhauled {rosterData?.players.length || 0}-man active roster. Featuring key franchise anchors and an influx of drafted rookie talent, the team is primed for the 22-game regular season campaign in the {team.conference} Conference.
                 </p>
               </div>
             </div>

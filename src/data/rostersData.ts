@@ -165,7 +165,7 @@ export const SEASON_ROSTERS: Record<string, TeamAllRosters> = {
       players: [
         { number: '5', name: 'Kirk Barnes', position: 'PG/SG', ovr: 93, seasonYear: '4th Season', schoolOrNote: 'Florida State', age: 22, height: '6-1', weight: 190 },
         { number: '45', name: 'Andre Creek', position: 'C', ovr: 92, seasonYear: '4th Season', schoolOrNote: 'Santa Clara', age: 23, height: '7-4', weight: 285 },
-        { number: '19', name: 'Wes Taylor', position: 'SG/SF', ovr: 85, seasonYear: '2nd Season', schoolOrNote: 'Notre Dame', age: 20, height: '6-8', weight: 251 },
+        { number: '19', name: 'Wes Taylor', position: 'SG/SF', ovr: 85, seasonYear: '3rd Season', schoolOrNote: 'Notre Dame', age: 20, height: '6-8', weight: 251 },
         { number: '11', name: 'Tingus Atgusanas', position: 'PF', ovr: 80, seasonYear: 'Rookie', schoolOrNote: 'Latvia', age: 21, height: '6-10', weight: 260 },
         { number: '24', name: 'Kurt Hood', position: 'PF', ovr: 79, seasonYear: 'Free Agent Signing', schoolOrNote: 'Free Agent Signing (11/19/2029)', age: 23, height: '6-10', weight: 238, contract: '1 Yr / $1.45M' },
         { number: '2', name: 'Garrison Iverson', position: 'SF', ovr: 78, seasonYear: '2nd Season', schoolOrNote: 'South Carolina', age: 21, height: '6-7', weight: 215 },
@@ -249,7 +249,7 @@ export const SEASON_ROSTERS: Record<string, TeamAllRosters> = {
         { number: '37', name: 'Raymond Brewer', position: 'PF/SF', ovr: 74, seasonYear: 'Rookie', schoolOrNote: 'Texas A&M', age: 21, height: '6-8', weight: 235 },
         { number: '44', name: 'Bo Park', position: 'C', ovr: 73, seasonYear: 'Rookie', schoolOrNote: 'Gonzaga', age: 20, height: '6-10', weight: 261 },
         { number: '50', name: 'Nate Ferguson', position: 'SF/PF', ovr: 72, seasonYear: 'Rookie', schoolOrNote: 'DePaul', age: 23, height: '6-8', weight: 208 },
-        { number: '11', name: 'Geraldo Jones', position: 'PF/C', ovr: 72, seasonYear: 'Rookie', schoolOrNote: 'Cincinnati', age: 20, height: '6-8', weight: 238 },
+        { number: '11', name: 'Gerald Jones', position: 'PF/C', ovr: 72, seasonYear: 'Rookie', schoolOrNote: 'Cincinnati', age: 20, height: '6-8', weight: 238 },
         { number: '12', name: 'Kirk Carter', position: 'SG/SF', ovr: 71, seasonYear: 'Rookie', schoolOrNote: 'Creighton', age: 20, height: '6-5', weight: 238 },
         { number: '33', name: 'Andrew Woods', position: 'SF', ovr: 76, seasonYear: 'Rookie', schoolOrNote: 'UC Riverside', age: 20, height: '6-6', weight: 223, contract: '1 Yr / $1.45M' },
         { number: '24', name: 'Jaycee Moon', position: 'PG', ovr: 74, seasonYear: 'Rookie', schoolOrNote: 'Kent State', age: 21, height: '6-1', weight: 195, contract: '1 Yr / $1.45M' },
