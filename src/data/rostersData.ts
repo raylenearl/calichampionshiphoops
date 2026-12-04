@@ -164,7 +164,7 @@ export const SEASON_ROSTERS: Record<string, TeamAllRosters> = {
       coachTenure: '1st Season',
       players: [
         { number: '5', name: 'Kirk Barnes', position: 'PG/SG', ovr: 93, seasonYear: '4th Season', schoolOrNote: 'Florida State', age: 22, height: '6-1', weight: 190 },
-        { number: '45', name: 'Andre Creek', position: 'C', ovr: 92, seasonYear: '4th Season', schoolOrNote: 'Santa Clara', age: 23, height: '7-4', weight: 285 },
+        { number: '45', name: 'Andre Creek', position: 'C', ovr: 93, seasonYear: '4th Season', schoolOrNote: 'Santa Clara', age: 23, height: '7-4', weight: 285 },
         { number: '19', name: 'Wes Taylor', position: 'SG/SF', ovr: 85, seasonYear: '3rd Season', schoolOrNote: 'Notre Dame', age: 20, height: '6-8', weight: 251 },
         { number: '11', name: 'Tingus Atgusanas', position: 'PF', ovr: 80, seasonYear: 'Rookie', schoolOrNote: 'Latvia', age: 21, height: '6-10', weight: 260 },
         { number: '24', name: 'Kurt Hood', position: 'PF', ovr: 79, seasonYear: 'Free Agent Signing', schoolOrNote: 'Free Agent Signing (11/19/2029)', age: 23, height: '6-10', weight: 238, contract: '1 Yr / $1.45M' },
@@ -399,6 +399,7 @@ export const SEASON_ROSTERS: Record<string, TeamAllRosters> = {
       players: [
         { number: '44', name: 'Andor Marai', position: 'C', ovr: 93, seasonYear: '3rd Season', schoolOrNote: 'Hungary', age: 21, height: '7-2', weight: 269 },
         { number: '2', name: 'Donald Rodman', position: 'PF/C', ovr: 89, seasonYear: '3rd Season', schoolOrNote: 'High School', age: 22, height: '6-10', weight: 252 },
+        { number: '42', name: 'Casey Gibson', position: 'PG', ovr: 77, seasonYear: 'Rookie', schoolOrNote: 'UC Irvine (Undrafted)', age: 21, height: '6-6', weight: 214, personality: 'Neutral', contract: '1 Yr / $1.45M' },
         { number: '24', name: 'Jadon Gordon', position: 'PF/C', ovr: 77, seasonYear: 'Rookie', schoolOrNote: 'Kansas', age: 22, height: '6-11', weight: 242 },
         { number: '4', name: 'Stan Roberts', position: 'SG/PG', ovr: 76, seasonYear: 'Rookie', schoolOrNote: 'Miami (OH)', age: 21, height: '6-7', weight: 218 },
         { number: '33', name: 'Don Irving', position: 'SF/SG', ovr: 75, seasonYear: 'Rookie', schoolOrNote: 'Santa Clara', age: 22, height: '6-6', weight: 211 },
@@ -776,7 +777,7 @@ export const SEASON_ROSTERS: Record<string, TeamAllRosters> = {
         { number: '10', name: 'Leo Bass', position: 'C', ovr: 80, seasonYear: 'Rookie', schoolOrNote: 'San Jose State', age: 21, height: '7-0', weight: 263 },
         { number: '47', name: 'Joey Wilcox', position: 'C', ovr: 76, seasonYear: 'Rookie', schoolOrNote: 'Oakland', age: 21, height: '7-2', weight: 268 },
         { number: '25', name: 'Isaac Livingston', position: 'PF/C', ovr: 76, seasonYear: 'Rookie', schoolOrNote: 'Santa Clara', age: 21, height: '6-11', weight: 241 },
-        { number: '14', name: 'Gemini Jackson', position: 'PG', ovr: 74, seasonYear: 'Rookie', schoolOrNote: 'Kentucky', age: 18, height: '6-4', weight: 195 },
+        { number: '14', name: 'Gemini Jackson', position: 'PG', ovr: 73, seasonYear: 'Rookie', schoolOrNote: 'Kentucky', age: 18, height: '6-4', weight: 195 },
         { number: '18', name: 'Randall Dunleavy Sr.', position: 'PG/SG', ovr: 72, seasonYear: 'Rookie', schoolOrNote: 'New Mexico', age: 21, height: '6-2', weight: 220 },
         { number: '30', name: 'Zac Dawson', position: 'PF/SF', ovr: 72, seasonYear: 'Rookie', schoolOrNote: 'USC', age: 23, height: '6-11', weight: 262 },
         { number: '39', name: 'Aricinto D\'Angelo', position: 'PF', ovr: 71, seasonYear: 'Rookie', schoolOrNote: 'Italy', age: 21, height: '6-6', weight: 221 },
@@ -847,7 +848,7 @@ export const SEASON_ROSTERS: Record<string, TeamAllRosters> = {
       coachTenure: '1st Season',
       players: [
         { number: '21', name: 'A.J. Hinton', position: 'SG/PG', ovr: 99, seasonYear: '4th Season', schoolOrNote: 'Crawford High', age: 22, height: '6-3', weight: 200 },
-        { number: '34', name: 'DeAnte Gray', position: 'SF/PF', ovr: 96, seasonYear: '4th Season', schoolOrNote: 'San Diego High', age: 22, height: '6-4', weight: 275 },
+        { number: '34', name: 'DeAnte Gray', position: 'SF/PF', ovr: 95, seasonYear: '4th Season', schoolOrNote: 'San Diego High', age: 22, height: '6-4', weight: 275 },
         { number: '84', name: 'Ray Gambino Gamble', position: 'PG', ovr: 94, seasonYear: '4th Season', schoolOrNote: 'Miami (FL)', age: 24, height: '6-6', weight: 210 },
         { number: '13', name: 'Johnny Galloway', position: 'PF/SF', ovr: 88, seasonYear: '4th Season', schoolOrNote: 'Portland State', age: 20, height: '6-5', weight: 240 },
         { number: '44', name: 'Carl Marshall', position: 'C/PF', ovr: 81, seasonYear: 'Rookie', schoolOrNote: 'Georgia', age: 21, height: '6-11', weight: 247 },

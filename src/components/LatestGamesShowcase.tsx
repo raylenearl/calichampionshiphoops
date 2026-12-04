@@ -113,7 +113,7 @@ const HIGHLIGHT_GAMES: GameHighlight[] = [
       id: 'san-francisco-knights',
       name: 'San Francisco Knights',
       score: 47,
-      record: '0-9',
+      record: '0-8',
       isHome: true,
     },
     quarters: [
@@ -153,21 +153,21 @@ const HIGHLIGHT_GAMES: GameHighlight[] = [
     articleId: 's4-g37-renegades-outlast-enterprise-reece-daugherty-44',
     date: 'Nov 28 • Season 4',
     headline: 'Oakland Renegades 70, Golden State Enterprise 63',
-    subheadline: 'Alonzo Reece Scores 29 (9-12 FG, 5-6 3PT) & Bench Blitz (22-4) Keeps Oakland 8-0 Despite Carlton Daugherty’s 44 PTS',
+    subheadline: 'Alonzo Reece Scores 29 (9-12 FG, 5-6 3PT) & Bench Blitz (22-4) Keeps Oakland 7-0 Despite Carlton Daugherty’s 44 PTS',
     narrative:
-      'The Oakland Renegades (8-0) remained undefeated atop the CCH standings with a 70-63 home victory over the Golden State Enterprise (3-2). Alonzo Reece poured in 29 points on 9-of-12 shooting (5-6 3PT, 6-6 FT) with 4 rebounds and 2 blocks, while Jaycee Moon sparked a 22-4 bench scoring edge with 11 points and Oakland closed on a 20-14 fourth quarter. Golden State rookie Carlton Daugherty erupted for a Season 4-high 44 points (16-31 FG, 7-16 3PT, 5-5 FT) alongside Cameron Barkley’s 9 points and 14 rebounds (7 offensive), but the rest of the Enterprise roster combined for just 10 points.',
+      'The Oakland Renegades (7-0) remained undefeated atop the CCH standings with a 70-63 home victory over the Golden State Enterprise (3-2). Alonzo Reece poured in 29 points on 9-of-12 shooting (5-6 3PT, 6-6 FT) with 4 rebounds and 2 blocks, while Jaycee Moon sparked a 22-4 bench scoring edge with 11 points and Oakland closed on a 20-14 fourth quarter. Golden State rookie Carlton Daugherty erupted for a Season 4-high 44 points (16-31 FG, 7-16 3PT, 5-5 FT) alongside Cameron Barkley’s 9 points and 14 rebounds (7 offensive), but the rest of the Enterprise roster combined for just 10 points.',
     winner: {
       id: 'oakland-renegades',
       name: 'Oakland Renegades',
       score: 70,
-      record: '8-0 (1st)',
+      record: '7-0 (T-1st)',
       isHome: true,
     },
     loser: {
       id: 'golden-state-enterprise',
       name: 'Golden State Enterprise',
       score: 63,
-      record: '3-2 (4th)',
+      record: '3-2 (6th)',
       isHome: false,
     },
     quarters: [
@@ -182,7 +182,7 @@ const HIGHLIGHT_GAMES: GameHighlight[] = [
       team: 'Oakland Renegades',
       position: 'PG/SG',
       statline: '29 PTS (9-12 FG, 5-6 3PT, 6-6 FT) • 4 REB • 2 BLK • 0 FLS',
-      highlightPill: 'POTG 29 PTS • Oakland Moves to 8-0',
+      highlightPill: 'POTG 29 PTS • Oakland Moves to 7-0',
       image: '/assets/aistudio/NBA_2K26_2026-12-03_22-10-55_5c0865dd.png',
     },
     keyStats: [
@@ -199,7 +199,7 @@ const HIGHLIGHT_GAMES: GameHighlight[] = [
     ],
     badgeColor: 'from-amber-600 to-slate-900',
     tagIcon: 'flame',
-    tagText: 'Reece 29 PTS vs. Daugherty 44 PTS • OAK 8-0',
+    tagText: 'Reece 29 PTS vs. Daugherty 44 PTS • OAK 7-0',
     youtubeUrl: 'https://www.youtube.com/watch?v=RgQqbS5QfNo',
   },
   {
@@ -266,12 +266,12 @@ const HIGHLIGHT_GAMES: GameHighlight[] = [
     headline: 'Los Angeles Dynamics 70, Anaheim Admirals 43',
     subheadline: 'McMichael Jr. Drops 25 PTS (6-13 3PT) & Alexander Goes 7-8 FG as Dynamics Win 4th Straight',
     narrative:
-      'The Los Angeles Dynamics (7-2) rolled to a fourth straight win with a 70-43 road dismantling of the Anaheim Admirals (1-4). LA jumped out 25-13 in Q1 on 6-of-9 three-point shooting with zero turnovers and led 40-22 at the half. Jack McMichael Jr. paced all scorers with 25 points (6-13 3PT) and 5 assists, Mo Alexander chipped in 15 points (7-8 FG) and 8 rebounds, Reggie Forte logged 4 steals and 2 blocks, and newcomer Ronnie George debuted with 2 points and 2 assists.',
+      'The Los Angeles Dynamics (5-2) rolled to a fourth straight win with a 70-43 road dismantling of the Anaheim Admirals (1-4). LA jumped out 25-13 in Q1 on 6-of-9 three-point shooting with zero turnovers and led 40-22 at the half. Jack McMichael Jr. paced all scorers with 25 points (6-13 3PT) and 5 assists, Mo Alexander chipped in 15 points (7-8 FG) and 8 rebounds, Reggie Forte logged 4 steals and 2 blocks, and newcomer Ronnie George debuted with 2 points and 2 assists.',
     winner: {
       id: 'los-angeles-dynamics',
       name: 'Los Angeles Dynamics',
       score: 70,
-      record: '7-2 (3rd)',
+      record: '5-2 (3rd)',
       isHome: false,
     },
     loser: {
@@ -311,7 +311,7 @@ const HIGHLIGHT_GAMES: GameHighlight[] = [
     ],
     badgeColor: 'from-blue-600 to-slate-900',
     tagIcon: 'zap',
-    tagText: 'Dynamics 7-2 • 27-Pt Road Rout',
+    tagText: 'Dynamics 5-2 • 27-Pt Road Rout',
   },
   {
     id: 'game-35b',
@@ -326,7 +326,7 @@ const HIGHLIGHT_GAMES: GameHighlight[] = [
       id: 'sacramento-stallions',
       name: 'Sacramento Stallions',
       score: 53,
-      record: '2-6 (9th)',
+      record: '2-4 (8th)',
       isHome: true,
     },
     loser: {

@@ -101,7 +101,7 @@ const NOV_28_STORIES: GameStory[] = [
     status: 'final',
     badgeTag: '★ S4 REGULAR SEASON • NOV 28 COVER STORY',
     badgeColor: 'border-amber-500/60 bg-amber-500/20 text-amber-300',
-    title: 'Renegades Stay Perfect at 8-0 Behind Reece’s 29 Points & 22-4 Bench Blitz, Outlasting Daugherty’s 44-Point Explosion 70-63',
+    title: 'Renegades Stay Perfect at 7-0 Behind Reece’s 29 Points & 22-4 Bench Blitz, Outlasting Daugherty’s 44-Point Explosion 70-63',
     subtitle:
       'Alonzo Reece shoots 9-of-12 (5-6 3PT, 6-6 FT) for 29 points and Oakland closes with a 20-14 fourth quarter to withstand Carlton Daugherty’s Season 4-high 44 points and Cameron Barkley’s 14 rebounds.',
     youtubeUrl: 'https://www.youtube.com/watch?v=RgQqbS5QfNo',
@@ -109,7 +109,7 @@ const NOV_28_STORIES: GameStory[] = [
     date: 'Nov 28 • Season 4 Regular Season',
     image: '/assets/aistudio/NBA_2K26_2026-12-03_22-10-55_5c0865dd.png',
     imageCaption:
-      'Oakland Renegades guard Alonzo Reece (#22) elevates in the lane against Jud Thompson (#17) during his 29-point, 9-of-12 shooting masterclass to keep Oakland unbeaten at 8-0.',
+      'Oakland Renegades guard Alonzo Reece (#22) elevates in the lane against Jud Thompson (#17) during his 29-point, 9-of-12 shooting masterclass to keep Oakland unbeaten at 7-0.',
     coverOptions: [
       {
         url: '/assets/aistudio/NBA_2K26_2026-12-03_22-10-55_5c0865dd.png',
@@ -156,7 +156,7 @@ const NOV_28_STORIES: GameStory[] = [
       city: 'Oakland',
       nickname: 'Renegades',
       score: 70,
-      record: '8-0 (1st)',
+      record: '7-0 (T-1st)',
       isHome: true,
     },
     loser: {
@@ -165,7 +165,7 @@ const NOV_28_STORIES: GameStory[] = [
       city: 'Golden State',
       nickname: 'Enterprise',
       score: 63,
-      record: '3-2 (4th)',
+      record: '3-2 (6th)',
       isHome: false,
     },
     quarterScores: [
@@ -179,7 +179,7 @@ const NOV_28_STORIES: GameStory[] = [
       team: 'Oakland Renegades',
       statline: '29 PTS (9-12 FG, 5-6 3PT, 6-6 FT) • 4 REB • 2 BLK • 0 FLS',
       highlight:
-        'Delivered a surgical 29-point outing on 75% shooting to outduel Carlton Daugherty’s 44-point night and lift Oakland to an unbeaten 8-0.',
+        'Delivered a surgical 29-point outing on 75% shooting to outduel Carlton Daugherty’s 44-point night and lift Oakland to an unbeaten 7-0.',
     },
     keyStats: [
       { label: 'Alonzo Reece (OAK)', value: '29 PTS, 5-6 3PT', desc: '9-12 FG, 6-6 FT, 4 REB, 2 BLK as POTG' },
@@ -189,8 +189,8 @@ const NOV_28_STORIES: GameStory[] = [
     ],
     quote: {
       speaker: 'Alonzo Reece',
-      role: 'Guard • Oakland Renegades (8-0 Record • 1st in CCH)',
-      text: 'Carlton Daugherty was hitting everything tonight, so we knew we had to match his shot-making and trust our depth. Jaycee gave us a huge spark off the bench, Jamar stayed poised with six assists and clutch free throws, and our fourth-quarter defense closed the door to get us to 8-0.',
+      role: 'Guard • Oakland Renegades (7-0 Record • T-1st in CCH)',
+      text: 'Carlton Daugherty was hitting everything tonight, so we knew we had to match his shot-making and trust our depth. Jaycee gave us a huge spark off the bench, Jamar stayed poised with six assists and clutch free throws, and our fourth-quarter defense closed the door to get us to 7-0.',
     },
   },
   {
@@ -256,7 +256,7 @@ const NOV_28_STORIES: GameStory[] = [
       city: 'California',
       nickname: 'Reds',
       score: 69,
-      record: '6-5 (6th)',
+      record: '6-5 (4th)',
       isHome: false,
     },
     loser: {
@@ -265,7 +265,7 @@ const NOV_28_STORIES: GameStory[] = [
       city: 'San Francisco',
       nickname: 'Knights',
       score: 47,
-      record: '0-9 (12th)',
+      record: '0-8 (12th)',
       isHome: true,
     },
     quarterScores: [

@@ -134,9 +134,125 @@ export interface CCHNewsArticle {
 
 export const CCH_NEWS_ARTICLES: CCHNewsArticle[] = [
   {
+    id: 's4-nov29-standings-leaders-casey-gibson-signing',
+    title: 'Season 4 League Update (Nov 29): Reds Sign 77 OVR PG Casey Gibson; Daugherty (28.4 PPG), Barkley (12.0 RPG) & Pierce (5.5 APG / 2.5 SPG) Pace Stat Leaders as Strykers & Renegades Share Top Spot at 7-0',
+    subtitle: 'California adds 6\'6" UC Irvine guard Casey Gibson on a 1-year, $1.45M deal while official Nov 29 Association Standings and Per-Game League Leaders reshape the Season 4 race ahead of LA (5-2) @ SD (2-3).',
+    date: 'Season 4 League Update • Nov 29',
+    season: 4,
+    category: 'feature',
+    featured: true,
+    author: 'CCH League Wire & Stats Bureau',
+    readTime: '6 min read',
+    imageUrl: '/assets/aistudio/NBA_2K26_2026-12-03_23-08-19_7ff93157.png',
+    imageCaption: 'Official League News: California Reds sign undrafted UC Irvine point guard Casey Gibson (#42, 77 OVR, 6\'6", 214 lbs) to a 1-year, $1.45M contract on Nov 29.',
+    secondaryImage: '/assets/aistudio/NBA_2K26_2026-12-03_23-11-44_30d1d726.png',
+    secondaryImageCaption: 'Official Nov 29 Association Team Standings: San Diego Strykers (7-0, +23.6 DIFF) and Oakland Renegades (7-0, +14.3 DIFF) share the best record in Cali Championship Hoops.',
+    galleryImages: [
+      {
+        url: '/assets/aistudio/NBA_2K26_2026-12-03_23-08-19_7ff93157.png',
+        caption: 'Breaking Signing: California Reds sign 77 OVR rookie PG Casey Gibson (UC Irvine) to a 1-year, $1.45M contract.',
+        tag: 'Transaction Wire',
+      },
+      {
+        url: '/assets/aistudio/NBA_2K26_2026-12-03_23-11-44_30d1d726.png',
+        caption: 'Official Nov 29 CCH Standings (Top 9): San Diego Strykers (7-0) and Oakland Renegades (7-0) lead the league.',
+        tag: 'Standings • Top 9',
+      },
+      {
+        url: '/assets/aistudio/NBA_2K26_2026-12-03_23-11-42_f6d6bb12.png',
+        caption: 'Official Nov 29 CCH Standings (Seeds 4–12): California Reds hold #4 at 6-5 while San Francisco searches for its first win at 0-8.',
+        tag: 'Standings • Full Table',
+      },
+      {
+        url: '/assets/aistudio/NBA_2K26_2026-12-03_23-09-13_3e4ea6a2.png',
+        caption: 'Scoring Leaders: Golden State #1 pick Carlton Daugherty surges to #1 overall at 28.4 PPG after his 44-point night at Oakland.',
+        tag: 'PPG Leaders',
+      },
+      {
+        url: '/assets/aistudio/NBA_2K26_2026-12-03_23-09-15_ad30da43.png',
+        caption: 'Rebounding Leaders: Cameron Barkley (12.0 RPG) edges Andor Marai (10.9 RPG) and Mo Alexander (9.6 RPG).',
+        tag: 'RPG Leaders',
+      },
+      {
+        url: '/assets/aistudio/NBA_2K26_2026-12-03_23-09-18_a8c964bd.png',
+        caption: 'Assists Leaders: San Jose’s Malique Pierce leads the CCH at 5.5 APG ahead of Gemini Jackson (4.7) and Stan Roberts (4.4).',
+        tag: 'APG Leaders',
+      },
+      {
+        url: '/assets/aistudio/NBA_2K26_2026-12-03_23-09-21_4cb6a47a.png',
+        caption: 'Steals Leaders: Malique Pierce completes a rare playmaking-defense double at 2.5 SPG ahead of A.J. Hinton (2.4 SPG).',
+        tag: 'SPG Leaders',
+      },
+      {
+        url: '/assets/aistudio/NBA_2K26_2026-12-03_23-09-26_7be9feab.png',
+        caption: 'Blocks Leaders: Sabrewolves center Andre Creek (93 OVR) tops the league at 1.8 BPG.',
+        tag: 'BPG Leaders',
+      },
+      {
+        url: '/assets/aistudio/NBA_2K26_2026-12-03_23-09-33_d4b3f452.png',
+        caption: 'Field Goal % Leaders: Andre Creek dominates efficiency at .806 FG% ahead of Mo Alexander (.691) and Andor Marai (.667).',
+        tag: 'FG% Leaders',
+      },
+      {
+        url: '/assets/aistudio/NBA_2K26_2026-12-03_23-09-42_7419ab29.png',
+        caption: '3-Point % Leaders: DeAnte Gray leads all qualified shooters at .632 3PT% ahead of Alonzo Reece (.560).',
+        tag: '3P% Leaders',
+      },
+      {
+        url: '/assets/aistudio/NBA_2K26_2026-12-03_23-09-44_f4a2cc0b.png',
+        caption: '3-Pointers Made Leaders: Carlton Daugherty (5.0 3PM/G) and A.J. Hinton (4.9 3PM/G) separate from the field.',
+        tag: '3PM Leaders',
+      },
+      {
+        url: '/assets/aistudio/NBA_2K26_2026-12-03_23-09-49_3a63fc4a.png',
+        caption: 'Free Throw % Leaders: Five players remain spotless at 1.000 FT%, led in volume by R.J. Rush (5.3/5.3) and Alonzo Reece (3.0/3.0).',
+        tag: 'FT% Leaders',
+      },
+      {
+        url: '/assets/aistudio/NBA_2K26_2026-12-03_23-10-02_87c21047.png',
+        caption: 'Plus/Minus Leaders: All five San Diego Strykers starters occupy the top five spots in the CCH, paced by A.J. Hinton (+22.4).',
+        tag: '+/- Leaders',
+      },
+    ],
+    headlineQuote:
+      'Following Nov 28 wins by Oakland and California, the Strykers (7-0) and Renegades (7-0) sit deadlocked atop the CCH standings, Carlton Daugherty leads the league in scoring (28.4 PPG), and the Reds reinforce their backcourt with 77 OVR rookie PG Casey Gibson.',
+    contentParagraphs: [
+      'CALIFORNIA — With 38 games in the books across Season 4 and Los Angeles (5-2) set to visit the San Diego Sabrewolves (2-3) on November 29 at San Diego Arena, Cali Championship Hoops has released its latest official standings, per-game league leaderboards, and transaction wire.',
+      'BREAKING TRANSACTION — CALIFORNIA REDS SIGN PG CASEY GIBSON (77 OVR):\nFresh off climbing back above .500 at 6-5 with a 69-47 road win in San Francisco, the California Reds made an immediate backcourt splash on November 29, signing undrafted rookie point guard Casey Gibson to a 1-year, $1.45 million contract. Standing 6\'6" and 214 lbs out of UC Irvine, the 21-year-old (#42, Neutral personality) gives Head Coach William Walker a major size and rating boost (77 OVR) alongside Andor Marai (22.1 PPG, 10.9 RPG), Donald Rodman, and Stan Roberts (4.4 APG).',
+      'OFFICIAL SEASON 4 STANDINGS (AS OF NOV 29 • 38 GAMES PLAYED):\n1. San Diego Strykers: 7-0 (1.000) | GB: -- | Home 4-0, Road 3-0 | Conf 6-0 | 76.6 PPG / 53.0 PAPG (+23.6) | Won 7 | #1 Power Rank\n2. Oakland Renegades: 7-0 (1.000) | GB: -- | Home 4-0, Road 3-0 | Conf 4-0 | 67.7 PPG / 53.4 PAPG (+14.3) | Won 7\n3. Los Angeles Dynamics: 5-2 (.714) | GB: 2.0 | Home 2-1, Road 3-1 | Conf 3-2 | 64.7 PPG / 57.4 PAPG (+7.3) | Won 4\n4. California Reds: 6-5 (.545) | GB: 3.0 | Home 3-3, Road 3-2 | Conf 2-3 | 59.5 PPG / 61.8 PAPG (-2.4) | Won 1\n5. Fresno Mad Dogs: 4-3 (.571) | GB: 3.0 | Home 2-1, Road 2-2 | Conf 4-1 | 60.9 PPG / 59.0 PAPG (+1.9) | Lost 2\n6. Golden State Enterprise: 3-2 (.600) | GB: 3.0 | Home 1-1, Road 2-1 | Conf 0-2 | 65.8 PPG / 61.2 PAPG (+4.6) | Lost 1\n7. San Diego Sabrewolves: 2-3 (.400) | GB: 4.0 | Home 1-2, Road 1-1 | Conf 0-1 | 54.8 PPG / 58.6 PAPG (-3.8) | Won 1\n8. Sacramento Stallions: 2-4 (.333) | GB: 4.5 | Home 1-0, Road 1-4 | Conf 2-2 | 49.5 PPG / 57.2 PAPG (-7.7) | Won 1\n9. San Jose Tigersharks: 1-3 (.250) | GB: 4.5 | Home 0-0, Road 1-3 | Conf 0-1 | 52.8 PPG / 53.8 PAPG (-1.0) | Won 1\n10. Anaheim Admirals: 1-4 (.200) | GB: 5.0 | Home 1-3, Road 0-1 | Conf 0-2 | 47.8 PPG / 67.0 PAPG (-19.2) | Lost 2\n11. Long Beach Vipers: 0-4 (.000) | GB: 5.5 | Home 0-3, Road 0-1 | Conf 0-3 | 55.3 PPG / 67.2 PAPG (-12.0) | Lost 4\n12. San Francisco Knights: 0-8 (.000) | GB: 7.5 | Home 0-5, Road 0-3 | Conf 0-4 | 50.6 PPG / 64.7 PAPG (-14.1) | Lost 8',
+      'OFFICIAL SEASON 4 PER-GAME LEAGUE LEADERS (NOV 29):\n• Points Per Game (PPG): 1. Carlton Daugherty (GS) 28.4 | 2. Andor Marai (CAL) 22.1 | 3. A.J. Hinton (SDS) 21.1 | 4. Lloyd Boomer (FRE) 19.6 | 5. Jamar Dean (OAK) 19.1\n• Rebounds Per Game (RPG): 1. Cameron Barkley (GS) 12.0 | 2. Andor Marai (CAL) 10.9 | 3. Mo Alexander (LA) 9.6 | 4. J.C. McMillan (LB) 9.5 | 5. Jesse Wingate (ANA) 9.4\n• Assists Per Game (APG): 1. Malique Pierce (SJ) 5.5 | 2. Gemini Jackson (SAC) 4.7 | 3. Stan Roberts (CAL) 4.4 | 4. Jud Thompson (GS) 4.2 | 5. Ray Gamble (SDS) 4.0\n• Steals Per Game (SPG): 1. Malique Pierce (SJ) 2.5 | 2. A.J. Hinton (SDS) 2.4 | 3. Andor Marai (CAL) 1.9 | 4. Adrian Pognotti (SAC) 1.8 | T-5. Joshua Bowen (OAK) & Carson Graham (FRE) 1.7\n• Blocks Per Game (BPG): 1. Andre Creek (SD) 1.8 | T-2. Mo Alexander (LA), Al Sloan (SJ), Maxwell Mayo (LB) 1.3 | 5. Pete Dantley (ANA) 1.2',
+      'SHOOTING EFFICIENCY, VOLUME & IMPACT LEADERS:\n• Field Goal %: 1. Andre Creek (SD) .806 | 2. Mo Alexander (LA) .691 | 3. Andor Marai (CAL) .667 | 4. Al Sloan (SJ) .649 | 5. Joshua Bowen (OAK) .647\n• 3-Point %: 1. DeAnte Gray (SDS) .632 | 2. Alonzo Reece (OAK) .560 | T-3. Luke Davidson (FRE) & Alan Perben (SD) .556 | 5. A.J. Hinton (SDS) .540\n• 3-Pointers Made / Attempted: 1. Carlton Daugherty (GS) 5.0 / 10.8 | 2. A.J. Hinton (SDS) 4.9 / 9.0 | 3. Stephan Sirven (ANA) 2.2 / 7.2\n• Free Throw % (5-Way Tie at 1.000): R.J. Rush (5.3/5.3), Alonzo Reece (3.0/3.0), Kirk Barnes (2.4/2.4), Stephan Sirven (2.4/2.4), Kirk Tinsley (1.6/1.6); #6 Jack McMichael Jr. (.963), #7 Lloyd Boomer (.943), #8 Jamar Dean (.906)\n• Free Throws Made: 1. R.J. Rush (LA) 5.3 | 2. Lloyd Boomer (FRE) 4.7 | 3. Jamar Dean (OAK) 4.1 | 4. Grok Wilkens (LB) 4.0 | 5. Jack McMichael Jr. (LA) 3.7\n• Minutes Per Game: 1. Kirk Tinsley (ANA) 27.6 | 2. J.C. McMillan (LB) 27.5 | 3. Carlton Daugherty (GS) 27.4 | T-4. Dell Gooden (SJ) & Andor Marai (CAL) 26.5\n• Plus/Minus (+/-): Strykers sweep top 5 — 1. A.J. Hinton (+22.4), T-2. Ray Gamble & Johnny Galloway (+21.1), 4. Carl Marshall (+19.3), 5. DeAnte Gray (+18.9); followed by Oakland’s Alonzo Reece (+16.4), Jamar Dean (+15.1), and Joshua Bowen (+14.3).',
+      'UP NEXT ON THE SCHEDULE (NOV 29):\nLos Angeles Dynamics (5-2, Won 4) travel to San Diego Arena to face the San Diego Sabrewolves (2-3, Won 1) at 1:00 PM in a Southern Cali showdown pitting Mo Alexander (9.6 RPG, .691 FG%) and R.J. Rush (16.0 PPG, 1.000 FT%) against league FG% and blocks leader Andre Creek (12.0 PPG, .806 FG%, 1.8 BPG).',
+    ],
+    quotes: [
+      {
+        speaker: 'California Reds',
+        title: 'Official Team Statement • Nov 29, 2029',
+        quote: 'It\'s a done deal, folks! Casey Gibson is joining us on a 1yr/$1.45M deal. Welcome!',
+      },
+      {
+        speaker: 'Kendra Andrews',
+        title: 'CCH League Insider • Transaction Wire',
+        quote: 'Casey Gibson decides to join the Reds on a 1yr/$1.45M contract.',
+      },
+    ],
+    playerStats: [
+      { player: 'Casey Gibson (NEW SIGNING)', team: 'California Reds', stat: '#42 PG • 77 OVR • 6\'6", 214 lbs • Age 21 • UC Irvine • 1 Yr / $1.45M' },
+      { player: 'Carlton Daugherty (PPG & 3PM)', team: 'Golden State Enterprise', stat: '28.4 PPG (#1) • 10.2 FGM (#1) • 5.0 3PM/G (#1) • 27.4 MPG (#3)' },
+      { player: 'Cameron Barkley (RPG)', team: 'Golden State Enterprise', stat: '12.0 RPG (#1) • 1.6 SPG (#7) • 5 GP' },
+      { player: 'Malique Pierce (APG & SPG)', team: 'San Jose Tigersharks', stat: '5.5 APG (#1) • 2.5 SPG (#1) • 4 GP' },
+      { player: 'Andre Creek (FG% & BPG)', team: 'San Diego Sabrewolves', stat: '.806 FG% (#1) • 1.8 BPG (#1) • 12.0 PPG • 93 OVR' },
+      { player: 'DeAnte Gray (3PT%)', team: 'San Diego Strykers', stat: '.632 3PT% (#1) • .613 FG% (#6) • +18.9 +/- (#5) • 95 OVR' },
+      { player: 'A.J. Hinton (+/-)', team: 'San Diego Strykers', stat: '+22.4 +/- (#1) • 21.1 PPG (#3) • 2.4 SPG (#2) • 4.9 3PM (#2) • .540 3PT%' },
+      { player: 'R.J. Rush (FT% & FTM)', team: 'Los Angeles Dynamics', stat: '1.000 FT% (T-1st) • 5.3 FTM/G (#1) • 16.0 PPG (#7) • 3.6 APG' },
+      { player: 'Andor Marai (2-Way Anchor)', team: 'California Reds', stat: '22.1 PPG (#2) • 10.9 RPG (#2) • 1.9 SPG (#3) • .667 FG% (#3) • 11 GP' },
+      { player: 'Kirk Tinsley (MPG & FT%)', team: 'Anaheim Admirals', stat: '27.6 MPG (#1) • 1.000 FT% (T-1st) • .538 3PT% (#6)' },
+    ],
+  },
+  {
     id: 's4-g38-reds-rout-knights-marai-22-21-record',
     title: 'Andor Marai Ties All-Time CCH Rebound Record (21 REB) With Monster 22-Point Double-Double as Reds Rout Knights 69-47',
-    subtitle: 'California dominates the paint (40-28) and the glass (41-25) while closing on a 20-9 fourth-quarter blitz to climb back above .500 at 6-5 and drop San Francisco to 0-9.',
+    subtitle: 'California dominates the paint (40-28) and the glass (41-25) while closing on a 20-9 fourth-quarter blitz to climb back above .500 at 6-5 and drop San Francisco to 0-8.',
     date: 'Season 4 Recap • Nov 28',
     season: 4,
     category: 'recap',
@@ -217,7 +333,7 @@ export const CCH_NEWS_ARTICLES: CCHNewsArticle[] = [
     headlineQuote:
       'Coach challenged us to own the glass and protect the rim for all four quarters. Grabbing 21 rebounds and winning the paint 40-28 gave us total control from the opening tip.',
     contentParagraphs: [
-      'SAN FRANCISCO, CA — Just two days after Sacramento’s Adrian Pognotti set the all-time Cali Championship Hoops single-game rebounding record with 21 boards, California Reds superstar center Andor Marai matched the mark on the road. Marai delivered an unforgettable 22-point, 21-rebound masterpiece to power the California Reds (6-5) to a commanding 69-47 road victory over the winless San Francisco Knights (0-9) in front of a 94% attendance crowd in the Nov 28 nightcap.',
+      'SAN FRANCISCO, CA — Just two days after Sacramento’s Adrian Pognotti set the all-time Cali Championship Hoops single-game rebounding record with 21 boards, California Reds superstar center Andor Marai matched the mark on the road. Marai delivered an unforgettable 22-point, 21-rebound masterpiece to power the California Reds (6-5) to a commanding 69-47 road victory over the winless San Francisco Knights (0-8) in front of a 94% attendance crowd in the Nov 28 nightcap.',
       'HOW IT WAS WON:\nCalifornia set the physical tone immediately with a 17-9 first quarter and never relinquished control, building a lead as large as 24 points while allowing San Francisco a maximum lead of just 2. Though the Knights battled to a 14-14 tie in the second quarter (31-23 Reds at halftime) and stayed within striking distance through a 18-15 third frame, the Reds shifted into another gear after the break. California outscored San Francisco 38-24 in the second half on scorching 59% shooting (16-of-27 FG) and shut the door with a 20-9 fourth quarter. Across the full 32 minutes, the Reds shot 53% (28-of-53) to the Knights’ 37% (20-of-54), owned points in the paint (40-28), crushed second-chance opportunities (12-2), dominated total rebounds (41-25, including 10-5 offensive boards), and swatted 9 shots to San Francisco’s 2 — including a 6-0 second-half block advantage.',
       'PLAYER OF THE GAME — ANDOR MARAI (CALIFORNIA REDS):\nMarai was an unstoppable force on both ends of the floor, logging 22 points on 11-of-15 shooting (73.3% FG), an all-time CCH record-tying 21 rebounds (4 offensive), 4 assists, 2 steals, 1 block, and zero personal fouls in 25 minutes. His 21 boards equal Adrian Pognotti’s Nov 26 single-game record against Fresno and gave California its first 20-20 game of Season 4.',
       'KEY SUPPORTING PERFORMANCES:\n• Stan Roberts (CAL): Provided vital perimeter spacing with 14 points on 5-of-9 shooting (3-of-7 3PT, 1-of-2 FT), 3 assists, and 1 steal in 24 minutes.\n• Jadon Gordon (CAL): Fueled California’s 20-point bench with 9 points (4-9 FG), 4 rebounds, 1 steal, and 1 block in 14 minutes.\n• Malik GPT Holman (CAL): Anchored the Reds’ rim protection with a game-high 4 blocks alongside 4 points (2-2 FG), 2 assists, and 1 rebound in 23 minutes.\n• Kyle Robinson (CAL): Directed the offense cleanly with 7 points (2-6 FG, 1-3 3PT, 2-2 FT), 3 rebounds, 3 assists, 1 block, and zero turnovers.\n• Ed Burks (SF): Led San Francisco with 13 points (5-15 FG, 1-5 3PT, 2-2 FT), 2 assists, and 1 rebound.\n• Erik Higgins (SF): Turned in an efficient all-around line with 9 points (4-7 FG, 1-1 3PT), 5 rebounds, 4 assists, and zero turnovers in 23 minutes.\n• Gheorghe Stefan (SF): Added 9 points (4-8 FG), 3 rebounds, and 3 assists in 15 minutes off the bench.\n• Rolando Coleman (SF): Made his Knights debut with 1 minute of late action after signing a 1-year, $5.88M contract earlier on Nov 28.',
@@ -259,7 +375,7 @@ export const CCH_NEWS_ARTICLES: CCHNewsArticle[] = [
   },
   {
     id: 's4-g37-renegades-outlast-enterprise-reece-daugherty-44',
-    title: 'Renegades Stay Perfect at 8-0 Behind Reece’s 29 Points & 22-4 Bench Blitz, Outlasting Daugherty’s 44-Point Explosion 70-63',
+    title: 'Renegades Stay Perfect at 7-0 Behind Reece’s 29 Points & 22-4 Bench Blitz, Outlasting Daugherty’s 44-Point Explosion 70-63',
     subtitle: 'Alonzo Reece erupts for 29 points on razor-sharp 9-of-12 shooting (5-6 3PT, 6-6 FT) and Oakland closes with a 20-14 fourth quarter to withstand Carlton Daugherty’s Season 4-high 44 points.',
     date: 'Season 4 Recap • Nov 28',
     season: 4,
@@ -269,7 +385,7 @@ export const CCH_NEWS_ARTICLES: CCHNewsArticle[] = [
     readTime: '5 min read',
     youtubeUrl: 'https://www.youtube.com/watch?v=RgQqbS5QfNo',
     imageUrl: '/assets/aistudio/NBA_2K26_2026-12-03_22-10-55_5c0865dd.png',
-    imageCaption: 'Oakland Renegades guard Alonzo Reece (#22) elevates in the lane against Golden State’s Jud Thompson (#17) on his way to 29 points (9-12 FG, 5-6 3PT, 6-6 FT) as Oakland improves to an unbeaten 8-0.',
+    imageCaption: 'Oakland Renegades guard Alonzo Reece (#22) elevates in the lane against Golden State’s Jud Thompson (#17) on his way to 29 points (9-12 FG, 5-6 3PT, 6-6 FT) as Oakland improves to an unbeaten 7-0.',
     secondaryImage: '/assets/aistudio/NBA_2K26_2026-12-03_22-10-37_539ae8ef.png',
     secondaryImageCaption: 'Golden State Enterprise rookie Carlton Daugherty (#28) rises over Kenneth McLeod (#27) during a sensational Season 4-high 44-point performance (16-31 FG, 7-16 3PT, 5-5 FT).',
     galleryImages: [
@@ -338,9 +454,9 @@ export const CCH_NEWS_ARTICLES: CCHNewsArticle[] = [
       { period: 'Q3', team1: 18, team2: 17 },
       { period: 'Q4', team1: 14, team2: 20 },
     ],
-    headlineQuote: 'Carlton Daugherty delivered a Season 4-high 44 points (16-31 FG, 7-16 3PT), but Alonzo Reece answered with 29 points on 9-of-12 shooting and Oakland’s 22-4 bench dominance powered a 20-14 fourth quarter to move the Renegades to 8-0.',
+    headlineQuote: 'Carlton Daugherty delivered a Season 4-high 44 points (16-31 FG, 7-16 3PT), but Alonzo Reece answered with 29 points on 9-of-12 shooting and Oakland’s 22-4 bench dominance powered a 20-14 fourth quarter to move the Renegades to 7-0.',
     contentParagraphs: [
-      'Oakland, CA – In a thrilling Northern California showdown at a packed 100% capacity Oakland Arena, the Oakland Renegades (8-0) remained unbeaten atop the CCH standings with a 70-63 home triumph over the Golden State Enterprise (3-2). Despite a blistering Season 4-high 44-point masterpiece from Enterprise rookie Carlton Daugherty, Oakland leaned on surgical efficiency from Alonzo Reece, relentless bench production, and a decisive fourth-quarter surge to seal victory.',
+      'Oakland, CA – In a thrilling Northern California showdown at a packed 100% capacity Oakland Arena, the Oakland Renegades (7-0) remained unbeaten atop the CCH standings with a 70-63 home triumph over the Golden State Enterprise (3-2). Despite a blistering Season 4-high 44-point masterpiece from Enterprise rookie Carlton Daugherty, Oakland leaned on surgical efficiency from Alonzo Reece, relentless bench production, and a decisive fourth-quarter surge to seal victory.',
       'HOW THE GAME WAS WON:\nFor three quarters, neither Bay Area rival could create separation. The teams were deadlocked 15-15 after the opening period, and Oakland carried a narrow 33-31 halftime edge on 52% shooting even as Daugherty poured in 23 first-half points. Golden State edged Oakland 18-17 in the third quarter on 50% shooting (3-5 3PT) to trim the deficit to 50-49 entering the final frame.\n\nIn the fourth quarter, Oakland’s depth and composure took over. The Renegades outscored Golden State 20-14 down the stretch, converting 6-of-13 from the field and 7-of-8 from the stripe while racking up 7 fast-break points, 7 bench points, 4 blocks, and 3 dunks as Enterprise cooled to 5-of-18 (28%) shooting. Oakland finished with a massive 22-4 advantage in bench scoring, a 15-6 edge in free throws made (88% FT), and 50% shooting from beyond the arc (7-14 3PT).',
       'PLAYER OF THE GAME: ALONZO REECE (OAK):\nWith backcourt partner Jamar Dean enduring a tough shooting night (1-8 FG, though still dishing 6 assists and hitting 6-6 FT), Alonzo Reece seized command. Reece erupted for a team-high 29 points on an ultra-efficient 9-of-12 from the floor, knocking down 5-of-6 from three-point range and all 6 of his free throws while adding 4 rebounds and 2 blocked shots with zero personal fouls.',
       'HISTORIC EFFORT IN DEFEAT: CARLTON DAUGHERTY (GS):\nNo. 1 overall pick Carlton Daugherty put on the single highest-scoring performance of Season 4 so far, exploding for 44 points on 16-of-31 shooting (7-16 3PT, 5-5 FT) with 2 rebounds, 1 steal, and 2 blocks — accounting for 69.8% of Golden State’s 63 points. Center Cameron Barkley battled relentlessly on the glass with 9 points, 14 rebounds (7 offensive), and 4 assists, and King Jordan added 6 points (3-4 FG) and 2 blocks. However, the rest of the Enterprise roster combined for just 4 points, as Jud Thompson (0-11 FG) and Liviu Bacu (0-4 FG) went scoreless.',
@@ -353,11 +469,11 @@ export const CCH_NEWS_ARTICLES: CCHNewsArticle[] = [
       {
         speaker: 'Alonzo Reece',
         title: 'Guard • Oakland Renegades (Player of the Game • 29 PTS, 9-12 FG, 5-6 3PT, 6-6 FT)',
-        quote: 'Carlton Daugherty was hitting everything tonight, so we knew we had to match his shot-making and trust our depth. Jaycee gave us a huge spark off the bench, Jamar stayed poised with six assists and clutch free throws, and our fourth-quarter defense closed the door to get us to 8-0.'
+        quote: 'Carlton Daugherty was hitting everything tonight, so we knew we had to match his shot-making and trust our depth. Jaycee gave us a huge spark off the bench, Jamar stayed poised with six assists and clutch free throws, and our fourth-quarter defense closed the door to get us to 7-0.'
       },
       {
         speaker: 'Carson Goodwin',
-        title: 'Head Coach • Oakland Renegades (8-0 Record • 1st in CCH)',
+        title: 'Head Coach • Oakland Renegades (7-0 Record • T-1st in CCH)',
         quote: 'Winning when an opponent drops 44 points takes total team composure. Outscoring their bench 22-4, shooting 50 percent from three, and locking down for a 20-14 fourth quarter with four blocks shows why this roster is built for championship basketball.'
       },
       {

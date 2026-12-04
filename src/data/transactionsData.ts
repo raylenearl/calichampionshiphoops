@@ -311,6 +311,17 @@ export const TRANSACTIONS_DATA: Transaction[] = [
   },
   // --- SEASON 4 TRANSACTIONS & SIGNINGS (Latest on top) ---
   {
+    id: 's4-signing-reds-gibson',
+    season: 4,
+    date: '11/29/2029',
+    type: 'signing',
+    title: 'California Reds Sign PG Casey Gibson',
+    teams: [{ id: 'california-reds', name: 'California Reds' }],
+    description: 'The California Reds have signed undrafted rookie point guard Casey Gibson (#42, UC Irvine, 77 OVR, 6\'6", 214 lbs, Age 21) to a 1-year, $1.45 million contract.',
+    impact: 'Adds high-upside 6\'6" backcourt size and immediate playmaking punch to Head Coach William Walker\'s 6-5 playoff-contending roster.',
+    highlight: true,
+  },
+  {
     id: 's4-waiver-knights-sloan',
     season: 4,
     date: '11/28/2029',
