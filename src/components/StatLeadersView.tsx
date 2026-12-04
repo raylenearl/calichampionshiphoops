@@ -10,7 +10,6 @@ import { Player } from '../types';
 interface StatLeadersViewProps {
   onSelectPlayer?: (playerId: string) => void;
   onSelectTeam?: (teamId: string, season?: 1 | 2 | 3 | 4) => void;
-  onComparePlayer?: (playerId: string) => void;
   initialSeason?: 1 | 2 | 3 | 4;
 }
 
@@ -56,7 +55,6 @@ interface LeaderEntry {
 export const StatLeadersView: React.FC<StatLeadersViewProps> = ({
   onSelectPlayer,
   onSelectTeam,
-  onComparePlayer,
   initialSeason = 4,
 }) => {
   const [selectedView, setSelectedView] = useState<'season' | 'career'>('season');
@@ -828,18 +826,6 @@ export const StatLeadersView: React.FC<StatLeadersViewProps> = ({
 
                       {leader.playerId && (
                         <div className="flex items-center gap-1.5">
-                          {onComparePlayer && (
-                            <button
-                              onClick={(e) => {
-                                e.stopPropagation();
-                                onComparePlayer(leader.playerId!);
-                              }}
-                              className="px-2.5 py-1.5 rounded-xl bg-slate-900 hover:bg-slate-800 text-slate-300 hover:text-white border border-slate-800 text-[11px] font-mono font-bold transition-all cursor-pointer"
-                              title="Compare Player"
-                            >
-                              Compare
-                            </button>
-                          )}
                           <div className="w-8 h-8 rounded-xl bg-slate-900 border border-slate-800 flex items-center justify-center text-slate-400 hover:text-white hover:border-amber-500 transition-all">
                             <ChevronRight size={16} />
                           </div>

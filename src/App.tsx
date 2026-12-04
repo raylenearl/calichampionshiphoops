@@ -377,7 +377,6 @@ export default function App() {
         {activeTab === 'statleaders' && (
           <StatLeadersView
             onSelectTeam={(teamId, season) => handleSelectTeamRecap(teamId, season || selectedSeason)}
-            onComparePlayer={(playerId) => handleComparePlayer(playerId)}
             initialSeason={selectedSeason}
           />
         )}
