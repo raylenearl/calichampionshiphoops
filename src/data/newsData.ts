@@ -134,13 +134,259 @@ export interface CCHNewsArticle {
 
 export const CCH_NEWS_ARTICLES: CCHNewsArticle[] = [
   {
+    id: 's4-g38-reds-rout-knights-marai-22-21-record',
+    title: 'Andor Marai Ties All-Time CCH Rebound Record (21 REB) With Monster 22-Point Double-Double as Reds Rout Knights 69-47',
+    subtitle: 'California dominates the paint (40-28) and the glass (41-25) while closing on a 20-9 fourth-quarter blitz to climb back above .500 at 6-5 and drop San Francisco to 0-9.',
+    date: 'Season 4 Recap • Nov 28',
+    season: 4,
+    category: 'recap',
+    featured: true,
+    author: 'CCH Game Recap Desk • Bay Area Road Beat',
+    readTime: '5 min read',
+    youtubeUrl: 'https://www.youtube.com/watch?v=1CYB4Mevkg0',
+    imageUrl: '/assets/aistudio/NBA_2K26_2026-12-03_23-06-02_d1f0632c.png',
+    imageCaption: 'California Reds center Andor Marai (#44) soars at the rim over San Francisco’s Ed Burks (#23) and Erik Higgins (#11) on his way to 22 points (11-15 FG) and an all-time CCH record-tying 21 rebounds.',
+    secondaryImage: '/assets/aistudio/NBA_2K26_2026-12-03_23-06-17_a9a35e74.png',
+    secondaryImageCaption: 'Andor Marai (#44) releases a soft mid-range jumper over Marion Payton (#50) as California shot 53% from the field and outscored the Knights 38-24 in the second half.',
+    galleryImages: [
+      {
+        url: '/assets/aistudio/NBA_2K26_2026-12-03_23-06-02_d1f0632c.png',
+        caption: 'Andor Marai (#44) finishes high off the glass over Ed Burks (#23) and Erik Higgins (#11) during his historic 22-point, 21-rebound performance.',
+        tag: 'POTG • 22 PTS, 21 REB',
+      },
+      {
+        url: '/assets/aistudio/NBA_2K26_2026-12-03_23-06-17_a9a35e74.png',
+        caption: 'Andor Marai (#44) lofts a high-arcing jumper over Marion Payton (#50) above the Knights center-court emblem.',
+        tag: '11-of-15 Shooting',
+      },
+      {
+        url: '/assets/aistudio/NBA_2K26_2026-12-03_23-06-26_2dacae36.png',
+        caption: 'Andor Marai (#44) rises cleanly over Marion Payton (#50) in the mid-post during California’s 40-28 paint clinic.',
+        tag: 'Mid-Range Touch',
+      },
+      {
+        url: '/assets/aistudio/NBA_2K26_2026-12-03_23-05-37_6fa02028.png',
+        caption: 'Reds guard Stan Roberts (#4) pulls up from the perimeter on his way to 14 points (5-9 FG, 3-7 3PT) and 3 assists.',
+        tag: 'Perimeter Spark • 14 PTS',
+      },
+      {
+        url: '/assets/aistudio/NBA_2K26_2026-12-03_23-05-19_19965d5f.png',
+        caption: 'Knights center Marion Payton (#50) elevates for a jumper with Stan Roberts (#4) and Donald Rodman (#2) defending.',
+        tag: 'Knights Frontcourt',
+      },
+      {
+        url: '/assets/aistudio/NBA_2K26_2026-12-03_22-15-03_a47f5921.png',
+        caption: 'Official Nov 28 starting lineups: California Reds at San Francisco Knights.',
+        tag: 'Starting Lineups',
+      },
+      {
+        url: '/assets/aistudio/NBA_2K26_2026-12-03_23-04-14_c8849bf3.png',
+        caption: 'Official Total Game Team Comparison: Reds 69, Knights 47 — California shot 53% FG, led 40-28 in the paint, and held a 41-25 rebound margin.',
+        tag: 'Team Comparison',
+      },
+      {
+        url: '/assets/aistudio/NBA_2K26_2026-12-03_23-04-13_05bdbbb9.png',
+        caption: 'Second Half Team Comparison: California pulled away 38-24 on 59% shooting (16/27 FG), 22-12 in the paint, and 6 blocks to 0.',
+        tag: '2nd Half Surge',
+      },
+      {
+        url: '/assets/aistudio/NBA_2K26_2026-12-03_23-06-49_b0de6da1.png',
+        caption: 'Official Association Box Score — California Reds (69 PTS, 28-53 FG, 18 AST, 9 BLK).',
+        tag: 'Reds Box Score',
+      },
+      {
+        url: '/assets/aistudio/NBA_2K26_2026-12-03_23-06-47_bec72490.png',
+        caption: 'Official Association Box Score — San Francisco Knights (47 PTS, 20-54 FG, 16 AST).',
+        tag: 'Knights Box Score',
+      },
+    ],
+    teams: {
+      team1: 'California Reds',
+      team1Id: 'california-reds',
+      score1: 69,
+      team2: 'San Francisco Knights',
+      team2Id: 'san-francisco-knights',
+      score2: 47,
+    },
+    quarterScores: [
+      { period: 'Q1', team1: 17, team2: 9 },
+      { period: 'Q2', team1: 14, team2: 14 },
+      { period: 'Q3', team1: 18, team2: 15 },
+      { period: 'Q4', team1: 20, team2: 9 },
+    ],
+    headlineQuote:
+      'Coach challenged us to own the glass and protect the rim for all four quarters. Grabbing 21 rebounds and winning the paint 40-28 gave us total control from the opening tip.',
+    contentParagraphs: [
+      'SAN FRANCISCO, CA — Just two days after Sacramento’s Adrian Pognotti set the all-time Cali Championship Hoops single-game rebounding record with 21 boards, California Reds superstar center Andor Marai matched the mark on the road. Marai delivered an unforgettable 22-point, 21-rebound masterpiece to power the California Reds (6-5) to a commanding 69-47 road victory over the winless San Francisco Knights (0-9) in front of a 94% attendance crowd in the Nov 28 nightcap.',
+      'HOW IT WAS WON:\nCalifornia set the physical tone immediately with a 17-9 first quarter and never relinquished control, building a lead as large as 24 points while allowing San Francisco a maximum lead of just 2. Though the Knights battled to a 14-14 tie in the second quarter (31-23 Reds at halftime) and stayed within striking distance through a 18-15 third frame, the Reds shifted into another gear after the break. California outscored San Francisco 38-24 in the second half on scorching 59% shooting (16-of-27 FG) and shut the door with a 20-9 fourth quarter. Across the full 32 minutes, the Reds shot 53% (28-of-53) to the Knights’ 37% (20-of-54), owned points in the paint (40-28), crushed second-chance opportunities (12-2), dominated total rebounds (41-25, including 10-5 offensive boards), and swatted 9 shots to San Francisco’s 2 — including a 6-0 second-half block advantage.',
+      'PLAYER OF THE GAME — ANDOR MARAI (CALIFORNIA REDS):\nMarai was an unstoppable force on both ends of the floor, logging 22 points on 11-of-15 shooting (73.3% FG), an all-time CCH record-tying 21 rebounds (4 offensive), 4 assists, 2 steals, 1 block, and zero personal fouls in 25 minutes. His 21 boards equal Adrian Pognotti’s Nov 26 single-game record against Fresno and gave California its first 20-20 game of Season 4.',
+      'KEY SUPPORTING PERFORMANCES:\n• Stan Roberts (CAL): Provided vital perimeter spacing with 14 points on 5-of-9 shooting (3-of-7 3PT, 1-of-2 FT), 3 assists, and 1 steal in 24 minutes.\n• Jadon Gordon (CAL): Fueled California’s 20-point bench with 9 points (4-9 FG), 4 rebounds, 1 steal, and 1 block in 14 minutes.\n• Malik GPT Holman (CAL): Anchored the Reds’ rim protection with a game-high 4 blocks alongside 4 points (2-2 FG), 2 assists, and 1 rebound in 23 minutes.\n• Kyle Robinson (CAL): Directed the offense cleanly with 7 points (2-6 FG, 1-3 3PT, 2-2 FT), 3 rebounds, 3 assists, 1 block, and zero turnovers.\n• Ed Burks (SF): Led San Francisco with 13 points (5-15 FG, 1-5 3PT, 2-2 FT), 2 assists, and 1 rebound.\n• Erik Higgins (SF): Turned in an efficient all-around line with 9 points (4-7 FG, 1-1 3PT), 5 rebounds, 4 assists, and zero turnovers in 23 minutes.\n• Gheorghe Stefan (SF): Added 9 points (4-8 FG), 3 rebounds, and 3 assists in 15 minutes off the bench.\n• Rolando Coleman (SF): Made his Knights debut with 1 minute of late action after signing a 1-year, $5.88M contract earlier on Nov 28.',
+      'TEAM COMPARISON & HALF SPLITS:\n• Final Score: California Reds 69, San Francisco Knights 47 (Q1: 17-9 CAL | Q2: 14-14 | Q3: 18-15 CAL | Q4: 20-9 CAL)\n• Field Goals: Reds 28/53 (53%) | Knights 20/54 (37%)\n• 3-Pointers: Reds 5/17 (29%) | Knights 3/11 (27%)\n• Free Throws: Reds 8/13 (62%) | Knights 4/6 (67%)\n• Points in the Paint: Reds 40 | Knights 28 (+12 CAL)\n• Second Chance Points: Reds 12 | Knights 2 (+10 CAL)\n• Fast Break Points: Knights 10 | Reds 6\n• Bench Points: Reds 20 | Knights 18\n• Rebounds: Reds 41 (10 OR / 31 DR) | Knights 25 (5 OR / 20 DR)\n• Assists: Reds 18 | Knights 16\n• Steals: Reds 6 | Knights 6 | Blocks: Reds 9 | Knights 2\n• Turnovers (Points Off): Reds 8 (4 pts) | Knights 8 (11 pts)\n• Dunks: Reds 11 | Knights 7 | Team Fouls: Reds 3 | Knights 7\n• Biggest Lead: Reds 24 | Knights 2 | Time of Possession: Knights 16:37 | Reds 15:21\n• 2nd Half Surge: Reds 38, Knights 24 (FG: CAL 16/27 59% vs SF 10/27 37%; Paint: 22-12 CAL; 2nd Chance: 8-2 CAL; Blocks: 6-0 CAL).',
+      'FULL BOX SCORE — CALIFORNIA REDS (69):\n• Andor Marai: 25 MIN, 22 PTS, 21 REB (4 OR), 4 AST, 2 STL, 1 BLK, 2 TO, 11-15 FG, 0-0 3PT, 0-0 FT, 0 FLS\n• Stan Roberts: 24 MIN, 14 PTS, 0 REB, 3 AST, 1 STL, 0 BLK, 2 TO, 5-9 FG, 3-7 3PT, 1-2 FT, 1 FLS\n• Jadon Gordon: 14 MIN, 9 PTS, 4 REB (1 OR), 0 AST, 1 STL, 1 BLK, 0 TO, 4-9 FG, 0-0 3PT, 1-2 FT, 2 FLS\n• Kyle Robinson: 23 MIN, 7 PTS, 3 REB, 3 AST, 0 STL, 1 BLK, 0 TO, 2-6 FG, 1-3 3PT, 2-2 FT, 0 FLS\n• Donald Pittman: 9 MIN, 5 PTS, 2 REB (1 OR), 2 AST, 1 STL, 0 BLK, 0 TO, 1-4 FG, 1-3 3PT, 2-2 FT, 0 FLS\n• Malik GPT Holman: 23 MIN, 4 PTS, 1 REB, 2 AST, 0 STL, 4 BLK, 3 TO, 2-2 FG, 0-0 3PT, 0-2 FT, 0 FLS\n• Don Irving: 12 MIN, 4 PTS, 0 REB, 2 AST, 0 STL, 1 BLK, 0 TO, 2-4 FG, 0-1 3PT, 0-0 FT, 0 FLS\n• Donald Rodman: 21 MIN, 2 PTS, 4 REB, 2 AST, 1 STL, 0 BLK, 1 TO, 1-3 FG, 0-2 3PT, 0-0 FT, 0 FLS\n• Rex Swift: 6 MIN, 2 PTS, 1 REB, 0 AST, 0 STL, 0 BLK, 0 TO, 0-1 FG, 0-1 3PT, 2-3 FT, 0 FLS\n• Ronnie Pierce: 3 MIN, 0 PTS, 1 REB, 0 AST, 0 STL, 1 BLK, 0 TO, 0-0 FG, 0-0 3PT, 0-0 FT, 0 FLS\n• Mitch Copeland: DNP',
+      'FULL BOX SCORE — SAN FRANCISCO KNIGHTS (47):\n• Ed Burks: 21 MIN, 13 PTS, 1 REB, 2 AST, 0 STL, 0 BLK, 1 TO, 5-15 FG, 1-5 3PT, 2-2 FT, 1 FLS\n• Erik Higgins: 23 MIN, 9 PTS, 5 REB, 4 AST, 0 STL, 0 BLK, 0 TO, 4-7 FG, 1-1 3PT, 0-0 FT, 0 FLS\n• Gheorghe Stefan: 15 MIN, 9 PTS, 3 REB (1 OR), 3 AST, 0 STL, 0 BLK, 1 TO, 4-8 FG, 0-1 3PT, 1-2 FT, 1 FLS\n• Nelson Battle: 8 MIN, 5 PTS, 1 REB, 1 AST, 0 STL, 0 BLK, 2 TO, 2-7 FG, 1-2 3PT, 0-0 FT, 0 FLS\n• Damian Gilmore: 25 MIN, 4 PTS, 4 REB, 1 AST, 1 STL, 1 BLK, 1 TO, 2-5 FG, 0-0 3PT, 0-0 FT, 0 FLS\n• Marty Dunn: 10 MIN, 4 PTS, 4 REB (1 OR), 0 AST, 2 STL, 1 BLK, 1 TO, 2-3 FG, 0-0 3PT, 0-0 FT, 2 FLS\n• Marion Payton: 22 MIN, 3 PTS, 2 REB, 1 AST, 1 STL, 0 BLK, 1 TO, 1-4 FG, 0-0 3PT, 1-2 FT, 2 FLS\n• Lex McDaniels: 23 MIN, 0 PTS, 2 REB, 3 AST, 0 STL, 0 BLK, 1 TO, 0-4 FG, 0-2 3PT, 0-0 FT, 1 FLS\n• Dexter Cage: 9 MIN, 0 PTS, 0 REB, 1 AST, 2 STL, 0 BLK, 0 TO, 0-1 FG, 0-0 3PT, 0-0 FT, 0 FLS\n• Joel Mckinney: 3 MIN, 0 PTS, 0 REB, 0 AST, 0 STL, 0 BLK, 0 TO, 0-0 FG, 0-0 3PT, 0-0 FT, 0 FLS\n• Rolando Coleman: 1 MIN, 0 PTS, 0 REB, 0 AST, 0 STL, 0 BLK, 0 TO, 0-0 FG, 0-0 3PT, 0-0 FT, 0 FLS',
+      'NOV 28 TRANSACTION WIRE NOTE:\nAlongside the game, the official CCH Transaction Report confirmed that the San Francisco Knights waived PF Austin Sloan on Nov 28 as they integrated new SG signing Rolando Coleman (1-year / $5.88M) into the roster.',
+    ],
+    quotes: [
+      {
+        speaker: 'Andor Marai',
+        title: 'Center • California Reds (22 PTS, All-Time CCH Record-Tying 21 REB, 4 AST)',
+        quote:
+          'Coach challenged us to own the glass and protect the rim for all four quarters. Stan knocked down big threes to open up the paint, Malik was swatting everything at the rim, and grabbing 21 rebounds to get back above .500 feels huge for this group.',
+      },
+      {
+        speaker: 'Erik Higgins',
+        title: 'Power Forward • San Francisco Knights (9 PTS, 5 REB, 4 AST, 0 TO)',
+        quote:
+          'We fought hard in the second and third quarters, but giving up 40 paint points and 12 second-chance points to a guy like Andor Marai makes it tough to close out. We have to stay together and keep competing for that first win.',
+      },
+    ],
+    playerStats: [
+      { player: 'Andor Marai (POTG)', team: 'California Reds', stat: '22 PTS (11-15 FG), 21 REB (Tied CCH Record, 4 OR), 4 AST, 2 STL, 1 BLK, 0 FLS' },
+      { player: 'Stan Roberts', team: 'California Reds', stat: '14 PTS (5-9 FG, 3-7 3PT, 1-2 FT), 3 AST, 1 STL' },
+      { player: 'Jadon Gordon', team: 'California Reds', stat: '9 PTS (4-9 FG), 4 REB (1 OR), 1 STL, 1 BLK in 14 MIN' },
+      { player: 'Kyle Robinson', team: 'California Reds', stat: '7 PTS (1-3 3PT, 2-2 FT), 3 REB, 3 AST, 1 BLK, 0 TO' },
+      { player: 'Malik GPT Holman', team: 'California Reds', stat: '4 PTS (2-2 FG), 4 BLK, 2 AST, 1 REB' },
+      { player: 'Donald Pittman', team: 'California Reds', stat: '5 PTS (1-3 3PT, 2-2 FT), 2 REB, 2 AST, 1 STL' },
+      { player: 'Ed Burks', team: 'San Francisco Knights', stat: '13 PTS (5-15 FG, 1-5 3PT, 2-2 FT), 2 AST, 1 REB' },
+      { player: 'Erik Higgins', team: 'San Francisco Knights', stat: '9 PTS (4-7 FG, 1-1 3PT), 5 REB, 4 AST, 0 TO' },
+      { player: 'Gheorghe Stefan', team: 'San Francisco Knights', stat: '9 PTS (4-8 FG, 1-2 FT), 3 REB, 3 AST in 15 MIN' },
+      { player: 'Nelson Battle', team: 'San Francisco Knights', stat: '5 PTS (2-7 FG, 1-2 3PT), 1 REB, 1 AST' },
+      { player: 'Damian Gilmore / Marty Dunn', team: 'San Francisco Knights', stat: 'Gilmore 4 PTS, 4 REB, 1 BLK • Dunn 4 PTS, 4 REB, 2 STL, 1 BLK' },
+      { player: 'Team Shooting', team: 'Team Comparison', stat: 'Reds 53% FG (28/53) • Knights 37% FG (20/54) • 3PT: CAL 5/17 vs SF 3/11' },
+      { player: 'Paint & Rebounds', team: 'Team Comparison', stat: 'Paint: Reds 40-28 • Rebounds: Reds 41-25 (10-5 OR) • 2nd Chance: Reds 12-2' },
+      { player: 'Rim Protection & Q4', team: 'Team Comparison', stat: 'Blocks: Reds 9-2 (6-0 in 2nd Half) • 4th Quarter: Reds 20-9 • Biggest Lead: 24 CAL' },
+    ],
+  },
+  {
+    id: 's4-g37-renegades-outlast-enterprise-reece-daugherty-44',
+    title: 'Renegades Stay Perfect at 8-0 Behind Reece’s 29 Points & 22-4 Bench Blitz, Outlasting Daugherty’s 44-Point Explosion 70-63',
+    subtitle: 'Alonzo Reece erupts for 29 points on razor-sharp 9-of-12 shooting (5-6 3PT, 6-6 FT) and Oakland closes with a 20-14 fourth quarter to withstand Carlton Daugherty’s Season 4-high 44 points.',
+    date: 'Season 4 Recap • Nov 28',
+    season: 4,
+    category: 'recap',
+    featured: true,
+    author: 'CCH Game Recap Desk • Northern California Beat',
+    readTime: '5 min read',
+    youtubeUrl: 'https://www.youtube.com/watch?v=RgQqbS5QfNo',
+    imageUrl: '/assets/aistudio/NBA_2K26_2026-12-03_22-10-55_5c0865dd.png',
+    imageCaption: 'Oakland Renegades guard Alonzo Reece (#22) elevates in the lane against Golden State’s Jud Thompson (#17) on his way to 29 points (9-12 FG, 5-6 3PT, 6-6 FT) as Oakland improves to an unbeaten 8-0.',
+    secondaryImage: '/assets/aistudio/NBA_2K26_2026-12-03_22-10-37_539ae8ef.png',
+    secondaryImageCaption: 'Golden State Enterprise rookie Carlton Daugherty (#28) rises over Kenneth McLeod (#27) during a sensational Season 4-high 44-point performance (16-31 FG, 7-16 3PT, 5-5 FT).',
+    galleryImages: [
+      {
+        url: '/assets/aistudio/NBA_2K26_2026-12-03_22-10-55_5c0865dd.png',
+        caption: 'Alonzo Reece (#22) attacks the rim through traffic during his 29-point Player of the Game showcase.',
+        tag: 'POTG Highlight',
+      },
+      {
+        url: '/assets/aistudio/NBA_2K26_2026-12-03_22-10-37_539ae8ef.png',
+        caption: 'Carlton Daugherty (#28) knocks down one of his seven three-pointers on his way to 44 points — 69.8% of Golden State’s scoring.',
+        tag: 'Season 4 High • 44 PTS',
+      },
+      {
+        url: '/assets/aistudio/NBA_2K26_2026-12-03_22-10-22_ec1f9abc.png',
+        caption: 'Carlton Daugherty (#28) slices into the paint past Carl Marks (#23) during a furious third-quarter push.',
+        tag: 'Attacking the Rim',
+      },
+      {
+        url: '/assets/aistudio/NBA_2K26_2026-12-03_22-11-32_f62a8eff.png',
+        caption: 'Alonzo Reece (#22) finishes over Jud Thompson (#17) above the Cali Championship Hoops center emblem.',
+        tag: 'Clutch Finish',
+      },
+      {
+        url: '/assets/aistudio/NBA_2K26_2026-12-03_22-09-43_7bbc59d7.png',
+        caption: 'King Jordan (#1) lofts a contested mid-range jumper over Jamar Dean (#10) as Cameron Barkley (#43) and Joshua Bowen (#29) battle inside.',
+        tag: 'Bay Area Rivalry',
+      },
+      {
+        url: '/assets/aistudio/NBA_2K26_2026-12-03_21-14-32_064f78c7.png',
+        caption: 'Official Nov 28 starting lineups: Golden State Enterprise at Oakland Renegades.',
+        tag: 'Starting Lineups',
+      },
+      {
+        url: '/assets/aistudio/NBA_2K26_2026-12-03_21-37-35_051c50bf.png',
+        caption: 'Halftime Report: Oakland led 33-31 on 52% shooting despite 23 first-half points from Carlton Daugherty.',
+        tag: 'Halftime Report',
+      },
+      {
+        url: '/assets/aistudio/NBA_2K26_2026-12-03_22-12-33_3e76fa27.png',
+        caption: 'Oakland Renegades final box score led by Alonzo Reece (29 PTS) and Jaycee Moon (11 PTS off bench).',
+        tag: 'OAK Box Score',
+      },
+      {
+        url: '/assets/aistudio/NBA_2K26_2026-12-03_22-12-37_74ef0d29.png',
+        caption: 'Golden State Enterprise final box score featuring Carlton Daugherty (44 PTS) and Cameron Barkley (9 PTS, 14 REB).',
+        tag: 'GS Box Score',
+      },
+      {
+        url: '/assets/aistudio/NBA_2K26_2026-12-03_22-08-13_da02284c.png',
+        caption: 'Official Total Game Team Comparison: Oakland’s 47% FG, 50% 3PT, 15/17 FT, and 22-4 bench scoring decided the night.',
+        tag: 'Team Comparison',
+      },
+    ],
+    teams: {
+      team1: 'Golden State Enterprise',
+      team1Id: 'golden-state-enterprise',
+      score1: 63,
+      team2: 'Oakland Renegades',
+      team2Id: 'oakland-renegades',
+      score2: 70,
+    },
+    quarterScores: [
+      { period: 'Q1', team1: 15, team2: 15 },
+      { period: 'Q2', team1: 16, team2: 18 },
+      { period: 'Q3', team1: 18, team2: 17 },
+      { period: 'Q4', team1: 14, team2: 20 },
+    ],
+    headlineQuote: 'Carlton Daugherty delivered a Season 4-high 44 points (16-31 FG, 7-16 3PT), but Alonzo Reece answered with 29 points on 9-of-12 shooting and Oakland’s 22-4 bench dominance powered a 20-14 fourth quarter to move the Renegades to 8-0.',
+    contentParagraphs: [
+      'Oakland, CA – In a thrilling Northern California showdown at a packed 100% capacity Oakland Arena, the Oakland Renegades (8-0) remained unbeaten atop the CCH standings with a 70-63 home triumph over the Golden State Enterprise (3-2). Despite a blistering Season 4-high 44-point masterpiece from Enterprise rookie Carlton Daugherty, Oakland leaned on surgical efficiency from Alonzo Reece, relentless bench production, and a decisive fourth-quarter surge to seal victory.',
+      'HOW THE GAME WAS WON:\nFor three quarters, neither Bay Area rival could create separation. The teams were deadlocked 15-15 after the opening period, and Oakland carried a narrow 33-31 halftime edge on 52% shooting even as Daugherty poured in 23 first-half points. Golden State edged Oakland 18-17 in the third quarter on 50% shooting (3-5 3PT) to trim the deficit to 50-49 entering the final frame.\n\nIn the fourth quarter, Oakland’s depth and composure took over. The Renegades outscored Golden State 20-14 down the stretch, converting 6-of-13 from the field and 7-of-8 from the stripe while racking up 7 fast-break points, 7 bench points, 4 blocks, and 3 dunks as Enterprise cooled to 5-of-18 (28%) shooting. Oakland finished with a massive 22-4 advantage in bench scoring, a 15-6 edge in free throws made (88% FT), and 50% shooting from beyond the arc (7-14 3PT).',
+      'PLAYER OF THE GAME: ALONZO REECE (OAK):\nWith backcourt partner Jamar Dean enduring a tough shooting night (1-8 FG, though still dishing 6 assists and hitting 6-6 FT), Alonzo Reece seized command. Reece erupted for a team-high 29 points on an ultra-efficient 9-of-12 from the floor, knocking down 5-of-6 from three-point range and all 6 of his free throws while adding 4 rebounds and 2 blocked shots with zero personal fouls.',
+      'HISTORIC EFFORT IN DEFEAT: CARLTON DAUGHERTY (GS):\nNo. 1 overall pick Carlton Daugherty put on the single highest-scoring performance of Season 4 so far, exploding for 44 points on 16-of-31 shooting (7-16 3PT, 5-5 FT) with 2 rebounds, 1 steal, and 2 blocks — accounting for 69.8% of Golden State’s 63 points. Center Cameron Barkley battled relentlessly on the glass with 9 points, 14 rebounds (7 offensive), and 4 assists, and King Jordan added 6 points (3-4 FG) and 2 blocks. However, the rest of the Enterprise roster combined for just 4 points, as Jud Thompson (0-11 FG) and Liviu Bacu (0-4 FG) went scoreless.',
+      'OAKLAND RENEGADES BOX SCORE (70 PTS):\n• Alonzo Reece (POTG): 29 PTS, 4 REB, 0 AST, 0 STL, 2 BLK, 1 TO (9-12 FG, 5-6 3PT, 6-6 FT, 26 MIN)\n• Jaycee Moon: 11 PTS, 0 REB, 0 AST, 1 TO (4-7 FG, 1-2 3PT, 2-4 FT, 10 MIN)\n• Jamar Dean: 8 PTS, 2 REB, 6 AST, 1 TO (1-8 FG, 0-1 3PT, 6-6 FT, 24 MIN)\n• Joshua Bowen: 6 PTS, 7 REB, 2 AST, 1 STL (3-10 FG, 20 MIN)\n• Carl Marks: 5 PTS, 5 REB, 1 AST, 2 BLK, 1 TO (2-4 FG, 1-2 3PT, 19 MIN)\n• Shaun Perry: 4 PTS, 7 REB, 3 AST, 2 STL, 2 TO (2-5 FG, 0-1 3PT, 12 MIN)\n• Kirk Carter: 3 PTS (1-1 FG, 1-1 FT, 1 MIN)\n• Kenneth McLeod: 2 PTS, 4 REB, 3 AST, 1 STL, 2 BLK, 1 TO (1-1 FG, 15 MIN)\n• Zaire Deepseek Thompson: 2 PTS, 2 REB, 1 BLK (1-1 FG, 12 MIN)\n• Andrew Woods: 0 PTS, 3 REB, 3 AST, 1 BLK (0-2 FG, 0-2 3PT, 19 MIN)\n• Nate Ferguson: 0 PTS (1 MIN) | Gerald Jones: 0 PTS, 1 REB (1 MIN) | DNP: Bo Park, Raymond Brewer',
+      'GOLDEN STATE ENTERPRISE BOX SCORE (63 PTS):\n• Carlton Daugherty: 44 PTS, 2 REB, 0 AST, 1 STL, 2 BLK, 2 TO (16-31 FG, 7-16 3PT, 5-5 FT, 26 MIN)\n• Cameron Barkley: 9 PTS, 14 REB (7 OR), 4 AST, 1 STL, 1 BLK, 0 TO (4-7 FG, 0-1 3PT, 1-2 FT, 22 MIN)\n• King Jordan: 6 PTS, 3 REB, 2 AST, 2 BLK (3-4 FG, 25 MIN)\n• Chad Bryant: 2 PTS, 0 REB, 2 AST, 1 TO (1-3 FG, 13 MIN)\n• Tommy Clayton: 2 PTS, 1 REB, 1 AST (1-2 FG, 6 MIN)\n• Jud Thompson: 0 PTS, 3 REB, 4 AST, 1 STL (0-11 FG, 0-2 3PT, 26 MIN)\n• Liviu Bacu: 0 PTS, 5 REB, 4 AST (0-4 FG, 0-2 3PT, 22 MIN)\n• Darrell Grantham: 0 PTS, 3 REB, 2 BLK, 1 TO (0-3 FG, 9 MIN)\n• Vlado Toroman: 0 PTS, 1 STL (0-1 FG, 7 MIN) | Ralph Gilyard: 0 PTS, 1 STL (4 MIN) | DNP: Chuck Beasley',
+      'TEAM COMPARISON & QUARTER BREAKDOWN:\n• Field Goals: OAK 24/51 (47%) | GS 25/66 (38%)\n• 3-Pointers: OAK 7/14 (50%) | GS 7/22 (32%)\n• Free Throws: OAK 15/17 (88%) | GS 6/7 (86%)\n• Bench Points: OAK 22 | GS 4 (+18 OAK)\n• Points in the Paint: GS 30 | OAK 24 (+6 GS)\n• Second Chance Points: GS 10 | OAK 5 (+5 GS)\n• Fast Break Points: OAK 12 | GS 10\n• Rebounds: OAK 38 (8 OR / 30 DR) | GS 33 (12 OR / 21 DR)\n• Assists: OAK 18 | GS 17 | Steals: GS 5 | OAK 4 | Blocks: OAK 8 | GS 7\n• Turnovers (Points Off): GS 4 (10 pts) | OAK 8 (4 pts)\n• Biggest Lead: OAK 11 | GS 4 | Time of Possession: GS 16:45 | OAK 15:14\n• Quarters: Q1 15-15 • Q2 OAK 18-16 (33-31 Half) • Q3 GS 18-17 (50-49 OAK) • Q4 OAK 20-14 (70-63 Final)',
+      'AROUND THE LEAGUE (NOV 28 TRANSACTION WIRE):\n• San Francisco Knights sign SG Rolando Coleman to a 1-year / $5.88M contract.\n• Sacramento Stallions waive SF Walter Yorke.\n• Fresno Mad Dogs waive C Jud Drew.'
+    ],
+    quotes: [
+      {
+        speaker: 'Alonzo Reece',
+        title: 'Guard • Oakland Renegades (Player of the Game • 29 PTS, 9-12 FG, 5-6 3PT, 6-6 FT)',
+        quote: 'Carlton Daugherty was hitting everything tonight, so we knew we had to match his shot-making and trust our depth. Jaycee gave us a huge spark off the bench, Jamar stayed poised with six assists and clutch free throws, and our fourth-quarter defense closed the door to get us to 8-0.'
+      },
+      {
+        speaker: 'Carson Goodwin',
+        title: 'Head Coach • Oakland Renegades (8-0 Record • 1st in CCH)',
+        quote: 'Winning when an opponent drops 44 points takes total team composure. Outscoring their bench 22-4, shooting 50 percent from three, and locking down for a 20-14 fourth quarter with four blocks shows why this roster is built for championship basketball.'
+      },
+      {
+        speaker: 'Carlton Daugherty',
+        title: 'Small Forward • Golden State Enterprise (Season 4-High 44 PTS, 7-16 3PT)',
+        quote: 'Scoring 44 doesn’t feel good when we come up short against the best record in the league. Cam battled for 14 boards and we only turned it over four times all game, but we have to find more offensive balance in the fourth quarter to beat a team as deep as Oakland.'
+      }
+    ],
+    playerStats: [
+      { player: 'Alonzo Reece', team: 'Oakland Renegades', stat: '29 PTS, 4 REB, 2 BLK (9-12 FG, 5-6 3PT, 6-6 FT) • POTG' },
+      { player: 'Carlton Daugherty', team: 'Golden State Enterprise', stat: '44 PTS, 2 REB, 1 STL, 2 BLK (16-31 FG, 7-16 3PT, 5-5 FT) • S4 High' },
+      { player: 'Jaycee Moon', team: 'Oakland Renegades', stat: '11 PTS in 10 MIN off bench (4-7 FG, 1-2 3PT, 2-4 FT)' },
+      { player: 'Cameron Barkley', team: 'Golden State Enterprise', stat: '9 PTS, 14 REB (7 OR), 4 AST, 1 STL, 1 BLK (4-7 FG)' },
+      { player: 'Jamar Dean', team: 'Oakland Renegades', stat: '8 PTS, 2 REB, 6 AST (6-6 FT, 1-8 FG)' },
+      { player: 'Joshua Bowen', team: 'Oakland Renegades', stat: '6 PTS, 7 REB, 2 AST, 1 STL (3-10 FG)' },
+      { player: 'Shaun Perry', team: 'Oakland Renegades', stat: '4 PTS, 7 REB, 3 AST, 2 STL (12 MIN off bench)' },
+      { player: 'King Jordan', team: 'Golden State Enterprise', stat: '6 PTS, 3 REB, 2 AST, 2 BLK (3-4 FG)' },
+      { player: 'Carl Marks', team: 'Oakland Renegades', stat: '5 PTS, 5 REB, 1 AST, 2 BLK (2-4 FG, 1-2 3PT)' },
+      { player: 'Kenneth McLeod', team: 'Oakland Renegades', stat: '2 PTS, 4 REB, 3 AST, 1 STL, 2 BLK (1-1 FG)' }
+    ]
+  },
+  {
     id: 's4-g36-strykers-stay-unbeaten-vipers-hinton',
     title: 'Strykers Stay Perfect at 7-0 as Hinton’s 5 Threes & Ball Security Top Vipers 79-69',
     subtitle: 'A.J. Hinton fills the stat sheet (19 PTS, 7 REB, 5 AST, 2 BLK, 5-11 3PT), Ray Gamble adds 16 points and 6 assists, and San Diego commits just 3 turnovers to stay unbeaten while welcoming debutant Edmond Reynolds.',
     date: 'Season 4 Recap • Nov 26',
     season: 4,
     category: 'recap',
-    featured: true,
+    featured: false,
     author: 'CCH Game Recap Desk • Southern California Beat',
     readTime: '5 min read',
     imageUrl: ajHintonVsVipersImg,
