@@ -1,5 +1,5 @@
 import React, { useState, useMemo, useEffect } from 'react';
-import { Award, Trophy, Star, ChevronRight, TrendingUp, Sparkles, Activity, Search, Shield, Target, Flame, Users, ArrowUpRight, BarChart2, Clock } from 'lucide-react';
+import { Award, Trophy, Star, TrendingUp, Sparkles, Activity, Search, Shield, Target, Flame, Users, ArrowUpRight, BarChart2, Clock } from 'lucide-react';
 import { PLAYERS } from '../data/playersData';
 import { SEASON_LEADERS, ALL_AWARDS } from '../data/awardsData';
 import { REGULAR_SEASON_CAREER_TOTALS, SINGLE_SEASON_INDIVIDUAL } from '../data/recordsData';
@@ -816,21 +816,13 @@ export const StatLeadersView: React.FC<StatLeadersViewProps> = ({
                       </div>
                     </div>
 
-                    {/* Right: Stat Value & Action */}
+                    {/* Right: Stat Value */}
                     <div className="flex items-center justify-between sm:justify-end gap-4 border-t sm:border-t-0 pt-2 sm:pt-0 border-slate-800/80">
                       <div className="text-left sm:text-right">
                         <span className="text-xl sm:text-2xl font-black font-mono text-amber-400 block tracking-tight">
                           {leader.value}
                         </span>
                       </div>
-
-                      {leader.playerId && (
-                        <div className="flex items-center gap-1.5">
-                          <div className="w-8 h-8 rounded-xl bg-slate-900 border border-slate-800 flex items-center justify-center text-slate-400 hover:text-white hover:border-amber-500 transition-all">
-                            <ChevronRight size={16} />
-                          </div>
-                        </div>
-                      )}
                     </div>
                   </div>
                 );
