@@ -57,14 +57,62 @@ export interface POTWWeek {
   status: 'awarded' | 'upcoming';
 }
 
+export interface POTMMonth {
+  id: string;
+  season: 4;
+  month: string;
+  northernWinner: {
+    player: string;
+    team: string;
+    teamId: string;
+    position: string;
+    jersey: string;
+    highlight: string;
+  };
+  southernWinner: {
+    player: string;
+    team: string;
+    teamId: string;
+    position: string;
+    jersey: string;
+    highlight: string;
+  };
+  screenshotUrl: string;
+}
+
+export const SEASON_4_POTM: POTMMonth[] = [
+  {
+    id: 's4-potm-november',
+    season: 4,
+    month: 'November',
+    northernWinner: {
+      player: 'Carlton Daugherty',
+      team: 'Golden State Enterprise',
+      teamId: 'golden-state-enterprise',
+      position: 'SF',
+      jersey: '#28',
+      highlight: 'League-leading 28.4 PPG & 5.0 3PM/G, highlighted by a Season 4-high 44-point outburst at Oakland.',
+    },
+    southernWinner: {
+      player: 'Andor Marai',
+      team: 'California Reds',
+      teamId: 'california-reds',
+      position: 'C',
+      jersey: '#44',
+      highlight: '3-time Weekly Winner in Oct/Nov; capped November by tying the all-time CCH single-game record with 21 rebounds (22 PTS) at SF.',
+    },
+    screenshotUrl: '/assets/aistudio/NBA_2K26_2026-12-10_21-33-12_df7c2b8a.png',
+  },
+];
+
 export const POTW_WEEKS: POTWWeek[] = [
   // ==========================================
-  // SEASON 4 - WEEK 5 (NOV 19 - NOV 25) [CURRENT LATEST]
+  // SEASON 4 - WEEK 6 (NOV 19 - NOV 25) [CURRENT LATEST]
   // ==========================================
   {
-    id: 's4-week-5',
+    id: 's4-week-6',
     season: 4,
-    weekNumber: 5,
+    weekNumber: 6,
     dateRange: 'Nov 19 – Nov 25',
     headline: 'Players of the Week: Cameron Barkley & Mo Alexander Earn Weekly Honors',
     subheadline: 'Cameron Barkley shatters CCH rebounding records with 18 boards in Northern Cali, while Mo Alexander secures his second consecutive POTW award in Southern Cali.',
@@ -111,16 +159,16 @@ export const POTW_WEEKS: POTWWeek[] = [
     }
   },
   // ==========================================
-  // SEASON 4 - WEEK 4 (NOV 12 - NOV 19)
+  // SEASON 4 - WEEK 5 (NOV 12 - NOV 18)
   // ==========================================
   {
-    id: 's4-week-4',
+    id: 's4-week-5',
     season: 4,
-    weekNumber: 4,
-    dateRange: 'Nov 12 – Nov 19',
+    weekNumber: 5,
+    dateRange: 'Nov 12 – Nov 18',
     headline: 'Players of the Week: Carlton Daugherty & Mo Alexander Earn Weekly Honors',
     subheadline: 'Carlton Daugherty torches defenses averaging 31.0 PPG & 7.0 3PM in Northern Cali, while Mo Alexander anchors the paint in Southern Cali with 11.0 RPG.',
-    overview: 'The CCH League Office has officially named its Players of the Week for the most recent stretch of games. Golden State Enterprise rookie sensation Carlton Daugherty claimed Northern Cali honors by averaging a blistering 31.0 points, 6.0 rebounds, and 7.0 three-pointers made per game. In Southern Cali, Los Angeles Dynamics center Mo Alexander earned the award by commanding the interior, averaging 8.0 points, 11.0 rebounds, 3.0 assists, and 2.0 steals per game.',
+    overview: 'The CCH League Office has officially named its Players of the Week for Nov 12 – Nov 18. Golden State Enterprise rookie sensation Carlton Daugherty claimed Northern Cali honors by averaging a blistering 31.0 points, 6.0 rebounds, and 7.0 three-pointers made per game. In Southern Cali, Los Angeles Dynamics center Mo Alexander earned the award by commanding the interior, averaging 8.0 points, 11.0 rebounds, 3.0 assists, and 2.0 steals per game.',
     status: 'awarded',
     newsArticleId: 's4-g30-tigersharks-dominate-paint-admirals-sloan',
     northernWinner: {
@@ -160,6 +208,58 @@ export const POTW_WEEKS: POTWWeek[] = [
         { label: 'RPG', value: '11.0', sub: 'Rebounds Per Game' },
         { label: 'APG', value: '3.0', sub: 'Assists Per Game' },
         { label: 'SPG', value: '2.0', sub: 'Steals Per Game' }
+      ]
+    }
+  },
+  // ==========================================
+  // SEASON 4 - WEEK 4 (NOV 5 - NOV 11)
+  // ==========================================
+  {
+    id: 's4-week-4',
+    season: 4,
+    weekNumber: 4,
+    dateRange: 'Nov 5 – Nov 11',
+    headline: 'Players of the Week: Lloyd Boomer & Andor Marai Capture Week 4 Honors',
+    subheadline: 'Fresno rookie guard Lloyd Boomer takes Northern Cali honors while California center Andor Marai earns his third weekly award of Season 4.',
+    overview: 'Officially verified by the Season 4 Association Awards log, Fresno Mad Dogs explosive rookie guard Lloyd Boomer captured Northern Cali Player of the Week honors for Nov 5 – Nov 11 after fueling Fresno’s surge near the top of the conference, while California Reds center Andor Marai earned back-to-back Southern Cali honors (and his third overall in four weeks).',
+    status: 'awarded',
+    northernWinner: {
+      player: 'Lloyd Boomer',
+      team: 'Fresno Mad Dogs',
+      teamId: 'fresno-mad-dogs',
+      jersey: '#2',
+      position: 'PG',
+      ovr: 83,
+      conference: 'Northern',
+      record: '4-1 Stretch',
+      statSummary: '26.0 PPG • 8.0 APG • 3.0 SPG',
+      keyGame: '26 PTS, 8 AST, 3 STL in Fresno’s road win at Golden State (82-75 W)',
+      blurb: 'Boomer electrified Fresno’s transition attack, creating scoring chances on every possession and establishing himself as an early Rookie of the Year contender.',
+      stats: [
+        { label: 'PPG', value: '26.0', sub: 'Points Per Game' },
+        { label: 'APG', value: '8.0', sub: 'Assists Per Game' },
+        { label: 'SPG', value: '3.0', sub: 'Steals Per Game' },
+        { label: 'CONF', value: 'NORTH', sub: 'Northern Cali' }
+      ]
+    },
+    southernWinner: {
+      player: 'Andor Marai',
+      team: 'California Reds',
+      teamId: 'california-reds',
+      jersey: '#44',
+      position: 'C',
+      ovr: 93,
+      conference: 'Southern',
+      record: 'Back-to-Back POTW',
+      statSummary: '22.0 PPG • 11.5 RPG • 66%+ FG',
+      keyGame: 'Anchored California’s interior scoring and rim protection all week',
+      imageUrl: aMaraiS4_1Img,
+      blurb: 'Marai claimed his second consecutive Southern Cali Player of the Week award — and third in the opening four weeks — building an unstoppable case for November Player of the Month.',
+      stats: [
+        { label: 'PPG', value: '22.0', sub: 'Points Per Game' },
+        { label: 'RPG', value: '11.5', sub: 'Rebounds Per Game' },
+        { label: 'FG%', value: '66%+', sub: 'Interior Efficiency' },
+        { label: 'WEEKS', value: '3x', sub: 'S4 Weekly Winner' }
       ]
     }
   },
@@ -494,9 +594,9 @@ export const ALL_TIME_POTW_LEADERS: HistoricalPOTWLeader[] = [
     player: 'Andor Marai',
     team: 'California Reds',
     teamId: 'california-reds',
-    totalAwards: 5,
+    totalAwards: 6,
     seasons: 'Season 2, Season 3, Season 4',
-    highlights: 'S4 Week 1 & Week 3 Winner; 7\'2" interior titan for California.'
+    highlights: '3-time S4 Weekly Winner (Weeks 1, 3 & 4) & November Southern Cali Player of the Month.'
   },
   {
     player: 'Joshua Bowen',

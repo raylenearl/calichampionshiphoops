@@ -134,6 +134,72 @@ export interface CCHNewsArticle {
 
 export const CCH_NEWS_ARTICLES: CCHNewsArticle[] = [
   {
+    id: 's4-g39-sabrewolves-upset-dynamics-barnes-taylor-creek',
+    title: 'Sabrewolves Stun Dynamics Wire-to-Wire 67-56 Behind Balanced Big Four & Historic 2-Foul Defensive Clinic',
+    subtitle:
+      'San Diego roars to a 43-26 halftime cushion and never trails (18-point peak lead) as Kirk Barnes (16 PTS), Wes Taylor (14 PTS, 4 AST, 6-6 FT), Andre Creek (13 PTS, 8 REB), and Kurt Hood (11 PTS, 6 REB) snap Los Angeles’ four-game win streak — plus official November Players of the Month & Dec 1 Transaction Wire.',
+    date: 'Season 4 Regular Season • Nov 29',
+    season: 4,
+    category: 'recap',
+    featured: true,
+    author: 'CCH Broadcast & Box Score Desk',
+    readTime: '6 min read',
+    youtubeUrl: 'https://www.youtube.com/watch?v=4geD-ZONOKM',
+    imageUrl: '/assets/aistudio/NBA_2K26_2026-12-10_21-22-06_ceb45cfe.png',
+    imageCaption:
+      'San Diego Sabrewolves center Andre Creek (#45) meets Los Angeles Dynamics star Mo Alexander (#48) above the rim in a packed San Diego arena during the Sabrewolves’ wire-to-wire 67-56 upset.',
+    teams: {
+      team1: 'San Diego Sabrewolves',
+      team1Id: 'san-diego-sabrewolves',
+      score1: 67,
+      team2: 'Los Angeles Dynamics',
+      team2Id: 'los-angeles-dynamics',
+      score2: 56,
+    },
+    quarterScores: [
+      { period: 'Q1', team1: 20, team2: 12 },
+      { period: 'Q2', team1: 23, team2: 14 },
+      { period: 'Q3', team1: 12, team2: 17 },
+      { period: 'Q4', team1: 12, team2: 13 },
+    ],
+    headlineQuote:
+      'Holding a high-powered Los Angeles team to 26 points in the first half and committing only two team fouls all night shows elite discipline.',
+    contentParagraphs: [
+      'SAN DIEGO, CA — Playing in front of a 100% capacity home crowd, the San Diego Sabrewolves (3-3) delivered their signature performance of Season 4 on November 29, dismantling the streaking Los Angeles Dynamics (5-3) wire-to-wire for a commanding 67-56 victory. The win snaps Los Angeles’ four-game winning streak, extends San Diego’s own streak to two in a row, and pulls Head Coach Jacob Underwood’s squad back to .500.',
+      'HOW THE GAME WAS WON — A 43-26 FIRST-HALF BLITZ & HISTORIC DISCIPLINE:\nSan Diego came out firing from the opening tip, opening an 8-point edge after the first quarter (20-12) before erupting for 23 points in the second to carry a staggering 43-26 halftime lead. The Sabrewolves pushed their advantage as high as 18 points and NEVER trailed at any point in the contest (Biggest Lead: 18-0). Even more remarkable was San Diego’s defensive poise: the Sabrewolves committed just TWO team fouls the entire night (compared to 8 for Los Angeles), holding the Dynamics to just 4 free-throw attempts while earning 14 trips to the stripe themselves (11-of-14, 79%). Los Angeles made a modest second-half push (17-12 Q3, 13-12 Q4) behind 20 fast-break points, but poor perimeter shooting (4-of-20 from deep, 20%) and 11 turnovers kept the Dynamics firmly at arm’s length.',
+      'BALANCED SABREWOLVES BIG FOUR:\nInstead of relying on one hero, San Diego showcased ruthless offensive balance with four players reaching double figures:\n• Kirk Barnes led all scorers with 16 points (5-15 FG, 2-6 3PT, 4-4 FT), 3 assists, and a block in 27 minutes, preserving his spotless Season 4 free-throw streak.\n• Wes Taylor attacked the rim relentlessly for 14 points (4-8 FG, 6-6 FT), a team-high 4 assists, 2 rebounds, a steal, and a block in just 18 minutes.\n• Andre Creek anchored the paint with 13 points on efficient 6-of-9 shooting (1-2 3PT), a team-high 8 rebounds, and 2 steals.\n• Kurt Hood provided massive interior punch with 11 points (5-7 FG), 6 rebounds (3 offensive), a steal, and an assist in 17 minutes.\n• Tingus Atgusanas (4 PTS, 6 REB, 2 STL), Rick Glover (3 PTS, 1-1 3PT, 2 REB, 1 STL), Garrison Iverson (2 PTS, 3 REB, 1 BLK), Lynwood Washington Jr. (2 PTS, 3 AST), and Matt Holland (2 PTS, 2 REB, 1 STL) rounded out an 18-15 bench scoring edge.',
+      'LOS ANGELES DYNAMICS STANDOUTS & STRUGGLES:\nMo Alexander was a lone pillar of interior efficiency for Los Angeles, shooting 7-of-9 from the floor for 14 points, 8 rebounds, 3 assists, and 3 blocks in 24 minutes. However, All-Star floor general Jack McMichael Jr. endured a tough shooting night under San Diego’s perimeter pressure, finishing with 10 points and 7 assists on 4-of-16 shooting (2-of-11 from three). R.J. Rush added 8 points (4-9 FG), Uwe Kramer went a perfect 3-of-3 (1-1 3PT) for 7 points off the bench, Josh Mullin chipped in 6 points (3-5 FG), Robert Riley had 5 points, 3 assists, and 2 blocks, and Steven Booker contributed 4 points and 5 rebounds.',
+      'TEAM COMPARISON BREAKDOWN:\n• Field Goals: Sabrewolves 26-of-55 (47%) vs. Dynamics 24-of-53 (45%)\n• Three-Pointers: Sabrewolves 4-of-14 (29%) vs. Dynamics 4-of-20 (20%)\n• Free Throws: Sabrewolves 11-of-14 (79%) vs. Dynamics 4-of-4 (100%)\n• Rebounds: Sabrewolves 34 (7 OFF / 27 DEF) vs. Dynamics 28 (2 OFF / 26 DEF)\n• Paint & Fast Break: Points in the Paint tied 32-32; Fast Break Points 20-11 LA; Bench Points 18-15 SD\n• Hustle & Control: Steals 9-8 SD; Blocks 8-3 LA; Turnovers 8 SD vs. 11 LA; Team Fouls 2 SD vs. 8 LA; Time of Possession 16:48 SD vs. 15:11 LA.',
+      'LEAGUE AWARDS & TRANSACTION WIRE UPDATE (NOV 30 – DEC 1):\n• Official November Players of the Month: Golden State Enterprise rookie sensation Carlton Daugherty (Northern Cali) and California Reds center Andor Marai (Southern Cali) were officially crowned Season 4’s November Players of the Month.\n• Dec 1 Signing: San Jose Tigersharks sign PG Speedy Hanson to a 1-year, $1.45M contract.\n• Nov 30 Signing: Golden State Enterprise sign C Jud Drew to a 1-year, $2.85M contract just two days after he was waived by Fresno.\n• Up Next on Dec 1: Los Angeles Dynamics (5-3) travel north to face Golden State Enterprise (3-2), while Fresno Mad Dogs (4-3) visit the unbeaten Oakland Renegades (7-0).',
+    ],
+    quotes: [
+      {
+        speaker: 'Jacob Underwood',
+        title: 'Head Coach • San Diego Sabrewolves (3-3)',
+        quote:
+          'Holding a high-powered Los Angeles team to 26 points in the first half and committing only two team fouls all night shows elite discipline. Kirk, Wes, Andre, and Kurt set the tone on both ends and got us right back to .500.',
+      },
+      {
+        speaker: 'Kirk Barnes',
+        title: 'Guard • San Diego Sabrewolves (16 PTS, 3 AST, 4-4 FT)',
+        quote:
+          'We remembered how opening night went in LA, so protecting our home floor tonight was personal. When four of us are scoring in double figures and Andre is locking down the paint, we can beat anybody in this league.',
+      },
+    ],
+    playerStats: [
+      { player: 'Kirk Barnes', team: 'San Diego Sabrewolves', stat: '16 PTS, 1 REB, 3 AST, 1 BLK (5-15 FG, 2-6 3PT, 4-4 FT)' },
+      { player: 'Wes Taylor', team: 'San Diego Sabrewolves', stat: '14 PTS, 2 REB, 4 AST, 1 STL, 1 BLK (4-8 FG, 6-6 FT)' },
+      { player: 'Andre Creek', team: 'San Diego Sabrewolves', stat: '13 PTS, 8 REB, 1 AST, 2 STL (6-9 FG, 1-2 3PT)' },
+      { player: 'Kurt Hood', team: 'San Diego Sabrewolves', stat: '11 PTS, 6 REB (3 OR), 1 AST, 1 STL (5-7 FG)' },
+      { player: 'Tingus Atgusanas', team: 'San Diego Sabrewolves', stat: '4 PTS, 6 REB, 2 STL (2-5 FG)' },
+      { player: 'Mo Alexander', team: 'Los Angeles Dynamics', stat: '14 PTS, 8 REB, 3 AST, 3 BLK (7-9 FG)' },
+      { player: 'Jack McMichael Jr.', team: 'Los Angeles Dynamics', stat: '10 PTS, 4 REB, 7 AST, 1 STL (4-16 FG, 2-11 3PT)' },
+      { player: 'R.J. Rush', team: 'Los Angeles Dynamics', stat: '8 PTS, 1 REB, 1 STL, 1 BLK (4-9 FG)' },
+      { player: 'Uwe Kramer', team: 'Los Angeles Dynamics', stat: '7 PTS, 1 REB, 1 STL, 1 BLK (3-3 FG, 1-1 3PT)' },
+      { player: 'Josh Mullin', team: 'Los Angeles Dynamics', stat: '6 PTS, 1 REB, 1 AST, 1 STL (3-5 FG)' },
+    ],
+  },
+  {
     id: 's4-nov29-standings-leaders-casey-gibson-signing',
     title: 'Season 4 League Update (Nov 29): Reds Sign 77 OVR PG Casey Gibson; Daugherty (28.4 PPG), Barkley (12.0 RPG) & Pierce (5.5 APG / 2.5 SPG) Pace Stat Leaders as Strykers & Renegades Share Top Spot at 7-0',
     subtitle: 'California adds 6\'6" UC Irvine guard Casey Gibson on a 1-year, $1.45M deal while official Nov 29 Association Standings and Per-Game League Leaders reshape the Season 4 race ahead of LA (5-2) @ SD (2-3).',

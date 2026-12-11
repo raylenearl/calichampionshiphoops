@@ -96,6 +96,60 @@ interface GameHighlight {
 
 const HIGHLIGHT_GAMES: GameHighlight[] = [
   {
+    id: 'game-39',
+    articleId: 's4-g39-sabrewolves-upset-dynamics-barnes-taylor-creek',
+    date: 'Nov 29 • Season 4',
+    headline: 'Sabrewolves Stun Dynamics Wire-to-Wire 67-56',
+    subheadline: 'Barnes (16), Taylor (14), Creek (13) & Hood (11) fuel 43-26 halftime blitz and 2-foul defensive clinic to pull SD to 3-3',
+    narrative:
+      'San Diego never trailed (18-point peak lead) and committed just two team fouls all night, snapping Los Angeles’ four-game win streak behind Kirk Barnes (16 PTS, 3 AST, 4-4 FT), Wes Taylor (14 PTS, 4 AST, 6-6 FT), Andre Creek (13 PTS, 8 REB, 2 STL), and Kurt Hood (11 PTS, 6 REB). Mo Alexander led LA with 14 points (7-9 FG), 8 rebounds, and 3 blocks.',
+    winner: {
+      id: 'san-diego-sabrewolves',
+      name: 'San Diego Sabrewolves',
+      score: 67,
+      record: '3-3 (7th)',
+      isHome: true,
+    },
+    loser: {
+      id: 'los-angeles-dynamics',
+      name: 'Los Angeles Dynamics',
+      score: 56,
+      record: '5-3 (3rd)',
+      isHome: false,
+    },
+    quarters: [
+      { period: 'Q1', team1: 20, team2: 12 },
+      { period: 'Q2', team1: 23, team2: 14 },
+      { period: 'Q3', team1: 12, team2: 17 },
+      { period: 'Q4', team1: 12, team2: 13 },
+    ],
+    starPlayer: {
+      name: 'Kirk Barnes',
+      number: '#5',
+      team: 'San Diego Sabrewolves',
+      position: 'PG/SG • 93 OVR',
+      statline: '16 PTS (4-4 FT) • 3 AST • 1 BLK | Creek: 13 PTS, 8 REB • Taylor: 14 PTS, 4 AST',
+      highlightPill: 'WIRE-TO-WIRE UPSET • ONLY 2 TEAM FOULS',
+      image: '/assets/aistudio/NBA_2K26_2026-12-10_21-22-06_ceb45cfe.png',
+    },
+    keyStats: [
+      { label: '1st Half Surge', value: '43 - 26 SD', desc: '20-12 Q1 & 23-14 Q2; 18-pt biggest lead' },
+      { label: 'Team Fouls', value: '2 - 8 SD', desc: 'Historic discipline; 11/14 FT vs 4/4 FT' },
+      { label: '3PT Defense & Glass', value: '20% / 34-28', desc: 'Held LA to 4/20 3PT & won boards +6' },
+    ],
+    secondaryPerformers: [
+      { name: 'Wes Taylor', team: 'SD', stat: '14 PTS (4-8 FG, 6-6 FT), 2 REB, 4 AST, 1 STL, 1 BLK' },
+      { name: 'Andre Creek', team: 'SD', stat: '13 PTS (6-9 FG, 1-2 3PT), 8 REB, 2 STL' },
+      { name: 'Kurt Hood', team: 'SD', stat: '11 PTS (5-7 FG), 6 REB (3 OR), 1 AST, 1 STL' },
+      { name: 'Mo Alexander', team: 'LA', stat: '14 PTS (7-9 FG), 8 REB, 3 AST, 3 BLK' },
+      { name: 'Jack McMichael Jr.', team: 'LA', stat: '10 PTS (4-16 FG, 2-11 3PT), 4 REB, 7 AST' },
+    ],
+    badgeColor: 'from-slate-600/30 to-amber-500/20 border-amber-500/40 text-amber-300',
+    tagIcon: 'shield',
+    tagText: 'NOV 29 • WIRE-TO-WIRE UPSET',
+    youtubeUrl: 'https://www.youtube.com/watch?v=4geD-ZONOKM',
+  },
+  {
     id: 'game-38',
     articleId: 's4-g38-reds-rout-knights-marai-22-21-record',
     date: 'Nov 28 • Season 4',

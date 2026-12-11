@@ -1,7 +1,7 @@
 import React, { useState } from 'react';
 import { Award, Star, Flame, Calendar, ChevronRight, Shield, Zap, BookOpen, Users, Sparkles, Check, Share2, Filter, Trophy, ArrowUpRight, X } from 'lucide-react';
 import { TeamBadge } from './TeamBadge';
-import { POTW_WEEKS, ALL_TIME_POTW_LEADERS, POTWWeek } from '../data/potwData';
+import { POTW_WEEKS, ALL_TIME_POTW_LEADERS, SEASON_4_POTM, POTWWeek } from '../data/potwData';
 import jamarDean1Img from '../assets/images/JamarDean1.png';
 import aMaraiS4_1Img from '../assets/images/AMaraiS4_1.png';
 import ajHintonS4_1Img from '../assets/images/AJHintonS4_1.png';
@@ -101,6 +101,69 @@ export const PlayerOfTheWeekView: React.FC<PlayerOfTheWeekViewProps> = ({
             )}
           </div>
         </div>
+
+        {/* Season 4 Players of the Month Highlight Strip */}
+        {SEASON_4_POTM.length > 0 && (
+          <div className="pt-4 border-t border-slate-800/80 relative z-10 space-y-3">
+            <div className="flex items-center justify-between flex-wrap gap-2">
+              <span className="text-xs font-mono font-black uppercase tracking-wider text-amber-400 flex items-center gap-1.5">
+                <Trophy size={14} /> Season 4 Players of the Month
+              </span>
+              <span className="text-[11px] font-mono text-slate-400">
+                Official Association Season Awards
+              </span>
+            </div>
+            {SEASON_4_POTM.map((potm) => (
+              <div
+                key={potm.id}
+                className="grid grid-cols-1 md:grid-cols-2 gap-3"
+              >
+                <div
+                  onClick={() => onSelectTeam && onSelectTeam(potm.northernWinner.teamId, 4)}
+                  className="bg-slate-950/90 border border-amber-500/30 hover:border-amber-400/60 rounded-2xl p-4 flex items-start gap-3 transition-all cursor-pointer"
+                >
+                  <TeamBadge teamId={potm.northernWinner.teamId} size="md" />
+                  <div className="min-w-0 space-y-1">
+                    <div className="flex items-center gap-2 flex-wrap">
+                      <span className="text-[10px] font-mono font-black uppercase px-2 py-0.5 rounded bg-amber-500/20 text-amber-300 border border-amber-500/30">
+                        {potm.month} • Northern Cali POTM
+                      </span>
+                    </div>
+                    <div className="text-base font-black text-white">
+                      {potm.northernWinner.player}{' '}
+                      <span className="text-xs font-mono text-slate-400 font-bold">
+                        {potm.northernWinner.jersey} • {potm.northernWinner.position}
+                      </span>
+                    </div>
+                    <div className="text-xs font-semibold text-amber-300">{potm.northernWinner.team}</div>
+                    <p className="text-xs text-slate-300 leading-relaxed">{potm.northernWinner.highlight}</p>
+                  </div>
+                </div>
+                <div
+                  onClick={() => onSelectTeam && onSelectTeam(potm.southernWinner.teamId, 4)}
+                  className="bg-slate-950/90 border border-red-500/30 hover:border-red-400/60 rounded-2xl p-4 flex items-start gap-3 transition-all cursor-pointer"
+                >
+                  <TeamBadge teamId={potm.southernWinner.teamId} size="md" />
+                  <div className="min-w-0 space-y-1">
+                    <div className="flex items-center gap-2 flex-wrap">
+                      <span className="text-[10px] font-mono font-black uppercase px-2 py-0.5 rounded bg-red-500/20 text-red-300 border border-red-500/30">
+                        {potm.month} • Southern Cali POTM
+                      </span>
+                    </div>
+                    <div className="text-base font-black text-white">
+                      {potm.southernWinner.player}{' '}
+                      <span className="text-xs font-mono text-slate-400 font-bold">
+                        {potm.southernWinner.jersey} • {potm.southernWinner.position}
+                      </span>
+                    </div>
+                    <div className="text-xs font-semibold text-red-300">{potm.southernWinner.team}</div>
+                    <p className="text-xs text-slate-300 leading-relaxed">{potm.southernWinner.highlight}</p>
+                  </div>
+                </div>
+              </div>
+            ))}
+          </div>
+        )}
 
         {/* Week Selector Chips */}
         <div className="pt-4 border-t border-slate-800/80 relative z-10 flex flex-wrap items-center gap-2.5">

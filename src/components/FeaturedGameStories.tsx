@@ -91,206 +91,66 @@ const getYouTubeEmbedSrc = (url?: string, embedUrl?: string) => {
   return url;
 };
 
-// Front page displays ONLY the Nov 28 slate via tabs; all previous articles live in the News Archives.
-const NOV_28_STORIES: GameStory[] = [
+// Front page displays the latest Nov 29 Cover Story; all previous game recaps live in the News Archives.
+const COVER_STORIES: GameStory[] = [
   {
-    id: 's4-g37-enterprise-vs-renegades',
-    tabLabel: 'GS Enterprise @ OAK Renegades',
-    tabMeta: 'FINAL • 63-70',
-    articleId: 's4-g37-renegades-outlast-enterprise-reece-daugherty-44',
+    id: 's4-g39-dynamics-at-sabrewolves',
+    tabLabel: 'LA Dynamics @ SD Sabrewolves',
+    tabMeta: 'FINAL • 56-67',
+    articleId: 's4-g39-sabrewolves-upset-dynamics-barnes-taylor-creek',
     status: 'final',
-    badgeTag: '★ S4 REGULAR SEASON • NOV 28 COVER STORY',
+    badgeTag: '★ S4 REGULAR SEASON • NOV 29 COVER STORY',
     badgeColor: 'border-amber-500/60 bg-amber-500/20 text-amber-300',
-    title: 'Renegades Stay Perfect at 7-0 Behind Reece’s 29 Points & 22-4 Bench Blitz, Outlasting Daugherty’s 44-Point Explosion 70-63',
+    title: 'Sabrewolves Stun Dynamics Wire-to-Wire 67-56 Behind Balanced Big Four & Historic 2-Foul Defensive Clinic',
     subtitle:
-      'Alonzo Reece shoots 9-of-12 (5-6 3PT, 6-6 FT) for 29 points and Oakland closes with a 20-14 fourth quarter to withstand Carlton Daugherty’s Season 4-high 44 points and Cameron Barkley’s 14 rebounds.',
-    youtubeUrl: 'https://www.youtube.com/watch?v=RgQqbS5QfNo',
-    youtubeEmbedUrl: 'https://www.youtube.com/embed/RgQqbS5QfNo?si=17OHIG80x_amgSMK',
-    date: 'Nov 28 • Season 4 Regular Season',
-    image: '/assets/aistudio/NBA_2K26_2026-12-03_22-10-55_5c0865dd.png',
+      'Kirk Barnes (16 PTS), Wes Taylor (14 PTS, 4 AST, 6-6 FT), Andre Creek (13 PTS, 8 REB), and Kurt Hood (11 PTS, 6 REB) power a 43-26 halftime blitz as San Diego snaps Los Angeles’ four-game win streak without ever trailing.',
+    youtubeUrl: 'https://www.youtube.com/watch?v=4geD-ZONOKM',
+    youtubeEmbedUrl: 'https://www.youtube.com/embed/4geD-ZONOKM?si=s779yREQtgz4hWNY',
+    date: 'Nov 29 • Season 4 Regular Season',
+    image: '/assets/aistudio/NBA_2K26_2026-12-10_21-22-06_ceb45cfe.png',
     imageCaption:
-      'Oakland Renegades guard Alonzo Reece (#22) elevates in the lane against Jud Thompson (#17) during his 29-point, 9-of-12 shooting masterclass to keep Oakland unbeaten at 7-0.',
-    coverOptions: [
-      {
-        url: '/assets/aistudio/NBA_2K26_2026-12-03_22-10-55_5c0865dd.png',
-        label: 'Reece Rim Attack',
-        caption: 'Alonzo Reece (#22) elevates in the lane against Jud Thompson (#17) on his way to 29 points (9-12 FG, 5-6 3PT, 6-6 FT).',
-      },
-      {
-        url: '/assets/aistudio/NBA_2K26_2026-12-03_22-10-37_539ae8ef.png',
-        label: 'Daugherty 44-PT 3PT',
-        caption: 'Carlton Daugherty (#28) rises from deep over Kenneth McLeod (#27) during his Season 4-high 44-point outburst (7-16 3PT).',
-      },
-      {
-        url: '/assets/aistudio/NBA_2K26_2026-12-03_22-10-22_ec1f9abc.png',
-        label: 'Daugherty Paint Drive',
-        caption: 'Carlton Daugherty (#28) attacks the rim past Carl Marks (#23) — scoring 69.8% of Golden State’s 63 points.',
-      },
-      {
-        url: '/assets/aistudio/NBA_2K26_2026-12-03_22-11-32_f62a8eff.png',
-        label: 'Reece Paint Finish',
-        caption: 'Alonzo Reece (#22) scores over Jud Thompson (#17) above the Cali Championship Hoops emblem.',
-      },
-      {
-        url: '/assets/aistudio/NBA_2K26_2026-12-03_22-09-43_7bbc59d7.png',
-        label: 'Jordan vs. Dean',
-        caption: 'King Jordan (#1) shoots over Jamar Dean (#10) with Cameron Barkley (#43) and Joshua Bowen (#29) battling for position.',
-      },
-      {
-        url: '/assets/aistudio/NBA_2K26_2026-12-03_21-14-32_064f78c7.png',
-        label: 'Starting Lineups',
-        caption: 'Official Nov 28 starting lineups: Golden State Enterprise at Oakland Renegades.',
-      },
-      {
-        url: '/assets/aistudio/NBA_2K26_2026-12-03_21-37-35_051c50bf.png',
-        label: 'Halftime Report',
-        caption: 'Halftime studio breakdown: Oakland led 33-31 on 52% shooting despite Daugherty’s 23 first-half points.',
-      },
-    ],
-    secondaryImage: '/assets/aistudio/NBA_2K26_2026-12-03_22-10-37_539ae8ef.png',
-    secondaryImageCaption:
-      'Carlton Daugherty (#28) erupted for a Season 4-high 44 points (16-31 FG, 7-16 3PT, 5-5 FT) — 69.8% of Golden State’s offense.',
+      'San Diego Sabrewolves center Andre Creek (#45) contests Los Angeles Dynamics big man Mo Alexander (#48) high above the rim during San Diego’s wire-to-wire 67-56 home triumph.',
     winner: {
-      id: 'oakland-renegades',
-      name: 'Oakland Renegades',
-      city: 'Oakland',
-      nickname: 'Renegades',
-      score: 70,
-      record: '7-0 (T-1st)',
+      id: 'san-diego-sabrewolves',
+      name: 'San Diego Sabrewolves',
+      city: 'San Diego',
+      nickname: 'Sabrewolves',
+      score: 67,
+      record: '3-3 (7th)',
       isHome: true,
     },
     loser: {
-      id: 'golden-state-enterprise',
-      name: 'Golden State Enterprise',
-      city: 'Golden State',
-      nickname: 'Enterprise',
-      score: 63,
-      record: '3-2 (6th)',
+      id: 'los-angeles-dynamics',
+      name: 'Los Angeles Dynamics',
+      city: 'Los Angeles',
+      nickname: 'Dynamics',
+      score: 56,
+      record: '5-3 (3rd)',
       isHome: false,
     },
     quarterScores: [
-      { period: 'Q1', team1: 15, team2: 15 },
-      { period: 'Q2', team1: 18, team2: 16 },
-      { period: 'Q3', team1: 17, team2: 18 },
-      { period: 'Q4', team1: 20, team2: 14 },
+      { period: 'Q1', team1: 20, team2: 12 },
+      { period: 'Q2', team1: 23, team2: 14 },
+      { period: 'Q3', team1: 12, team2: 17 },
+      { period: 'Q4', team1: 12, team2: 13 },
     ],
     starPlayer: {
-      name: 'Alonzo Reece',
-      team: 'Oakland Renegades',
-      statline: '29 PTS (9-12 FG, 5-6 3PT, 6-6 FT) • 4 REB • 2 BLK • 0 FLS',
+      name: 'Kirk Barnes & Andre Creek',
+      team: 'San Diego Sabrewolves',
+      statline: 'Barnes: 16 PTS, 3 AST, 4-4 FT • Creek: 13 PTS (6-9 FG), 8 REB, 2 STL • Taylor: 14 PTS, 4 AST, 6-6 FT',
       highlight:
-        'Delivered a surgical 29-point outing on 75% shooting to outduel Carlton Daugherty’s 44-point night and lift Oakland to an unbeaten 7-0.',
+        'Four Sabrewolves scored in double figures as San Diego roared to a 43-26 halftime lead, never trailed, and climbed back to .500 at 3-3.',
     },
     keyStats: [
-      { label: 'Alonzo Reece (OAK)', value: '29 PTS, 5-6 3PT', desc: '9-12 FG, 6-6 FT, 4 REB, 2 BLK as POTG' },
-      { label: 'Carlton Daugherty (GS)', value: '44 PTS, 7-16 3PT', desc: 'Season 4 scoring high (16-31 FG, 5-5 FT)' },
-      { label: 'Bench Scoring', value: '22 - 4 OAK', desc: 'Jaycee Moon (11 PTS) & Shaun Perry (7 REB) sparked run' },
-      { label: 'Fourth Quarter Close', value: '20 - 14 OAK', desc: '7-8 FT, 4 BLK, 3 dunks while holding GS to 28% FG' },
+      { label: '1st Half Blitz', value: '43 - 26 SD', desc: '20-12 Q1 & 23-14 Q2 • Biggest lead 18 (LA led 0)' },
+      { label: 'Balanced Big Four', value: '54 PTS (4)', desc: 'Barnes 16, Taylor 14, Creek 13, Hood 11 (5-7 FG)' },
+      { label: 'Defensive Discipline', value: '2 Team Fouls', desc: 'Held LA to 4/20 3PT (20%) & 11-4 FT edge' },
+      { label: 'Glass & Possession', value: '34-28 REB', desc: '7-2 offensive boards & 16:48 to 15:11 TOP' },
     ],
     quote: {
-      speaker: 'Alonzo Reece',
-      role: 'Guard • Oakland Renegades (7-0 Record • T-1st in CCH)',
-      text: 'Carlton Daugherty was hitting everything tonight, so we knew we had to match his shot-making and trust our depth. Jaycee gave us a huge spark off the bench, Jamar stayed poised with six assists and clutch free throws, and our fourth-quarter defense closed the door to get us to 7-0.',
-    },
-  },
-  {
-    id: 's4-g38-reds-vs-knights',
-    tabLabel: 'CAL Reds @ SF Knights',
-    tabMeta: 'FINAL • 69-47',
-    articleId: 's4-g38-reds-rout-knights-marai-22-21-record',
-    status: 'final',
-    badgeTag: '★ S4 REGULAR SEASON • NOV 28 RECORD-TYING 21 REB',
-    badgeColor: 'border-red-500/60 bg-red-500/20 text-red-300',
-    title: 'Andor Marai Ties All-Time CCH Rebound Record (21 REB) With 22-Point Double-Double as Reds Rout Knights 69-47',
-    subtitle:
-      'Andor Marai shoots 11-of-15 for 22 points and ties Adrian Pognotti’s 21-rebound single-game record, Stan Roberts adds 14 points (3-7 3PT), and California closes on a 20-9 fourth quarter to climb to 6-5.',
-    youtubeUrl: 'https://www.youtube.com/watch?v=1CYB4Mevkg0',
-    youtubeEmbedUrl: 'https://www.youtube.com/embed/1CYB4Mevkg0?si=uQ8dcV8J1m5wyvt7',
-    date: 'Nov 28 • Season 4 Regular Season',
-    image: '/assets/aistudio/NBA_2K26_2026-12-03_23-06-02_d1f0632c.png',
-    imageCaption:
-      'California Reds center Andor Marai (#44) soars at the rim over Ed Burks (#23) and Erik Higgins (#11) on his way to 22 points (11-15 FG) and an all-time CCH record-tying 21 rebounds.',
-    coverOptions: [
-      {
-        url: '/assets/aistudio/NBA_2K26_2026-12-03_23-06-02_d1f0632c.png',
-        label: 'Marai Rim Finish',
-        caption: 'Andor Marai (#44) finishes high off the glass over Ed Burks (#23) and Erik Higgins (#11) during his 22-point, 21-rebound showcase.',
-      },
-      {
-        url: '/assets/aistudio/NBA_2K26_2026-12-03_23-06-17_a9a35e74.png',
-        label: 'Marai Over Payton',
-        caption: 'Andor Marai (#44) releases a high-arcing jumper over Marion Payton (#50) above the center-court Knights logo.',
-      },
-      {
-        url: '/assets/aistudio/NBA_2K26_2026-12-03_23-06-26_2dacae36.png',
-        label: 'Marai Mid-Post',
-        caption: 'Andor Marai (#44) rises cleanly over Marion Payton (#50) on 11-of-15 shooting (73.3% FG).',
-      },
-      {
-        url: '/assets/aistudio/NBA_2K26_2026-12-03_23-05-37_6fa02028.png',
-        label: 'Stan Roberts 3PT',
-        caption: 'Stan Roberts (#4) fires from deep on his way to 14 points (5-9 FG, 3-7 3PT) and 3 assists.',
-      },
-      {
-        url: '/assets/aistudio/NBA_2K26_2026-12-03_23-05-19_19965d5f.png',
-        label: 'Payton Jumper',
-        caption: 'Knights center Marion Payton (#50) rises for a mid-range jumper against Stan Roberts (#4) and Donald Rodman (#2).',
-      },
-      {
-        url: '/assets/aistudio/NBA_2K26_2026-12-03_22-15-03_a47f5921.png',
-        label: 'Starting Lineups',
-        caption: 'Official Nov 28 starting lineups: California Reds at San Francisco Knights.',
-      },
-      {
-        url: '/assets/aistudio/NBA_2K26_2026-12-03_23-04-14_c8849bf3.png',
-        label: 'Team Comparison',
-        caption: 'Official Total Game Team Comparison: Reds 69, Knights 47 — 53% FG, 40-28 paint, 41-25 rebounds, 9-2 blocks.',
-      },
-    ],
-    secondaryImage: '/assets/aistudio/NBA_2K26_2026-12-03_23-06-17_a9a35e74.png',
-    secondaryImageCaption:
-      'Andor Marai (#44) matched the all-time CCH single-game rebounding record with 21 boards (4 offensive) while shooting 11-of-15 from the floor.',
-    winner: {
-      id: 'california-reds',
-      name: 'California Reds',
-      city: 'California',
-      nickname: 'Reds',
-      score: 69,
-      record: '6-5 (4th)',
-      isHome: false,
-    },
-    loser: {
-      id: 'san-francisco-knights',
-      name: 'San Francisco Knights',
-      city: 'San Francisco',
-      nickname: 'Knights',
-      score: 47,
-      record: '0-8 (12th)',
-      isHome: true,
-    },
-    quarterScores: [
-      { period: 'Q1', team1: 17, team2: 9 },
-      { period: 'Q2', team1: 14, team2: 14 },
-      { period: 'Q3', team1: 18, team2: 15 },
-      { period: 'Q4', team1: 20, team2: 9 },
-    ],
-    starPlayer: {
-      name: 'Andor Marai',
-      team: 'California Reds',
-      statline: '22 PTS (11-15 FG) • 21 REB (Tied CCH Record, 4 OR) • 4 AST • 2 STL • 1 BLK',
-      highlight:
-        'Posted a historic 22-point, 21-rebound 20/20 performance with zero fouls to match the all-time CCH single-game rebounding record and power California to 6-5.',
-    },
-    keyStats: [
-      { label: 'Andor Marai (CAL)', value: '22 PTS, 21 REB', desc: '11-15 FG, 4 AST, 2 STL — tied CCH rebound record' },
-      { label: 'Stan Roberts (CAL)', value: '14 PTS, 3-7 3PT', desc: '5-9 FG, 3 AST, 1 STL • Holman added 4 BLK' },
-      { label: 'Paint & Glass', value: '40-28 / 41-25', desc: '12-2 2nd chance pts & 9-2 blocks for CAL' },
-      { label: '2nd Half Surge', value: '38 - 24 CAL', desc: '59% FG (16/27) & 20-9 Q4 blitz • 24-pt peak lead' },
-    ],
-    quote: {
-      speaker: 'Andor Marai',
-      role: 'Center • California Reds (6-5 Record • Co-Holder CCH 21-REB Record)',
-      text: 'Coach challenged us to own the glass and protect the rim for all four quarters. Stan knocked down big threes to open up the paint, Malik was swatting everything at the rim, and grabbing 21 rebounds to get back above .500 feels huge for this group.',
+      speaker: 'Jacob Underwood',
+      role: 'Head Coach • San Diego Sabrewolves (3-3 Record • 2-Game Win Streak)',
+      text: 'This is the identity we built all offseason. Holding a high-powered Los Angeles team to 26 points in the first half and committing only two team fouls all night shows elite discipline. Kirk, Wes, Andre, and Kurt set the tone on both ends and got us right back to .500.',
     },
   },
 ];
@@ -301,10 +161,10 @@ export const FeaturedGameStories: React.FC<FeaturedGameStoriesProps> = ({
   onNavigateToTab,
 }) => {
   const [activeVideoStoryId, setActiveVideoStoryId] = useState<string | null>(null);
-  const [selectedStoryId, setSelectedStoryId] = useState<string>(NOV_28_STORIES[0].id);
+  const [selectedStoryId, setSelectedStoryId] = useState<string>(COVER_STORIES[0].id);
   const [selectedCoverIndex, setSelectedCoverIndex] = useState<number>(0);
 
-  const story = NOV_28_STORIES.find((s) => s.id === selectedStoryId) || NOV_28_STORIES[0];
+  const story = COVER_STORIES.find((s) => s.id === selectedStoryId) || COVER_STORIES[0];
   const activeCover =
     story.coverOptions && story.coverOptions[selectedCoverIndex]
       ? story.coverOptions[selectedCoverIndex]
@@ -327,11 +187,11 @@ export const FeaturedGameStories: React.FC<FeaturedGameStoriesProps> = ({
               <Flame size={18} />
             </span>
             <h2 className="text-xl sm:text-2xl font-black text-white tracking-tight">
-              Featured Cover Stories
+              Featured Cover Story
             </h2>
             <span className="text-xs font-mono font-bold uppercase tracking-wider bg-amber-500/20 text-amber-300 px-2.5 py-0.5 rounded-full border border-amber-500/30 flex items-center gap-1.5">
               <Sparkles size={11} className="text-amber-400" />
-              NOV 28 SLATE • SEASON 4
+              NOV 29 • SEASON 4
             </span>
           </div>
         </div>
@@ -339,7 +199,7 @@ export const FeaturedGameStories: React.FC<FeaturedGameStoriesProps> = ({
         {/* Game Tabs + News Archives & Schedule Links */}
         <div className="flex flex-wrap items-center gap-2 shrink-0">
           <div className="flex flex-wrap items-center bg-slate-900 border border-slate-800 rounded-xl p-1 gap-1">
-            {NOV_28_STORIES.map((gameTab) => {
+            {COVER_STORIES.map((gameTab) => {
               const isActive = story.id === gameTab.id;
               return (
                 <button
