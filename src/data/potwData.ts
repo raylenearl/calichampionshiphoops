@@ -99,7 +99,7 @@ export const SEASON_4_POTM: POTMMonth[] = [
       teamId: 'california-reds',
       position: 'C',
       jersey: '#44',
-      highlight: '3-time Weekly Winner in Oct/Nov; capped November by tying the all-time CCH single-game record with 21 rebounds (22 PTS) at SF.',
+      highlight: '4-time S4 Weekly Winner (Weeks 1, 3, 4 & 7); capped November by tying the all-time CCH single-game record with 21 rebounds (22 PTS) at SF.',
     },
     screenshotUrl: '/assets/aistudio/NBA_2K26_2026-12-10_21-33-12_df7c2b8a.webp',
   },
@@ -107,7 +107,173 @@ export const SEASON_4_POTM: POTMMonth[] = [
 
 export const POTW_WEEKS: POTWWeek[] = [
   // ==========================================
-  // SEASON 4 - WEEK 6 (NOV 19 - NOV 25) [CURRENT LATEST]
+  // SEASON 4 - WEEK 8 (DEC 3 - DEC 9) [CURRENT LATEST]
+  // ==========================================
+  {
+    id: 's4-week-8',
+    season: 4,
+    weekNumber: 8,
+    dateRange: 'Dec 3 – Dec 9',
+    headline: 'Players of the Week: Carlton Daugherty & Ray Gambino Gamble Claim Week 8 Honors',
+    subheadline: 'Carlton Daugherty records a 16-point, 10-assist, 3-block masterpiece in Northern Cali, while Ray Gambino Gamble powers the unbeaten Strykers to 8-0 in Southern Cali.',
+    overview: 'The CCH League Office has officially announced the Players of the Week for Dec 3 – Dec 9. Golden State Enterprise rookie sensation Carlton Daugherty claimed his second weekly award of Season 4 — following his November Northern Cali Player of the Month honor — by stuffing the stat sheet with 16 points, 10 assists, and 3 blocks at Los Angeles. In Southern Cali, San Diego Strykers floor general Ray Gambino Gamble captured Week 8 honors after dropping a game-high 19 points, 7 rebounds, and 3 assists to lift the unbeaten Strykers past Sacramento 76-62 and improve to 8-0.',
+    status: 'awarded',
+    newsArticleId: 's4-g46-strykers-stay-unbeaten-rally-past-stallions',
+    northernWinner: {
+      player: 'Carlton Daugherty',
+      team: 'Golden State Enterprise',
+      teamId: 'golden-state-enterprise',
+      jersey: '#28',
+      position: 'SF',
+      ovr: 85,
+      conference: 'Northern',
+      record: '2nd S4 POTW',
+      statSummary: '16.0 PPG • 10.0 APG • 3.0 BPG • 100% FT',
+      keyGame: '16 PTS (3-3 FT), 10 AST, 3 BLK, 1 STL, 1 TO at Los Angeles (Dec 6)',
+      imageUrl: carltonDaughertyImg,
+      blurb: 'Fresh off capturing November Northern Cali Player of the Month honors, Daugherty showcased his elite playmaking and two-way versatility with a 16-point, 10-assist, 3-block double-double against Los Angeles.',
+      stats: [
+        { label: 'PPG', value: '16.0', sub: 'Points Per Game' },
+        { label: 'APG', value: '10.0', sub: 'Assists Per Game' },
+        { label: 'BPG', value: '3.0', sub: 'Blocks Per Game' },
+        { label: 'FT%', value: '100%', sub: '3/3 Free Throws' }
+      ]
+    },
+    southernWinner: {
+      player: 'Ray Gambino Gamble',
+      team: 'San Diego Strykers',
+      teamId: 'san-diego-strykers',
+      jersey: '#84',
+      position: 'PG',
+      ovr: 94,
+      conference: 'Southern',
+      record: '1-0 (8-0 Overall)',
+      statSummary: '19.0 PPG • 7.0 RPG • 3.0 APG • 57.1% FG',
+      keyGame: '19 PTS (8-14 FG, 1-2 3PT), 7 REB, 3 AST, 1 STL, 1 BLK vs Sacramento (76-62 W)',
+      blurb: 'Gamble spearheaded San Diego’s 39-24 second-half surge against the defending champion Stallions, pouring in a game-high 19 points on 57.1% shooting while grabbing 7 rebounds to keep the Strykers flawless at 8-0.',
+      stats: [
+        { label: 'PPG', value: '19.0', sub: 'Points Per Game' },
+        { label: 'RPG', value: '7.0', sub: 'Rebounds Per Game' },
+        { label: 'APG', value: '3.0', sub: 'Assists Per Game' },
+        { label: 'FG%', value: '57.1%', sub: '8/14 Field Goals' }
+      ]
+    },
+    honorableMentions: [
+      {
+        player: 'Jack McMichael Jr.',
+        team: 'Los Angeles Dynamics',
+        teamId: 'los-angeles-dynamics',
+        conference: 'Southern',
+        stat: '23 PTS (8-14 FG, 4-8 3PT), 2 STL in 78-72 sweep of Golden State (Dec 6)'
+      },
+      {
+        player: 'Andor Marai',
+        team: 'California Reds',
+        teamId: 'california-reds',
+        conference: 'Southern',
+        stat: '16 PTS (4-5 FG, 2-3 3PT), 20 REB in 80-46 rout at Fresno (Dec 3)'
+      },
+      {
+        player: 'Stephan Sirven',
+        team: 'Anaheim Admirals',
+        teamId: 'anaheim-admirals',
+        conference: 'Southern',
+        stat: '15.5 PPG, 5.0 APG in 2-0 road week at San Francisco & Long Beach'
+      },
+      {
+        player: 'Ben Best',
+        team: 'San Diego Strykers',
+        teamId: 'san-diego-strykers',
+        conference: 'Southern',
+        stat: '14 PTS (4-5 FG, 3-4 3PT), 0 TO in 15 MIN vs Sacramento (Dec 9)'
+      }
+    ]
+  },
+  // ==========================================
+  // SEASON 4 - WEEK 7 (NOV 26 - DEC 2)
+  // ==========================================
+  {
+    id: 's4-week-7',
+    season: 4,
+    weekNumber: 7,
+    dateRange: 'Nov 26 – Dec 2',
+    headline: 'Players of the Week: Adrian Pognotti & Andor Marai Dominate the Glass for Week 7 Honors',
+    subheadline: 'Both centers erupt for all-time CCH single-game record 21-rebound masterpieces during a historic week inside the paint.',
+    overview: 'The CCH League Office named Sacramento Stallions center Adrian Pognotti and California Reds center Andor Marai as Players of the Week for Nov 26 – Dec 2. Both big men etched their names into the CCH record books during the slate: Pognotti erupted for 26 points and an all-time CCH record 21 rebounds to lift Sacramento past Fresno 53-46, while Marai matched the 21-rebound record two days later with 22 points (11-15 FG), 4 assists, and 2 steals in California’s 69-47 rout at San Francisco to earn his fourth weekly honor of Season 4.',
+    status: 'awarded',
+    newsArticleId: 's4-g35-stallions-rally-past-mad-dogs-pognotti-21-reb-record',
+    northernWinner: {
+      player: 'Adrian Pognotti',
+      team: 'Sacramento Stallions',
+      teamId: 'sacramento-stallions',
+      jersey: '#44',
+      position: 'C',
+      ovr: 87,
+      conference: 'Northern',
+      record: '1-0 Stretch',
+      statSummary: '26.0 PPG • 21.0 RPG (CCH Record) • 64.7% FG • 100% 3PT',
+      keyGame: '26 PTS (11-17 FG, 2-2 3PT), 21 REB (CCH Record) vs Fresno (53-46 W)',
+      blurb: 'Pognotti powered Sacramento’s 33-19 second-half comeback against Fresno, shattering Cameron Barkley’s week-old rebounding mark with 21 boards while burying 11-of-17 shots including both attempts from three.',
+      stats: [
+        { label: 'PPG', value: '26.0', sub: 'Points Per Game' },
+        { label: 'RPG', value: '21.0', sub: 'CCH Single-Game Record' },
+        { label: 'FG%', value: '64.7%', sub: '11/17 Field Goals' },
+        { label: '3PT%', value: '100%', sub: '2/2 Three-Pointers' }
+      ]
+    },
+    southernWinner: {
+      player: 'Andor Marai',
+      team: 'California Reds',
+      teamId: 'california-reds',
+      jersey: '#44',
+      position: 'C',
+      ovr: 93,
+      conference: 'Southern',
+      record: '4th S4 POTW',
+      statSummary: '22.0 PPG • 21.0 RPG (T-CCH Record) • 4.0 APG • 73.3% FG',
+      keyGame: '22 PTS (11-15 FG), 21 REB (T-CCH Record), 4 AST, 2 STL at SF (69-47 W)',
+      imageUrl: aMaraiS4_1Img,
+      blurb: 'Marai answered Pognotti’s record just 48 hours later by tying the all-time CCH mark with 21 rebounds alongside 22 points on 73.3% shooting, capturing his fourth Southern Cali Player of the Week award of Season 4.',
+      stats: [
+        { label: 'PPG', value: '22.0', sub: 'Points Per Game' },
+        { label: 'RPG', value: '21.0', sub: 'Tied CCH Record' },
+        { label: 'APG', value: '4.0', sub: 'Assists Per Game' },
+        { label: 'FG%', value: '73.3%', sub: '11/15 Field Goals' }
+      ]
+    },
+    honorableMentions: [
+      {
+        player: 'Alonzo Reece',
+        team: 'Oakland Renegades',
+        teamId: 'oakland-renegades',
+        conference: 'Northern',
+        stat: '29 PTS (9-12 FG, 5-6 3PT) vs Golden State & 12 PTS, 7 AST vs Fresno (2-0)'
+      },
+      {
+        player: 'Jamar Dean',
+        team: 'Oakland Renegades',
+        teamId: 'oakland-renegades',
+        conference: 'Northern',
+        stat: '29 PTS (13-15 FG, 3-3 3PT), 3 STL in 81-63 rout of Fresno (Dec 1)'
+      },
+      {
+        player: 'Carlton Daugherty',
+        team: 'Golden State Enterprise',
+        teamId: 'golden-state-enterprise',
+        conference: 'Northern',
+        stat: 'Season 4-high 44 PTS (16-31 FG, 7-16 3PT) at Oakland (Nov 28)'
+      },
+      {
+        player: 'R.J. Rush',
+        team: 'Los Angeles Dynamics',
+        teamId: 'los-angeles-dynamics',
+        conference: 'Southern',
+        stat: '25 PTS (10-16 FG, 3-6 3PT) in 56-50 road win at Golden State (Dec 1)'
+      }
+    ]
+  },
+  // ==========================================
+  // SEASON 4 - WEEK 6 (NOV 19 - NOV 25)
   // ==========================================
   {
     id: 's4-week-6',
@@ -572,7 +738,7 @@ export const ALL_TIME_POTW_LEADERS: HistoricalPOTWLeader[] = [
     teamId: 'los-angeles-dynamics',
     totalAwards: 6,
     seasons: 'Season 1, Season 2, Season 3, Season 4',
-    highlights: 'Season 1 DPOY & Defensive Triple Crown winner; back-to-back S4 POTW (Weeks 4–5).'
+    highlights: 'Season 1 DPOY & Defensive Triple Crown winner; back-to-back S4 POTW (Weeks 5–6).'
   },
   {
     player: 'Jamar Dean',
@@ -594,9 +760,9 @@ export const ALL_TIME_POTW_LEADERS: HistoricalPOTWLeader[] = [
     player: 'Andor Marai',
     team: 'California Reds',
     teamId: 'california-reds',
-    totalAwards: 6,
+    totalAwards: 7,
     seasons: 'Season 2, Season 3, Season 4',
-    highlights: '3-time S4 Weekly Winner (Weeks 1, 3 & 4) & November Southern Cali Player of the Month.'
+    highlights: '4-time S4 Weekly Winner (Weeks 1, 3, 4 & 7) & November Southern Cali Player of the Month.'
   },
   {
     player: 'Joshua Bowen',
