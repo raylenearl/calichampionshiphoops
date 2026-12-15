@@ -16,38 +16,38 @@ import {
   Tv
 } from 'lucide-react';
 import { TeamBadge } from './TeamBadge';
-import sacVsSfImg from '../assets/images/NBA 2K26 2026-09-30 01-31-31.png';
-import laVsCalImg from '../assets/images/NBA 2K26 for Xbox Series X_S-2026_09_23-05_44_58.png';
-import aCreekVsSjImg from '../assets/images/ACreek_vs_SJs4.png';
-import aMaraiS4_1Img from '../assets/images/AMaraiS4_1.png';
-import boomerVsGsImg from '../assets/images/Boomer_vs_GS.png';
-import ktVsSfImg from '../assets/images/KTvsSF_S4.png';
-import hinton42vsCalImg from '../assets/images/Hinton42_s4vsCAL.png';
-import jDeanVsSacImg from '../assets/images/JDean_vs_SACs4.png';
-import maraiVsLbImg from '../assets/images/Marai_vs_LBs4.png';
-import jamarDean1Img from '../assets/images/JamarDean1.png';
-import sjAtFre1Img from '../assets/images/SJatFREs4_1.png';
-import carltonDaughertyImg from '../assets/images/S4 Draft/Carlton Daugherty.png';
-import boomerVsSacImg from '../assets/images/Boomer_VS_SAC1.png';
-import daughertyVsCalImg from '../assets/images/Daugherty_vs_CAL1.png';
-import deanVsSfImg from '../assets/images/DeanSFS1.png';
-import calVsOakImg from '../assets/images/CALvsOAKs1.png';
-import maraiVsSfImg from '../assets/images/Marai_vs_SFs4.png';
-import jDeanVsSdImg from '../assets/images/JDean_vs_SDs4.png';
-import sdReboundS4Img from '../assets/images/SD_Rebound_S4.png';
-import sdsVsFreGray3PtImg from '../assets/images/NBA 2K26 2026-10-16 14-45-57.png';
-import sjVsCalSloanVsRodmanImg from '../assets/images/NBA 2K26 2026-10-16 16-48-01-1.png';
-import sjVsAnaCoverImg from '../assets/images/NBA 2K26 for Xbox Series X_S-2026_10_23-05_01_07.png';
-import sdsVsCalNov19Img from '../assets/images/NBA 2K26 2026-11-02 23-29-23.png';
-import gsVsLbNov21Img from '../assets/images/NBA 2K26 for Xbox Series X_S-2026_11_11-07_30_42.png';
-import oaklandVsSfNov22Img from '../assets/images/NBA 2K26 for Xbox Series X_S-2026_11_16-03_08_50.png';
-import laVsSacNov22Img from '../assets/images/NBA 2K26 for Xbox Series X_S-2026_11_16-02_12_56.png';
-import ajHintonVsVipersImg from '../assets/images/AJHintonVsVipers.png';
-import jackMcMichaelJrVsAnaheimImg from '../assets/images/JackMcMichaelJrVSanaheim.png';
-import pognottiVsFresnoImg from '../assets/images/PognottiVSfresno.png';
-import hintonVsJmjS4Img from '../assets/images/Hinton_vs_JMJs4.png';
-import rjRush1Img from '../assets/images/RJRush1.png';
-import cDaughertyVsSdImg from '../assets/images/CDaugherty_vs_SD.png';
+import sacVsSfImg from '../assets/images/NBA 2K26 2026-09-30 01-31-31.webp';
+import laVsCalImg from '../assets/images/NBA 2K26 for Xbox Series X_S-2026_09_23-05_44_58.webp';
+import aCreekVsSjImg from '../assets/images/ACreek_vs_SJs4.webp';
+import aMaraiS4_1Img from '../assets/images/AMaraiS4_1.webp';
+import boomerVsGsImg from '../assets/images/Boomer_vs_GS.webp';
+import ktVsSfImg from '../assets/images/KTvsSF_S4.webp';
+import hinton42vsCalImg from '../assets/images/Hinton42_s4vsCAL.webp';
+import jDeanVsSacImg from '../assets/images/JDean_vs_SACs4.webp';
+import maraiVsLbImg from '../assets/images/Marai_vs_LBs4.webp';
+import jamarDean1Img from '../assets/images/JamarDean1.webp';
+import sjAtFre1Img from '../assets/images/SJatFREs4_1.webp';
+import carltonDaughertyImg from '../assets/images/S4 Draft/Carlton Daugherty.webp';
+import boomerVsSacImg from '../assets/images/Boomer_VS_SAC1.webp';
+import daughertyVsCalImg from '../assets/images/Daugherty_vs_CAL1.webp';
+import deanVsSfImg from '../assets/images/DeanSFS1.webp';
+import calVsOakImg from '../assets/images/CALvsOAKs1.webp';
+import maraiVsSfImg from '../assets/images/Marai_vs_SFs4.webp';
+import jDeanVsSdImg from '../assets/images/JDean_vs_SDs4.webp';
+import sdReboundS4Img from '../assets/images/SD_Rebound_S4.webp';
+import sdsVsFreGray3PtImg from '../assets/images/NBA 2K26 2026-10-16 14-45-57.webp';
+import sjVsCalSloanVsRodmanImg from '../assets/images/NBA 2K26 2026-10-16 16-48-01-1.webp';
+import sjVsAnaCoverImg from '../assets/images/NBA 2K26 for Xbox Series X_S-2026_10_23-05_01_07.webp';
+import sdsVsCalNov19Img from '../assets/images/NBA 2K26 2026-11-02 23-29-23.webp';
+import gsVsLbNov21Img from '../assets/images/NBA 2K26 for Xbox Series X_S-2026_11_11-07_30_42.webp';
+import oaklandVsSfNov22Img from '../assets/images/NBA 2K26 for Xbox Series X_S-2026_11_16-03_08_50.webp';
+import laVsSacNov22Img from '../assets/images/NBA 2K26 for Xbox Series X_S-2026_11_16-02_12_56.webp';
+import ajHintonVsVipersImg from '../assets/images/AJHintonVsVipers.webp';
+import jackMcMichaelJrVsAnaheimImg from '../assets/images/JackMcMichaelJrVSanaheim.webp';
+import pognottiVsFresnoImg from '../assets/images/PognottiVSfresno.webp';
+import hintonVsJmjS4Img from '../assets/images/Hinton_vs_JMJs4.webp';
+import rjRush1Img from '../assets/images/RJRush1.webp';
+import cDaughertyVsSdImg from '../assets/images/CDaugherty_vs_SD.webp';
 
 interface LatestGamesShowcaseProps {
   onNavigateToNews: (articleId: string) => void;
@@ -96,6 +96,59 @@ interface GameHighlight {
 
 const HIGHLIGHT_GAMES: GameHighlight[] = [
   {
+    id: 'game-50',
+    articleId: 's4-dec-1-13-scoreboard-reds-comeback-hackett-injury',
+    date: 'Dec 13 • Season 4',
+    headline: 'Reds Erase 12-Point Deficit to Edge Vipers 60-59',
+    subheadline: 'Marai (14 PTS, 9 REB, 4 BLK), Roberts (12 PTS, 5-6 FG) & Robinson (11 PTS) fuel 40-27 2nd-half comeback to move CAL to 8-5',
+    narrative:
+      'Trailing 32-20 at halftime, California stormed back with a 23-14 third quarter and 17-13 fourth to survive Long Beach 60-59 for its third straight win. Andor Marai anchored both ends (14 PTS, 9 REB, 4 BLK), Stan Roberts went 5-of-6 (2-2 3PT) for 12 points, and Kyle Robinson sparked the bench with 11 points (3-5 3PT). Grok Wilkens (15 PTS), J.C. McMillian (13 PTS, 6-7 FG), and F. Elliott (10 REB) paced the Vipers.',
+    winner: {
+      id: 'california-reds',
+      name: 'California Reds',
+      score: 60,
+      record: '8-5 (4th)',
+      isHome: true,
+    },
+    loser: {
+      id: 'long-beach-vipers',
+      name: 'Long Beach Vipers',
+      score: 59,
+      record: '0-6 (11th)',
+      isHome: false,
+    },
+    quarters: [
+      { period: 'Q1', team1: 10, team2: 18 },
+      { period: 'Q2', team1: 10, team2: 14 },
+      { period: 'Q3', team1: 23, team2: 14 },
+      { period: 'Q4', team1: 17, team2: 13 },
+    ],
+    starPlayer: {
+      name: 'Andor Marai',
+      number: '#44',
+      team: 'California Reds',
+      position: 'C • 93 OVR',
+      statline: '14 PTS (6-11 FG, 2-6 3PT) • 9 REB (3 OR) • 4 BLK | Roberts: 12 PTS (5-6 FG)',
+      highlightPill: '12-POINT COMEBACK • 40-27 2ND HALF',
+      image: maraiVsLbImg,
+    },
+    keyStats: [
+      { label: '2nd Half Rally', value: '40 - 27 CAL', desc: '23-14 Q3 & 17-13 Q4 erased 32-20 halftime deficit' },
+      { label: 'Glass & Rim Control', value: '36-29 / 5-1', desc: 'Reds won boards +7 (11 OR) & blocks 5-1' },
+      { label: 'Free Throw Edge', value: '10/13 vs 4/5', desc: 'Casey Gibson (4-4 FT) sealed 1-point thriller' },
+    ],
+    secondaryPerformers: [
+      { name: 'Stan Roberts', team: 'CAL', stat: '12 PTS (5-6 FG, 2-2 3PT), 2 REB, 1 AST' },
+      { name: 'Kyle Robinson', team: 'CAL', stat: '11 PTS (4-8 FG, 3-5 3PT) in 11 MIN' },
+      { name: 'Grok Wilkens', team: 'LB', stat: '15 PTS (5-14 FG, 3-10 3PT, 2-2 FT), 3 REB, 2 AST' },
+      { name: 'J.C. McMillian', team: 'LB', stat: '13 PTS (6-7 FG, 1-2 3PT), 3 REB, 2 STL, 1 BLK' },
+      { name: 'F. Elliott', team: 'LB', stat: '5 PTS, 10 REB (5 OR), 1 AST, 1 STL' },
+    ],
+    badgeColor: 'from-red-600/30 to-amber-500/20 border-red-500/40 text-red-300',
+    tagIcon: 'flame',
+    tagText: 'DEC 13 • 12-PT COMEBACK THRILLER',
+  },
+  {
     id: 'game-39',
     articleId: 's4-g39-sabrewolves-upset-dynamics-barnes-taylor-creek',
     date: 'Nov 29 • Season 4',
@@ -130,7 +183,7 @@ const HIGHLIGHT_GAMES: GameHighlight[] = [
       position: 'PG/SG • 93 OVR',
       statline: '16 PTS (4-4 FT) • 3 AST • 1 BLK | Creek: 13 PTS, 8 REB • Taylor: 14 PTS, 4 AST',
       highlightPill: 'WIRE-TO-WIRE UPSET • ONLY 2 TEAM FOULS',
-      image: '/assets/aistudio/NBA_2K26_2026-12-10_21-22-06_ceb45cfe.png',
+      image: '/assets/aistudio/NBA_2K26_2026-12-10_21-22-06_ceb45cfe.webp',
     },
     keyStats: [
       { label: '1st Half Surge', value: '43 - 26 SD', desc: '20-12 Q1 & 23-14 Q2; 18-pt biggest lead' },
@@ -183,7 +236,7 @@ const HIGHLIGHT_GAMES: GameHighlight[] = [
       position: 'C',
       statline: '22 PTS (11-15 FG) • 21 REB (4 OR) • 4 AST • 2 STL • 1 BLK',
       highlightPill: 'TIED ALL-TIME CCH RECORD • 21 REB',
-      image: '/assets/aistudio/NBA_2K26_2026-12-03_23-06-02_d1f0632c.png',
+      image: '/assets/aistudio/NBA_2K26_2026-12-03_23-06-02_d1f0632c.webp',
     },
     keyStats: [
       { label: 'Field Goal %', value: '53% vs 37%', desc: 'Reds 28/53 FG (59% in 2nd half)' },
@@ -237,7 +290,7 @@ const HIGHLIGHT_GAMES: GameHighlight[] = [
       position: 'PG/SG',
       statline: '29 PTS (9-12 FG, 5-6 3PT, 6-6 FT) • 4 REB • 2 BLK • 0 FLS',
       highlightPill: 'POTG 29 PTS • Oakland Moves to 7-0',
-      image: '/assets/aistudio/NBA_2K26_2026-12-03_22-10-55_5c0865dd.png',
+      image: '/assets/aistudio/NBA_2K26_2026-12-03_22-10-55_5c0865dd.webp',
     },
     keyStats: [
       { label: 'Alonzo Reece (OAK)', value: '29 PTS, 5-6 3PT', desc: '9-12 FG, 6-6 FT, 4 REB, 2 BLK as POTG' },

@@ -773,7 +773,7 @@ export const SEASON_ROSTERS: Record<string, TeamAllRosters> = {
       coach: 'Benjamin Nelson',
       coachTenure: '4th Season',
       players: [
-        { number: '38', name: 'Frank Hackett', position: 'PF', ovr: 89, seasonYear: '4th Season', schoolOrNote: 'Pepperdine', age: 22, height: '6-8', weight: 220 },
+        { number: '38', name: 'Frank Hackett', position: 'PF', ovr: 89, seasonYear: '4th Season', schoolOrNote: 'Pepperdine • INJ: Lower Leg Stress Fracture (Out 2–4 Months)', age: 22, height: '6-8', weight: 220 },
         { number: '12', name: 'George Madsen', position: 'SG/SF', ovr: 88, seasonYear: '3rd Season', schoolOrNote: 'Michigan State', age: 21, height: '6-3', weight: 209 },
         { number: '44', name: 'Adrian Pognotti', position: 'C', ovr: 87, seasonYear: '4th Season', schoolOrNote: 'La Costa Canyon HS', age: 22, height: '7-2', weight: 280 },
         { number: '10', name: 'Leo Bass', position: 'C', ovr: 80, seasonYear: 'Rookie', schoolOrNote: 'San Jose State', age: 21, height: '7-0', weight: 263 },

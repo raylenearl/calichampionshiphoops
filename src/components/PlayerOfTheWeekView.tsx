@@ -2,12 +2,12 @@ import React, { useState } from 'react';
 import { Award, Star, Flame, Calendar, ChevronRight, Shield, Zap, BookOpen, Users, Sparkles, Check, Share2, Filter, Trophy, ArrowUpRight, X } from 'lucide-react';
 import { TeamBadge } from './TeamBadge';
 import { POTW_WEEKS, ALL_TIME_POTW_LEADERS, SEASON_4_POTM, POTWWeek } from '../data/potwData';
-import jamarDean1Img from '../assets/images/JamarDean1.png';
-import aMaraiS4_1Img from '../assets/images/AMaraiS4_1.png';
-import ajHintonS4_1Img from '../assets/images/AJHintonS4_1.png';
-import hinton42Img from '../assets/images/Hinton42_s4vsCAL.png';
-import bowenPOTWImg from '../assets/images/BowenPOTW.png';
-import hintonPOTWImg from '../assets/images/HintonPOTW.png';
+import jamarDean1Img from '../assets/images/JamarDean1.webp';
+import aMaraiS4_1Img from '../assets/images/AMaraiS4_1.webp';
+import ajHintonS4_1Img from '../assets/images/AJHintonS4_1.webp';
+import hinton42Img from '../assets/images/Hinton42_s4vsCAL.webp';
+import bowenPOTWImg from '../assets/images/BowenPOTW.webp';
+import hintonPOTWImg from '../assets/images/HintonPOTW.webp';
 
 const getTeamShortName = (team: string): string => {
   if (team.toLowerCase().includes('mad dogs')) return 'Mad Dogs';

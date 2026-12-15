@@ -2,9 +2,9 @@ import React, { useState } from 'react';
 import { Headphones, Sparkles, Shield, ChevronRight, Share2, Check, BookOpen, Users, Activity, Play, Radio, Volume2 } from 'lucide-react';
 import { PodcastPlayerCard } from './PodcastPlayerCard';
 import { TeamBadge } from './TeamBadge';
-import ajHintonS4_1Img from '../assets/images/AJHintonS4_1.png';
-import aSaundersImg from '../assets/images/ASaunders.jpg';
-import jGallowayImg from '../assets/images/JGalloway.png';
+import ajHintonS4_1Img from '../assets/images/AJHintonS4_1.webp';
+import aSaundersImg from '../assets/images/ASaunders.webp';
+import jGallowayImg from '../assets/images/JGalloway.webp';
 
 interface FivePercentDefensePodcastCardProps {
   onNavigateToNews: (articleId?: string) => void;

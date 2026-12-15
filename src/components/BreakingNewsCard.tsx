@@ -4,18 +4,18 @@ import { PodcastPlayerCard } from './PodcastPlayerCard';
 import { CCH_NEWS_ARTICLES } from '../data/newsData';
 
 // Coach images
-import aSaundersImg from '../assets/images/ASaunders.jpg';
-import bNelsonImg from '../assets/images/BNelson.jpeg';
-import cGoodwinImg from '../assets/images/CGoodwin.jpg';
-import jUnderwoodPhoto from '../assets/images/JUnderwood.png';
-import mStaufferImg from '../assets/images/MStauffer.jpeg';
-import pSplitterImg from '../assets/images/PSplitter.jpg';
-import rFloresImg from '../assets/images/RFlores.jpg';
-import sPorterImg from '../assets/images/SPorter.jpeg';
-import sRobertsImg from '../assets/images/SRoberts.jpeg';
-import wWalkerImg from '../assets/images/WWalker.jpeg';
-import wZimmermanImg from '../assets/images/WZimmerman.jpeg';
-import zRandleImg from '../assets/images/image6.jpeg';
+import aSaundersImg from '../assets/images/ASaunders.webp';
+import bNelsonImg from '../assets/images/BNelson.webp';
+import cGoodwinImg from '../assets/images/CGoodwin.webp';
+import jUnderwoodPhoto from '../assets/images/JUnderwood.webp';
+import mStaufferImg from '../assets/images/MStauffer.webp';
+import pSplitterImg from '../assets/images/PSplitter.webp';
+import rFloresImg from '../assets/images/RFlores.webp';
+import sPorterImg from '../assets/images/SPorter.webp';
+import sRobertsImg from '../assets/images/SRoberts.webp';
+import wWalkerImg from '../assets/images/WWalker.webp';
+import wZimmermanImg from '../assets/images/WZimmerman.webp';
+import zRandleImg from '../assets/images/image6.webp';
 
 interface BreakingNewsCardProps {
   onNavigateToNews: (articleId?: string) => void;

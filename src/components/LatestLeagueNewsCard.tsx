@@ -14,9 +14,9 @@ import {
   Users
 } from 'lucide-react';
 import { TeamBadge } from './TeamBadge';
-import aMaraiS4_1Img from '../assets/images/AMaraiS4_1.png';
-import boomerVsGsImg from '../assets/images/Boomer_vs_GS.png';
-import boomerVsSacImg from '../assets/images/Boomer_VS_SAC1.png';
+import aMaraiS4_1Img from '../assets/images/AMaraiS4_1.webp';
+import boomerVsGsImg from '../assets/images/Boomer_vs_GS.webp';
+import boomerVsSacImg from '../assets/images/Boomer_VS_SAC1.webp';
 
 interface LatestLeagueNewsCardProps {
   onNavigateToNews: (articleId?: string) => void;

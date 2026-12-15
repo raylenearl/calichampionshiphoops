@@ -6,63 +6,63 @@ import { SEASON_4_SCHEDULE } from './s4ScheduleData';
 import { PLAYOFF_HISTORY } from './playoffsData';
 import { TEAMS } from './teamsData';
 import { GameRecord } from '../types';
-import aCreekVsSjImg from '../assets/images/ACreek_vs_SJs4.png';
-import sacVsSfImg from '../assets/images/NBA 2K26 2026-09-30 01-31-31.png';
-import sacVsSfBoxImg from '../assets/images/NBA 2K26 2026-09-30 01-31-46.png';
-import laVsCalImg from '../assets/images/NBA 2K26 for Xbox Series X_S-2026_09_23-05_44_58.png';
-import rjRush1Img from '../assets/images/RJRush1.png';
-import boomerVsSf1Img from '../assets/images/Boomer_vs_SF1.png';
-import cDaughertyVsSdImg from '../assets/images/CDaugherty_vs_SD.png';
-import kingJordan1Img from '../assets/images/KingJordan1.png';
-import rjRushVsFresnoImg from '../assets/images/RJRush_vs_Freso.png';
-import ajHinton99Img from '../assets/images/AJHinton99.png';
-import ajHintonS4_1Img from '../assets/images/AJHintonS4_1.png';
-import sdsVsFreGray3PtImg from '../assets/images/NBA 2K26 2026-10-16 14-45-57.png';
-import sjVsCalSloanVsRodmanImg from '../assets/images/NBA 2K26 2026-10-16 16-48-01-1.png';
-import sjVsAnaCoverImg from '../assets/images/NBA 2K26 for Xbox Series X_S-2026_10_23-05_01_07.png';
-import sdsVsCalNov19Img from '../assets/images/NBA 2K26 2026-11-02 23-29-23.png';
-import gsVsLbNov21Img from '../assets/images/NBA 2K26 for Xbox Series X_S-2026_11_11-07_30_42.png';
-import oaklandVsSfNov22Img from '../assets/images/NBA 2K26 for Xbox Series X_S-2026_11_16-03_08_50.png';
-import laVsSacNov22Img from '../assets/images/NBA 2K26 for Xbox Series X_S-2026_11_16-02_12_56.png';
-import ajHintonVsVipersImg from '../assets/images/AJHintonVsVipers.png';
-import jackMcMichaelJrVsAnaheimImg from '../assets/images/JackMcMichaelJrVSanaheim.png';
-import pognottiVsFresnoImg from '../assets/images/PognottiVSfresno.png';
-import sdReboundS4Img from '../assets/images/SD_Rebound_S4.png';
-import hintonVsJmjS4Img from '../assets/images/Hinton_vs_JMJs4.png';
-import aMaraiS4_1Img from '../assets/images/AMaraiS4_1.png';
-import hinton42vsCalImg from '../assets/images/Hinton42_s4vsCAL.png';
-import jDeanVsSacImg from '../assets/images/JDean_vs_SACs4.png';
-import maraiVsLbImg from '../assets/images/Marai_vs_LBs4.png';
-import maraiVsSfImg from '../assets/images/Marai_vs_SFs4.png';
-import carltonDaughertyImg from '../assets/images/S4 Draft/Carlton Daugherty.png';
-import boomerVsSacImg from '../assets/images/Boomer_VS_SAC1.png';
-import boomerVsGsImg from '../assets/images/Boomer_vs_GS.png';
-import ktVsSfImg from '../assets/images/KTvsSF_S4.png';
-import daughertyVsCalImg from '../assets/images/Daugherty_vs_CAL1.png';
-import jDeanVsSdImg from '../assets/images/JDean_vs_SDs4.png';
-import deanVsSfImg from '../assets/images/DeanSFS1.png';
-import calVsOakImg from '../assets/images/CALvsOAKs1.png';
-import jacobUnderwoodImg from '../assets/images/JUnderwood.png';
-import pognottiImg from '../assets/images/Pognotti.png';
-import jGallowayImg from '../assets/images/JGalloway.png';
-import hintonS4G1Img from '../assets/images/HintonS4G1.png';
-import jamarDean1Img from '../assets/images/JamarDean1.png';
-import bowenPOTWImg from '../assets/images/BowenPOTW.png';
-import hintonPOTWImg from '../assets/images/HintonPOTW.png';
-import sjVsFreImg from '../assets/images/SJvsFREseason4.png';
-import sjAtFre1Img from '../assets/images/SJatFREs4_1.png';
-import aSaundersImg from '../assets/images/ASaunders.jpg';
-import bNelsonImg from '../assets/images/BNelson.jpeg';
-import cGoodwinImg from '../assets/images/CGoodwin.jpg';
-import jUnderwoodPhoto from '../assets/images/JUnderwood.png';
-import mStaufferImg from '../assets/images/MStauffer.jpeg';
-import pSplitterImg from '../assets/images/PSplitter.jpg';
-import rFloresImg from '../assets/images/RFlores.jpg';
-import sPorterImg from '../assets/images/SPorter.jpeg';
-import sRobertsImg from '../assets/images/SRoberts.jpeg';
-import wWalkerImg from '../assets/images/WWalker.jpeg';
-import wZimmermanImg from '../assets/images/WZimmerman.jpeg';
-import zRandleImg from '../assets/images/image6.jpeg';
+import aCreekVsSjImg from '../assets/images/ACreek_vs_SJs4.webp';
+import sacVsSfImg from '../assets/images/NBA 2K26 2026-09-30 01-31-31.webp';
+import sacVsSfBoxImg from '../assets/images/NBA 2K26 2026-09-30 01-31-46.webp';
+import laVsCalImg from '../assets/images/NBA 2K26 for Xbox Series X_S-2026_09_23-05_44_58.webp';
+import rjRush1Img from '../assets/images/RJRush1.webp';
+import boomerVsSf1Img from '../assets/images/Boomer_vs_SF1.webp';
+import cDaughertyVsSdImg from '../assets/images/CDaugherty_vs_SD.webp';
+import kingJordan1Img from '../assets/images/KingJordan1.webp';
+import rjRushVsFresnoImg from '../assets/images/RJRush_vs_Freso.webp';
+import ajHinton99Img from '../assets/images/AJHinton99.webp';
+import ajHintonS4_1Img from '../assets/images/AJHintonS4_1.webp';
+import sdsVsFreGray3PtImg from '../assets/images/NBA 2K26 2026-10-16 14-45-57.webp';
+import sjVsCalSloanVsRodmanImg from '../assets/images/NBA 2K26 2026-10-16 16-48-01-1.webp';
+import sjVsAnaCoverImg from '../assets/images/NBA 2K26 for Xbox Series X_S-2026_10_23-05_01_07.webp';
+import sdsVsCalNov19Img from '../assets/images/NBA 2K26 2026-11-02 23-29-23.webp';
+import gsVsLbNov21Img from '../assets/images/NBA 2K26 for Xbox Series X_S-2026_11_11-07_30_42.webp';
+import oaklandVsSfNov22Img from '../assets/images/NBA 2K26 for Xbox Series X_S-2026_11_16-03_08_50.webp';
+import laVsSacNov22Img from '../assets/images/NBA 2K26 for Xbox Series X_S-2026_11_16-02_12_56.webp';
+import ajHintonVsVipersImg from '../assets/images/AJHintonVsVipers.webp';
+import jackMcMichaelJrVsAnaheimImg from '../assets/images/JackMcMichaelJrVSanaheim.webp';
+import pognottiVsFresnoImg from '../assets/images/PognottiVSfresno.webp';
+import sdReboundS4Img from '../assets/images/SD_Rebound_S4.webp';
+import hintonVsJmjS4Img from '../assets/images/Hinton_vs_JMJs4.webp';
+import aMaraiS4_1Img from '../assets/images/AMaraiS4_1.webp';
+import hinton42vsCalImg from '../assets/images/Hinton42_s4vsCAL.webp';
+import jDeanVsSacImg from '../assets/images/JDean_vs_SACs4.webp';
+import maraiVsLbImg from '../assets/images/Marai_vs_LBs4.webp';
+import maraiVsSfImg from '../assets/images/Marai_vs_SFs4.webp';
+import carltonDaughertyImg from '../assets/images/S4 Draft/Carlton Daugherty.webp';
+import boomerVsSacImg from '../assets/images/Boomer_VS_SAC1.webp';
+import boomerVsGsImg from '../assets/images/Boomer_vs_GS.webp';
+import ktVsSfImg from '../assets/images/KTvsSF_S4.webp';
+import daughertyVsCalImg from '../assets/images/Daugherty_vs_CAL1.webp';
+import jDeanVsSdImg from '../assets/images/JDean_vs_SDs4.webp';
+import deanVsSfImg from '../assets/images/DeanSFS1.webp';
+import calVsOakImg from '../assets/images/CALvsOAKs1.webp';
+import jacobUnderwoodImg from '../assets/images/JUnderwood.webp';
+import pognottiImg from '../assets/images/Pognotti.webp';
+import jGallowayImg from '../assets/images/JGalloway.webp';
+import hintonS4G1Img from '../assets/images/HintonS4G1.webp';
+import jamarDean1Img from '../assets/images/JamarDean1.webp';
+import bowenPOTWImg from '../assets/images/BowenPOTW.webp';
+import hintonPOTWImg from '../assets/images/HintonPOTW.webp';
+import sjVsFreImg from '../assets/images/SJvsFREseason4.webp';
+import sjAtFre1Img from '../assets/images/SJatFREs4_1.webp';
+import aSaundersImg from '../assets/images/ASaunders.webp';
+import bNelsonImg from '../assets/images/BNelson.webp';
+import cGoodwinImg from '../assets/images/CGoodwin.webp';
+import jUnderwoodPhoto from '../assets/images/JUnderwood.webp';
+import mStaufferImg from '../assets/images/MStauffer.webp';
+import pSplitterImg from '../assets/images/PSplitter.webp';
+import rFloresImg from '../assets/images/RFlores.webp';
+import sPorterImg from '../assets/images/SPorter.webp';
+import sRobertsImg from '../assets/images/SRoberts.webp';
+import wWalkerImg from '../assets/images/WWalker.webp';
+import wZimmermanImg from '../assets/images/WZimmerman.webp';
+import zRandleImg from '../assets/images/image6.webp';
 
 export interface CoachProfileCard {
   name: string;
@@ -134,6 +134,83 @@ export interface CCHNewsArticle {
 
 export const CCH_NEWS_ARTICLES: CCHNewsArticle[] = [
   {
+    id: 's4-podcast-updates-scores-stats-standings',
+    title: 'S4 Updates Podcast: Scores, Stats & Standings Breakdown Through December 13',
+    subtitle:
+      'Cali Championship Hoops dives into all December 1–13 results, updated Season 4 standings, unbeaten 8-0 starts by San Diego Strykers and Oakland Renegades, Andor Marai’s surge leading the 8-5 California Reds, and Sacramento’s Frank Hackett injury update.',
+    date: 'Season 4 Podcast • Dec 15',
+    season: 4,
+    category: 'feature',
+    featured: true,
+    author: 'Cali Championship Hoops Podcast Desk',
+    readTime: 'Watch Episode',
+    youtubeUrl: 'https://www.youtube.com/watch?v=x16ZvqdoVbA',
+    imageUrl: aMaraiS4_1Img,
+    imageCaption:
+      'California Reds center Andor Marai (#44) rises high in Season 4 action. Marai claimed November Southern Cali Player of the Month honors, tied the CCH single-game record with 21 rebounds, and anchored California’s Dec 13 comeback over Long Beach.',
+    headlineQuote:
+      'Fifty games into Season 4, two unbeaten titans sit at 8-0 while Andor Marai and the California Reds have roared back to 8-5 on a three-game winning streak.',
+    contentParagraphs: [
+      'CALIFORNIA — Tune into the latest official Cali Championship Hoops Season 4 podcast episode covering every major score, statistical race, and standings shakeup through December 13. All previous front-page game recaps—including November 29’s Los Angeles @ San Diego Sabrewolves upset and earlier November showcases—remain archived right here in the CCH News Archives.',
+      'ANDOR MARAI & THE CALIFORNIA REDS SURGE (8-5, WON 3):\nCalifornia Reds centerpiece Andor Marai (#44) continues to headline Season 4’s interior dominance. After earning November Southern Cali Player of the Month honors and tying the all-time CCH single-game rebounding record with 21 boards against San Francisco, Marai powered the Reds through a 34-point road demolition at Fresno (80-46 on Dec 3) and a dramatic 12-point halftime comeback against Long Beach (60-59 on Dec 13, posting 14 points, 9 rebounds, and 4 blocks).',
+      'TOP STORYLINES COVERED IN THIS EPISODE:\n• Two Unbeaten Juggernauts (8-0): San Diego Strykers (+22.4 DIFF) pulled away from Sacramento 76-62 on Dec 9, while Oakland Renegades (+14.8 DIFF) rolled past Fresno 81-63 on Dec 1.\n• Los Angeles Dynamics Bounce Back (7-3): Swept a December home-and-home against Golden State (56-50 on Dec 1, 78-72 on Dec 6) behind R.J. Rush (16.4 PPG) and Mo Alexander (9.0 RPG, 3.5 APG).\n• Playoff Race & Injury Impact: San Diego Sabrewolves (4-3, Won 3) jumped to #5 after routing Fresno 80-45, San Jose (2-3, Won 2) climbed to #7 via a 27-11 fourth-quarter rally, and defending champion Sacramento (3-5) survived Anaheim 99-92 in overtime while absorbing the tough news that All-Star PF Frank Hackett is sidelined 2–4 months with a lower leg stress fracture.',
+    ],
+    playerStats: [
+      { player: 'Andor Marai', team: 'California Reds', stat: 'Nov POTM • 14 PTS, 9 REB, 4 BLK vs. LB (Dec 13) • Tied 21-REB CCH Record' },
+      { player: 'San Diego Strykers', team: 'Southern Cali #1', stat: '8-0 (1.000) • 76.5 PPG, 54.1 PAPG (+22.4 DIFF)' },
+      { player: 'Oakland Renegades', team: 'Northern Cali #1', stat: '8-0 (1.000) • 69.4 PPG, 54.6 PAPG (+14.8 DIFF)' },
+      { player: 'Frank Hackett', team: 'Sacramento Stallions', stat: 'Injury Update: Lower Leg Stress Fracture (Out 2–4 Months)' },
+    ],
+  },
+  {
+    id: 's4-dec-1-13-scoreboard-reds-comeback-hackett-injury',
+    title: 'Dec 1–13 Scoreboard Roundup: Reds Erase 12-Point Deficit to Edge Vipers 60-59; Strykers & Renegades Stay Unbeaten at 8-0; Frank Hackett Out 2–4 Months',
+    subtitle:
+      'Andor Marai (14 PTS, 9 REB, 4 BLK) and Stan Roberts (12 PTS, 5-6 FG) fuel California’s 40-27 second-half rally on Dec 13, Sacramento outlasts Anaheim 99-92 in OT amid devastating Frank Hackett injury news, and San Diego Strykers & Oakland Renegades roll to 8-0.',
+    date: 'Season 4 Regular Season • Dec 1–13',
+    season: 4,
+    category: 'recap',
+    featured: false,
+    author: 'CCH Scoreboard & League Wire Desk',
+    readTime: '7 min read',
+    imageUrl: maraiVsLbImg,
+    imageCaption:
+      'California Reds center Andor Marai anchored a 40-27 second-half comeback on Dec 13 with 14 points, 9 rebounds, and 4 blocks as the Reds clipped Long Beach 60-59 to climb to 8-5.',
+    teams: {
+      team1: 'California Reds',
+      team1Id: 'california-reds',
+      score1: 60,
+      team2: 'Long Beach Vipers',
+      team2Id: 'long-beach-vipers',
+      score2: 59,
+    },
+    quarterScores: [
+      { period: 'Q1', team1: 10, team2: 18 },
+      { period: 'Q2', team1: 10, team2: 14 },
+      { period: 'Q3', team1: 23, team2: 14 },
+      { period: 'Q4', team1: 17, team2: 13 },
+    ],
+    headlineQuote:
+      'Trailing 32-20 at halftime, California turned up the defensive heat with a 40-27 second half and five blocked shots to escape with their third straight win.',
+    contentParagraphs: [
+      'CALIFORNIA — Across 11 games played between December 1 and December 13, Season 4’s playoff picture tightened dramatically while two unbeaten juggernauts separated themselves from the pack. Both the San Diego Strykers (8-0) and Oakland Renegades (8-0) remained flawless, Los Angeles (7-3) swept a home-and-home against Golden State, San Diego Sabrewolves (4-3) climbed to #5 on a three-game heater, and the California Reds (8-5) capped the stretch on December 13 with a heart-stopping 60-59 comeback win over the Long Beach Vipers (0-6).',
+      'DEC 13 THRILLER — CALIFORNIA REDS 60, LONG BEACH VIPERS 59 (12-POINT COMEBACK):\nLong Beach appeared poised to snap its season-opening skid after seizing an 18-10 first quarter and a commanding 32-20 halftime cushion behind hot shooting from Grok Wilkens and J.C. McMillian. Instead, California erupted out of the locker room for a 23-14 third quarter and closed with a 17-13 fourth to steal a one-point home victory. Andor Marai controlled the paint with 14 points (6-11 FG, 2-6 3PT), 9 rebounds (3 offensive), and 4 blocks, while Stan Roberts delivered razor-sharp efficiency with 12 points on 5-of-6 shooting (2-2 3PT). Kyle Robinson buried 3-of-5 from deep for 11 points off the bench in 11 minutes, Donald Rodman chipped in 7 points, and recent signing Casey Gibson went 4-of-4 at the line with 6 points and 3 assists.\n\nFor Long Beach, Grok Wilkens led all scorers with 15 points (3-10 3PT, 2-2 FT), J.C. McMillian poured in 13 points on 6-of-7 shooting with 2 steals and a block, S. McMahon added 9 points (4-5 FG), F. Elliott dominated the glass with 10 rebounds (5 offensive) and 5 points, and Maxwell Mayo dished a game-high 5 assists with 6 rebounds. California won the rebounding battle 36-29 (11-8 offensive), held a 5-1 edge in blocks, and capitalized at the free-throw line (10-of-13 vs. 4-of-5).',
+      'BREAKING INJURY REPORT — FRANK HACKETT OUT 2–4 MONTHS:\nThe reigning champion Sacramento Stallions (3-5) suffered a devastating frontcourt setback as 89 OVR All-Star power forward Frank Hackett was diagnosed with a lower leg stress fracture, sidelining him for an estimated 2 to 4 months. Sacramento will lean heavily on center Adrian Pognotti and wing George Madsen to protect its hold on the #8 playoff seed during Hackett’s extended absence.',
+      'DECEMBER 1–12 SCOREBOARD ROUNDUP:\n• Dec 1 — Oakland Renegades 81, Fresno Mad Dogs 63 (Qtrs: 21-17, 21-13, 21-22, 18-11): Oakland rolled wire-to-wire to stay perfect at 8-0.\n• Dec 1 — Los Angeles Dynamics 56, Golden State Enterprise 50 (Qtrs: 8-9, 24-12, 13-9, 11-20): LA’s 24-12 second quarter built enough cushion to survive Golden State’s 20-11 fourth-quarter charge.\n• Dec 3 — California Reds 80, Fresno Mad Dogs 46 (Qtrs: 25-9, 15-17, 13-6, 27-14): California opened 25-9 and closed 27-14 for a 34-point road blowout.\n• Dec 3 — Anaheim Admirals 67, San Francisco Knights 59 (Qtrs: 21-18, 12-8, 12-15, 22-18): Anaheim captured a pivotal road win while dropping San Francisco to 0-9.\n• Dec 5 — Anaheim Admirals def. Long Beach Vipers (Exact score pending): Official league standings confirm Anaheim earned its second straight road victory to climb to 3-4 before its Dec 11 OT battle.\n• Dec 6 — Los Angeles Dynamics 78, Golden State Enterprise 72 (Qtrs: 17-15, 19-15, 13-19, 29-23): Los Angeles exploded for 29 points in the fourth quarter to sweep the home-and-home and move to 7-3.\n• Dec 9 — San Diego Strykers 76, Sacramento Stallions 62 (Qtrs: 24-20, 13-18, 22-12, 17-12): After trailing 38-37 at halftime, the Strykers outscored Sacramento 39-24 after the break to stay spotless at 8-0.\n• Dec 10 — San Jose Tigersharks 63, Fresno Mad Dogs 54 (Qtrs: 9-13, 14-18, 13-12, 27-11): Trailing by seven entering the fourth in their home opener, San Jose detonated for a 27-11 final frame to climb into the Top 8 at 2-3.\n• Dec 11 — Sacramento Stallions 99, Anaheim Admirals 92 (OT) (Qtrs: 23-20, 32-25, 15-17, 10-18, OT: 19-12): In Season 4’s highest-scoring game (191 combined points), Anaheim rallied to force overtime at 80-80 before Sacramento erupted for 19 points in the extra period.\n• Dec 12 — San Diego Sabrewolves 80, Fresno Mad Dogs 45 (Qtrs: 25-8, 17-11, 17-14, 21-12): San Diego led 42-19 at halftime and cruised to a 35-point road rout for its third consecutive victory (4-3), handing Fresno its sixth straight defeat (4-7).',
+      'UP NEXT ON DECEMBER 14:\nLong Beach (0-6) stays on the road to face the surging Los Angeles Dynamics (7-3) in a Southern Cali clash featuring Vipers leaders Grok Wilkens (13.2 PPG), J.C. McMillian (8.0 RPG), and D. Anderson (3.1 APG) against Dynamics pacesetters R.J. Rush (16.4 PPG) and Mo Alexander (9.0 RPG, 3.5 APG).',
+    ],
+    playerStats: [
+      { player: 'Andor Marai', team: 'California Reds', stat: '14 PTS, 9 REB (3 OR), 4 BLK, 1 AST (6-11 FG, 2-6 3PT)' },
+      { player: 'Stan Roberts', team: 'California Reds', stat: '12 PTS, 2 REB, 1 AST (5-6 FG, 2-2 3PT)' },
+      { player: 'Kyle Robinson', team: 'California Reds', stat: '11 PTS, 1 REB in 11 MIN (4-8 FG, 3-5 3PT)' },
+      { player: 'Casey Gibson', team: 'California Reds', stat: '6 PTS, 3 REB, 3 AST, 0 TO (4-4 FT)' },
+      { player: 'Grok Wilkens', team: 'Long Beach Vipers', stat: '15 PTS, 3 REB, 2 AST, 1 STL (5-14 FG, 3-10 3PT, 2-2 FT)' },
+      { player: 'J.C. McMillian', team: 'Long Beach Vipers', stat: '13 PTS, 3 REB, 2 STL, 1 BLK, 0 TO (6-7 FG, 1-2 3PT)' },
+      { player: 'F. Elliott', team: 'Long Beach Vipers', stat: '5 PTS, 10 REB (5 OR), 1 AST, 1 STL (2-3 FG)' },
+      { player: 'Maxwell Mayo', team: 'Long Beach Vipers', stat: '3 PTS, 6 REB, 5 AST (1-4 FG, 1-2 3PT)' },
+    ],
+  },
+  {
     id: 's4-g39-sabrewolves-upset-dynamics-barnes-taylor-creek',
     title: 'Sabrewolves Stun Dynamics Wire-to-Wire 67-56 Behind Balanced Big Four & Historic 2-Foul Defensive Clinic',
     subtitle:
@@ -141,11 +218,11 @@ export const CCH_NEWS_ARTICLES: CCHNewsArticle[] = [
     date: 'Season 4 Regular Season • Nov 29',
     season: 4,
     category: 'recap',
-    featured: true,
+    featured: false,
     author: 'CCH Broadcast & Box Score Desk',
     readTime: '6 min read',
     youtubeUrl: 'https://www.youtube.com/watch?v=4geD-ZONOKM',
-    imageUrl: '/assets/aistudio/NBA_2K26_2026-12-10_21-22-06_ceb45cfe.png',
+    imageUrl: '/assets/aistudio/NBA_2K26_2026-12-10_21-22-06_ceb45cfe.webp',
     imageCaption:
       'San Diego Sabrewolves center Andre Creek (#45) meets Los Angeles Dynamics star Mo Alexander (#48) above the rim in a packed San Diego arena during the Sabrewolves’ wire-to-wire 67-56 upset.',
     teams: {
@@ -209,73 +286,73 @@ export const CCH_NEWS_ARTICLES: CCHNewsArticle[] = [
     featured: true,
     author: 'CCH League Wire & Stats Bureau',
     readTime: '6 min read',
-    imageUrl: '/assets/aistudio/NBA_2K26_2026-12-03_23-08-19_7ff93157.png',
+    imageUrl: '/assets/aistudio/NBA_2K26_2026-12-03_23-08-19_7ff93157.webp',
     imageCaption: 'Official League News: California Reds sign undrafted UC Irvine point guard Casey Gibson (#42, 77 OVR, 6\'6", 214 lbs) to a 1-year, $1.45M contract on Nov 29.',
-    secondaryImage: '/assets/aistudio/NBA_2K26_2026-12-03_23-11-44_30d1d726.png',
+    secondaryImage: '/assets/aistudio/NBA_2K26_2026-12-03_23-11-44_30d1d726.webp',
     secondaryImageCaption: 'Official Nov 29 Association Team Standings: San Diego Strykers (7-0, +23.6 DIFF) and Oakland Renegades (7-0, +14.3 DIFF) share the best record in Cali Championship Hoops.',
     galleryImages: [
       {
-        url: '/assets/aistudio/NBA_2K26_2026-12-03_23-08-19_7ff93157.png',
+        url: '/assets/aistudio/NBA_2K26_2026-12-03_23-08-19_7ff93157.webp',
         caption: 'Breaking Signing: California Reds sign 77 OVR rookie PG Casey Gibson (UC Irvine) to a 1-year, $1.45M contract.',
         tag: 'Transaction Wire',
       },
       {
-        url: '/assets/aistudio/NBA_2K26_2026-12-03_23-11-44_30d1d726.png',
+        url: '/assets/aistudio/NBA_2K26_2026-12-03_23-11-44_30d1d726.webp',
         caption: 'Official Nov 29 CCH Standings (Top 9): San Diego Strykers (7-0) and Oakland Renegades (7-0) lead the league.',
         tag: 'Standings • Top 9',
       },
       {
-        url: '/assets/aistudio/NBA_2K26_2026-12-03_23-11-42_f6d6bb12.png',
+        url: '/assets/aistudio/NBA_2K26_2026-12-03_23-11-42_f6d6bb12.webp',
         caption: 'Official Nov 29 CCH Standings (Seeds 4–12): California Reds hold #4 at 6-5 while San Francisco searches for its first win at 0-8.',
         tag: 'Standings • Full Table',
       },
       {
-        url: '/assets/aistudio/NBA_2K26_2026-12-03_23-09-13_3e4ea6a2.png',
+        url: '/assets/aistudio/NBA_2K26_2026-12-03_23-09-13_3e4ea6a2.webp',
         caption: 'Scoring Leaders: Golden State #1 pick Carlton Daugherty surges to #1 overall at 28.4 PPG after his 44-point night at Oakland.',
         tag: 'PPG Leaders',
       },
       {
-        url: '/assets/aistudio/NBA_2K26_2026-12-03_23-09-15_ad30da43.png',
+        url: '/assets/aistudio/NBA_2K26_2026-12-03_23-09-15_ad30da43.webp',
         caption: 'Rebounding Leaders: Cameron Barkley (12.0 RPG) edges Andor Marai (10.9 RPG) and Mo Alexander (9.6 RPG).',
         tag: 'RPG Leaders',
       },
       {
-        url: '/assets/aistudio/NBA_2K26_2026-12-03_23-09-18_a8c964bd.png',
+        url: '/assets/aistudio/NBA_2K26_2026-12-03_23-09-18_a8c964bd.webp',
         caption: 'Assists Leaders: San Jose’s Malique Pierce leads the CCH at 5.5 APG ahead of Gemini Jackson (4.7) and Stan Roberts (4.4).',
         tag: 'APG Leaders',
       },
       {
-        url: '/assets/aistudio/NBA_2K26_2026-12-03_23-09-21_4cb6a47a.png',
+        url: '/assets/aistudio/NBA_2K26_2026-12-03_23-09-21_4cb6a47a.webp',
         caption: 'Steals Leaders: Malique Pierce completes a rare playmaking-defense double at 2.5 SPG ahead of A.J. Hinton (2.4 SPG).',
         tag: 'SPG Leaders',
       },
       {
-        url: '/assets/aistudio/NBA_2K26_2026-12-03_23-09-26_7be9feab.png',
+        url: '/assets/aistudio/NBA_2K26_2026-12-03_23-09-26_7be9feab.webp',
         caption: 'Blocks Leaders: Sabrewolves center Andre Creek (93 OVR) tops the league at 1.8 BPG.',
         tag: 'BPG Leaders',
       },
       {
-        url: '/assets/aistudio/NBA_2K26_2026-12-03_23-09-33_d4b3f452.png',
+        url: '/assets/aistudio/NBA_2K26_2026-12-03_23-09-33_d4b3f452.webp',
         caption: 'Field Goal % Leaders: Andre Creek dominates efficiency at .806 FG% ahead of Mo Alexander (.691) and Andor Marai (.667).',
         tag: 'FG% Leaders',
       },
       {
-        url: '/assets/aistudio/NBA_2K26_2026-12-03_23-09-42_7419ab29.png',
+        url: '/assets/aistudio/NBA_2K26_2026-12-03_23-09-42_7419ab29.webp',
         caption: '3-Point % Leaders: DeAnte Gray leads all qualified shooters at .632 3PT% ahead of Alonzo Reece (.560).',
         tag: '3P% Leaders',
       },
       {
-        url: '/assets/aistudio/NBA_2K26_2026-12-03_23-09-44_f4a2cc0b.png',
+        url: '/assets/aistudio/NBA_2K26_2026-12-03_23-09-44_f4a2cc0b.webp',
         caption: '3-Pointers Made Leaders: Carlton Daugherty (5.0 3PM/G) and A.J. Hinton (4.9 3PM/G) separate from the field.',
         tag: '3PM Leaders',
       },
       {
-        url: '/assets/aistudio/NBA_2K26_2026-12-03_23-09-49_3a63fc4a.png',
+        url: '/assets/aistudio/NBA_2K26_2026-12-03_23-09-49_3a63fc4a.webp',
         caption: 'Free Throw % Leaders: Five players remain spotless at 1.000 FT%, led in volume by R.J. Rush (5.3/5.3) and Alonzo Reece (3.0/3.0).',
         tag: 'FT% Leaders',
       },
       {
-        url: '/assets/aistudio/NBA_2K26_2026-12-03_23-10-02_87c21047.png',
+        url: '/assets/aistudio/NBA_2K26_2026-12-03_23-10-02_87c21047.webp',
         caption: 'Plus/Minus Leaders: All five San Diego Strykers starters occupy the top five spots in the CCH, paced by A.J. Hinton (+22.4).',
         tag: '+/- Leaders',
       },
@@ -326,58 +403,58 @@ export const CCH_NEWS_ARTICLES: CCHNewsArticle[] = [
     author: 'CCH Game Recap Desk • Bay Area Road Beat',
     readTime: '5 min read',
     youtubeUrl: 'https://www.youtube.com/watch?v=1CYB4Mevkg0',
-    imageUrl: '/assets/aistudio/NBA_2K26_2026-12-03_23-06-02_d1f0632c.png',
+    imageUrl: '/assets/aistudio/NBA_2K26_2026-12-03_23-06-02_d1f0632c.webp',
     imageCaption: 'California Reds center Andor Marai (#44) soars at the rim over San Francisco’s Ed Burks (#23) and Erik Higgins (#11) on his way to 22 points (11-15 FG) and an all-time CCH record-tying 21 rebounds.',
-    secondaryImage: '/assets/aistudio/NBA_2K26_2026-12-03_23-06-17_a9a35e74.png',
+    secondaryImage: '/assets/aistudio/NBA_2K26_2026-12-03_23-06-17_a9a35e74.webp',
     secondaryImageCaption: 'Andor Marai (#44) releases a soft mid-range jumper over Marion Payton (#50) as California shot 53% from the field and outscored the Knights 38-24 in the second half.',
     galleryImages: [
       {
-        url: '/assets/aistudio/NBA_2K26_2026-12-03_23-06-02_d1f0632c.png',
+        url: '/assets/aistudio/NBA_2K26_2026-12-03_23-06-02_d1f0632c.webp',
         caption: 'Andor Marai (#44) finishes high off the glass over Ed Burks (#23) and Erik Higgins (#11) during his historic 22-point, 21-rebound performance.',
         tag: 'POTG • 22 PTS, 21 REB',
       },
       {
-        url: '/assets/aistudio/NBA_2K26_2026-12-03_23-06-17_a9a35e74.png',
+        url: '/assets/aistudio/NBA_2K26_2026-12-03_23-06-17_a9a35e74.webp',
         caption: 'Andor Marai (#44) lofts a high-arcing jumper over Marion Payton (#50) above the Knights center-court emblem.',
         tag: '11-of-15 Shooting',
       },
       {
-        url: '/assets/aistudio/NBA_2K26_2026-12-03_23-06-26_2dacae36.png',
+        url: '/assets/aistudio/NBA_2K26_2026-12-03_23-06-26_2dacae36.webp',
         caption: 'Andor Marai (#44) rises cleanly over Marion Payton (#50) in the mid-post during California’s 40-28 paint clinic.',
         tag: 'Mid-Range Touch',
       },
       {
-        url: '/assets/aistudio/NBA_2K26_2026-12-03_23-05-37_6fa02028.png',
+        url: '/assets/aistudio/NBA_2K26_2026-12-03_23-05-37_6fa02028.webp',
         caption: 'Reds guard Stan Roberts (#4) pulls up from the perimeter on his way to 14 points (5-9 FG, 3-7 3PT) and 3 assists.',
         tag: 'Perimeter Spark • 14 PTS',
       },
       {
-        url: '/assets/aistudio/NBA_2K26_2026-12-03_23-05-19_19965d5f.png',
+        url: '/assets/aistudio/NBA_2K26_2026-12-03_23-05-19_19965d5f.webp',
         caption: 'Knights center Marion Payton (#50) elevates for a jumper with Stan Roberts (#4) and Donald Rodman (#2) defending.',
         tag: 'Knights Frontcourt',
       },
       {
-        url: '/assets/aistudio/NBA_2K26_2026-12-03_22-15-03_a47f5921.png',
+        url: '/assets/aistudio/NBA_2K26_2026-12-03_22-15-03_a47f5921.webp',
         caption: 'Official Nov 28 starting lineups: California Reds at San Francisco Knights.',
         tag: 'Starting Lineups',
       },
       {
-        url: '/assets/aistudio/NBA_2K26_2026-12-03_23-04-14_c8849bf3.png',
+        url: '/assets/aistudio/NBA_2K26_2026-12-03_23-04-14_c8849bf3.webp',
         caption: 'Official Total Game Team Comparison: Reds 69, Knights 47 — California shot 53% FG, led 40-28 in the paint, and held a 41-25 rebound margin.',
         tag: 'Team Comparison',
       },
       {
-        url: '/assets/aistudio/NBA_2K26_2026-12-03_23-04-13_05bdbbb9.png',
+        url: '/assets/aistudio/NBA_2K26_2026-12-03_23-04-13_05bdbbb9.webp',
         caption: 'Second Half Team Comparison: California pulled away 38-24 on 59% shooting (16/27 FG), 22-12 in the paint, and 6 blocks to 0.',
         tag: '2nd Half Surge',
       },
       {
-        url: '/assets/aistudio/NBA_2K26_2026-12-03_23-06-49_b0de6da1.png',
+        url: '/assets/aistudio/NBA_2K26_2026-12-03_23-06-49_b0de6da1.webp',
         caption: 'Official Association Box Score — California Reds (69 PTS, 28-53 FG, 18 AST, 9 BLK).',
         tag: 'Reds Box Score',
       },
       {
-        url: '/assets/aistudio/NBA_2K26_2026-12-03_23-06-47_bec72490.png',
+        url: '/assets/aistudio/NBA_2K26_2026-12-03_23-06-47_bec72490.webp',
         caption: 'Official Association Box Score — San Francisco Knights (47 PTS, 20-54 FG, 16 AST).',
         tag: 'Knights Box Score',
       },
@@ -450,58 +527,58 @@ export const CCH_NEWS_ARTICLES: CCHNewsArticle[] = [
     author: 'CCH Game Recap Desk • Northern California Beat',
     readTime: '5 min read',
     youtubeUrl: 'https://www.youtube.com/watch?v=RgQqbS5QfNo',
-    imageUrl: '/assets/aistudio/NBA_2K26_2026-12-03_22-10-55_5c0865dd.png',
+    imageUrl: '/assets/aistudio/NBA_2K26_2026-12-03_22-10-55_5c0865dd.webp',
     imageCaption: 'Oakland Renegades guard Alonzo Reece (#22) elevates in the lane against Golden State’s Jud Thompson (#17) on his way to 29 points (9-12 FG, 5-6 3PT, 6-6 FT) as Oakland improves to an unbeaten 7-0.',
-    secondaryImage: '/assets/aistudio/NBA_2K26_2026-12-03_22-10-37_539ae8ef.png',
+    secondaryImage: '/assets/aistudio/NBA_2K26_2026-12-03_22-10-37_539ae8ef.webp',
     secondaryImageCaption: 'Golden State Enterprise rookie Carlton Daugherty (#28) rises over Kenneth McLeod (#27) during a sensational Season 4-high 44-point performance (16-31 FG, 7-16 3PT, 5-5 FT).',
     galleryImages: [
       {
-        url: '/assets/aistudio/NBA_2K26_2026-12-03_22-10-55_5c0865dd.png',
+        url: '/assets/aistudio/NBA_2K26_2026-12-03_22-10-55_5c0865dd.webp',
         caption: 'Alonzo Reece (#22) attacks the rim through traffic during his 29-point Player of the Game showcase.',
         tag: 'POTG Highlight',
       },
       {
-        url: '/assets/aistudio/NBA_2K26_2026-12-03_22-10-37_539ae8ef.png',
+        url: '/assets/aistudio/NBA_2K26_2026-12-03_22-10-37_539ae8ef.webp',
         caption: 'Carlton Daugherty (#28) knocks down one of his seven three-pointers on his way to 44 points — 69.8% of Golden State’s scoring.',
         tag: 'Season 4 High • 44 PTS',
       },
       {
-        url: '/assets/aistudio/NBA_2K26_2026-12-03_22-10-22_ec1f9abc.png',
+        url: '/assets/aistudio/NBA_2K26_2026-12-03_22-10-22_ec1f9abc.webp',
         caption: 'Carlton Daugherty (#28) slices into the paint past Carl Marks (#23) during a furious third-quarter push.',
         tag: 'Attacking the Rim',
       },
       {
-        url: '/assets/aistudio/NBA_2K26_2026-12-03_22-11-32_f62a8eff.png',
+        url: '/assets/aistudio/NBA_2K26_2026-12-03_22-11-32_f62a8eff.webp',
         caption: 'Alonzo Reece (#22) finishes over Jud Thompson (#17) above the Cali Championship Hoops center emblem.',
         tag: 'Clutch Finish',
       },
       {
-        url: '/assets/aistudio/NBA_2K26_2026-12-03_22-09-43_7bbc59d7.png',
+        url: '/assets/aistudio/NBA_2K26_2026-12-03_22-09-43_7bbc59d7.webp',
         caption: 'King Jordan (#1) lofts a contested mid-range jumper over Jamar Dean (#10) as Cameron Barkley (#43) and Joshua Bowen (#29) battle inside.',
         tag: 'Bay Area Rivalry',
       },
       {
-        url: '/assets/aistudio/NBA_2K26_2026-12-03_21-14-32_064f78c7.png',
+        url: '/assets/aistudio/NBA_2K26_2026-12-03_21-14-32_064f78c7.webp',
         caption: 'Official Nov 28 starting lineups: Golden State Enterprise at Oakland Renegades.',
         tag: 'Starting Lineups',
       },
       {
-        url: '/assets/aistudio/NBA_2K26_2026-12-03_21-37-35_051c50bf.png',
+        url: '/assets/aistudio/NBA_2K26_2026-12-03_21-37-35_051c50bf.webp',
         caption: 'Halftime Report: Oakland led 33-31 on 52% shooting despite 23 first-half points from Carlton Daugherty.',
         tag: 'Halftime Report',
       },
       {
-        url: '/assets/aistudio/NBA_2K26_2026-12-03_22-12-33_3e76fa27.png',
+        url: '/assets/aistudio/NBA_2K26_2026-12-03_22-12-33_3e76fa27.webp',
         caption: 'Oakland Renegades final box score led by Alonzo Reece (29 PTS) and Jaycee Moon (11 PTS off bench).',
         tag: 'OAK Box Score',
       },
       {
-        url: '/assets/aistudio/NBA_2K26_2026-12-03_22-12-37_74ef0d29.png',
+        url: '/assets/aistudio/NBA_2K26_2026-12-03_22-12-37_74ef0d29.webp',
         caption: 'Golden State Enterprise final box score featuring Carlton Daugherty (44 PTS) and Cameron Barkley (9 PTS, 14 REB).',
         tag: 'GS Box Score',
       },
       {
-        url: '/assets/aistudio/NBA_2K26_2026-12-03_22-08-13_da02284c.png',
+        url: '/assets/aistudio/NBA_2K26_2026-12-03_22-08-13_da02284c.webp',
         caption: 'Official Total Game Team Comparison: Oakland’s 47% FG, 50% 3PT, 15/17 FT, and 22-4 bench scoring decided the night.',
         tag: 'Team Comparison',
       },
@@ -574,41 +651,41 @@ export const CCH_NEWS_ARTICLES: CCHNewsArticle[] = [
     imageUrl: ajHintonVsVipersImg,
     imageCaption: 'San Diego Strykers superstar A.J. Hinton (#21) rises up from deep against Long Beach on his way to 19 points (5-11 3PT), 7 rebounds, 5 assists, and 2 blocks in the Strykers’ 79-69 home win to improve to 7-0.',
     youtubeUrl: 'https://www.youtube.com/embed/bsyaMcrToY4?si=uHHfC2-x6C-sEOjh',
-    secondaryImage: '/assets/aistudio/NBA_2K26_for_Xbox_Series_X_S-2026_12_03-09_31_14_db4518af.png',
+    secondaryImage: '/assets/aistudio/NBA_2K26_for_Xbox_Series_X_S-2026_12_03-09_31_14_db4518af.webp',
     secondaryImageCaption: 'Ray Gamble (#84) knocks down a jumper over Sean McMahon (#81). Gamble erupted for 16 points (4-8 3PT) and a game-high 6 assists as San Diego drained 11 three-pointers.',
     galleryImages: [
       {
-        url: '/assets/aistudio/NBA_2K26_for_Xbox_Series_X_S-2026_12_03-09_31_56_63133fb1.png',
+        url: '/assets/aistudio/NBA_2K26_for_Xbox_Series_X_S-2026_12_03-09_31_56_63133fb1.webp',
         caption: 'A.J. Hinton (#21) drills one of his five three-pointers over Long Beach guard Sean McMahon (#81).',
         tag: 'POTG Highlight',
       },
       {
-        url: '/assets/aistudio/NBA_2K26_for_Xbox_Series_X_S-2026_12_03-09_31_14_db4518af.png',
+        url: '/assets/aistudio/NBA_2K26_for_Xbox_Series_X_S-2026_12_03-09_31_14_db4518af.webp',
         caption: 'Ray Gamble (#84) connects from the perimeter on his way to 16 points (4-8 3PT) and 6 assists.',
         tag: 'Perimeter Barrage',
       },
       {
-        url: '/assets/aistudio/NBA_2K26_for_Xbox_Series_X_S-2026_12_03-09_30_54_2d05e961.png',
+        url: '/assets/aistudio/NBA_2K26_for_Xbox_Series_X_S-2026_12_03-09_30_54_2d05e961.webp',
         caption: 'Ray Gamble (#84), A.J. Hinton (#21), and Johnny Galloway (#13) celebrate as San Diego builds a 19-point cushion.',
         tag: '7-0 Strykers',
       },
       {
-        url: '/assets/aistudio/NBA_2K26_for_Xbox_Series_X_S-2026_12_03-09_31_43_29080062.png',
+        url: '/assets/aistudio/NBA_2K26_for_Xbox_Series_X_S-2026_12_03-09_31_43_29080062.webp',
         caption: 'A.J. Hinton (#21) elevates over Rickey Dunleavy (#31) during a blistering 47-point first half.',
         tag: 'Scoring Showcase',
       },
       {
-        url: '/assets/aistudio/NBA_2K26_for_Xbox_Series_X_S-2026_12_03-09_32_40_e14e9711.png',
+        url: '/assets/aistudio/NBA_2K26_for_Xbox_Series_X_S-2026_12_03-09_32_40_e14e9711.webp',
         caption: 'Newly signed Strykers center Edmond Reynolds contests Grok Wilkens at the rim in his San Diego debut.',
         tag: 'Debut & Paint Battle',
       },
       {
-        url: '/assets/aistudio/NBA_2K26_for_Xbox_Series_X_S-2026_12_03-09_33_16_94cf4ea3.png',
+        url: '/assets/aistudio/NBA_2K26_for_Xbox_Series_X_S-2026_12_03-09_33_16_94cf4ea3.webp',
         caption: 'Opening tip-off under the San Diego arena lights between Joe Grantham (#22) and J.C. McMillan (#30).',
         tag: 'Tip-Off',
       },
       {
-        url: '/assets/aistudio/NBA_2K26_for_Xbox_Series_X_S-2026_12_03-09_29_06_0f9daf84.png',
+        url: '/assets/aistudio/NBA_2K26_for_Xbox_Series_X_S-2026_12_03-09_29_06_0f9daf84.webp',
         caption: 'Full-game Team Comparison showing San Diego’s 11-28 3PT edge, 24 assists, and just 3 turnovers.',
         tag: 'Team Stats',
       },
@@ -672,31 +749,31 @@ export const CCH_NEWS_ARTICLES: CCHNewsArticle[] = [
     imageUrl: jackMcMichaelJrVsAnaheimImg,
     imageCaption: 'Los Angeles Dynamics guard Jack McMichael Jr. (#14) torches Anaheim with 25 points (6-13 3PT) and 5 assists as the Dynamics cruise to a 70-43 road victory for their fourth straight win.',
     youtubeUrl: 'https://www.youtube.com/embed/GV5wifEcABw?si=nUNQGiMqel-uIWm0',
-    secondaryImage: '/assets/aistudio/NBA_2K26_for_Xbox_Series_X_S-2026_12_03-19_29_04_f5168e34.png',
+    secondaryImage: '/assets/aistudio/NBA_2K26_for_Xbox_Series_X_S-2026_12_03-19_29_04_f5168e34.webp',
     secondaryImageCaption: 'Halftime Report: Los Angeles led 40-22 at the break behind 52% shooting, 13 assists, and 14 first-half points from Jack McMichael Jr.',
     galleryImages: [
       {
-        url: '/assets/aistudio/NBA_2K26_for_Xbox_Series_X_S-2026_12_03-19_04_52_eff12aa1.png',
+        url: '/assets/aistudio/NBA_2K26_for_Xbox_Series_X_S-2026_12_03-19_04_52_eff12aa1.webp',
         caption: 'Official Nov 26 starting lineups: LA Dynamics (Rush, McMichael Jr., Riley, Booker, Alexander) at Anaheim Admirals (Tinsley, Sirven, Howard, Dantley, Wingate).',
         tag: 'Starting Lineups',
       },
       {
-        url: '/assets/aistudio/NBA_2K26_for_Xbox_Series_X_S-2026_12_03-19_29_04_f5168e34.png',
+        url: '/assets/aistudio/NBA_2K26_for_Xbox_Series_X_S-2026_12_03-19_29_04_f5168e34.webp',
         caption: 'Halftime studio breakdown showing LA’s 40-22 command (52% FG, 13 AST, 5 STL).',
         tag: 'Halftime Report',
       },
       {
-        url: '/assets/aistudio/NBA_2K26_for_Xbox_Series_X_S-2026_12_03-19_54_49_25222912.png',
+        url: '/assets/aistudio/NBA_2K26_for_Xbox_Series_X_S-2026_12_03-19_54_49_25222912.webp',
         caption: '1st Quarter Team Comparison: LA buried 6-of-9 threes (67%) with 0 turnovers to jump ahead 25-13.',
         tag: 'Q1 Blitz',
       },
       {
-        url: '/assets/aistudio/NBA_2K26_for_Xbox_Series_X_S-2026_12_03-19_54_37_00ab5169.png',
+        url: '/assets/aistudio/NBA_2K26_for_Xbox_Series_X_S-2026_12_03-19_54_37_00ab5169.webp',
         caption: 'Los Angeles Dynamics final box score led by Jack McMichael Jr. (25 PTS) and Mo Alexander (15 PTS, 8 REB).',
         tag: 'LA Box Score',
       },
       {
-        url: '/assets/aistudio/NBA_2K26_for_Xbox_Series_X_S-2026_12_03-19_54_32_0e4a5308.png',
+        url: '/assets/aistudio/NBA_2K26_for_Xbox_Series_X_S-2026_12_03-19_54_32_0e4a5308.webp',
         caption: 'Anaheim Admirals final box score with Pete Dantley (8 PTS) leading a stifled home offense.',
         tag: 'ANA Box Score',
       },
@@ -759,31 +836,31 @@ export const CCH_NEWS_ARTICLES: CCHNewsArticle[] = [
     imageUrl: pognottiVsFresnoImg,
     imageCaption: 'Sacramento Stallions center Adrian Pognotti (#44) commands the interior against Fresno on his way to 26 points (11-17 FG, 2-2 3PT) and an all-time CCH single-game record 21 rebounds in Sacramento’s 53-46 comeback victory.',
     youtubeUrl: 'https://www.youtube.com/embed/tpFwKlWrOwg?si=Oi7F6ayJ1ubSkWy7',
-    secondaryImage: '/assets/aistudio/NBA_2K26_for_Xbox_Series_X_S-2026_12_03-20_58_58_24a13165.png',
+    secondaryImage: '/assets/aistudio/NBA_2K26_for_Xbox_Series_X_S-2026_12_03-20_58_58_24a13165.webp',
     secondaryImageCaption: 'Full Stallions Box Score: Adrian Pognotti (26 PTS, 21 REB, 11-17 FG, 2-2 3PT) alongside Gemini Jackson (11 PTS, 8 AST) and Isaac Livingston (10 PTS, 4-5 FG).',
     galleryImages: [
       {
-        url: '/assets/aistudio/NBA_2K26_for_Xbox_Series_X_S-2026_12_03-20_58_58_24a13165.png',
+        url: '/assets/aistudio/NBA_2K26_for_Xbox_Series_X_S-2026_12_03-20_58_58_24a13165.webp',
         caption: 'Sacramento Stallions final box score featuring Adrian Pognotti’s historic 26-point, 21-rebound performance.',
         tag: 'All-Time Record 21 REB',
       },
       {
-        url: '/assets/aistudio/NBA_2K26_for_Xbox_Series_X_S-2026_12_03-20_55_06_dbdb0231.png',
+        url: '/assets/aistudio/NBA_2K26_for_Xbox_Series_X_S-2026_12_03-20_55_06_dbdb0231.webp',
         caption: 'Player of the Game spotlight: Adrian Pognotti (#44) shoots 11-for-17 (2-2 3PT) with 21 boards in 27 minutes.',
         tag: 'POTG Spotlight',
       },
       {
-        url: '/assets/aistudio/NBA_2K26_for_Xbox_Series_X_S-2026_12_03-20_55_11_548c6482.png',
+        url: '/assets/aistudio/NBA_2K26_for_Xbox_Series_X_S-2026_12_03-20_55_11_548c6482.webp',
         caption: 'Fresno Mad Dogs box score led by Luke Davidson (19 PTS, 8-13 FG, 3-4 3PT) while Lloyd Boomer was held to 1-11 FG.',
         tag: 'Mad Dogs Box Score',
       },
       {
-        url: '/assets/aistudio/NBA_2K26_for_Xbox_Series_X_S-2026_12_03-20_55_33_b7f1bc8c.png',
+        url: '/assets/aistudio/NBA_2K26_for_Xbox_Series_X_S-2026_12_03-20_55_33_b7f1bc8c.webp',
         caption: '2nd Half Team Comparison: Sacramento erupted for 33-19 on 62% FG (15/24) and a 22-2 edge in points in the paint.',
         tag: '2nd Half Comeback',
       },
       {
-        url: '/assets/aistudio/NBA_2K26_for_Xbox_Series_X_S-2026_12_03-20_55_34_3b8abb14.png',
+        url: '/assets/aistudio/NBA_2K26_for_Xbox_Series_X_S-2026_12_03-20_55_34_3b8abb14.webp',
         caption: 'Total Game Team Comparison: Stallions shot 51% FG, doubled Fresno in the paint (28-14), and owned the glass 38-25.',
         tag: 'Full Game Stats',
       },

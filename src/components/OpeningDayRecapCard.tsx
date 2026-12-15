@@ -19,12 +19,12 @@ import {
 } from 'lucide-react';
 import { TeamBadge } from './TeamBadge';
 import { PodcastPlayerCard } from './PodcastPlayerCard';
-import rjRush1Img from '../assets/images/RJRush1.png';
-import hintonS4G1Img from '../assets/images/HintonS4G1.png';
-import jamarDean1Img from '../assets/images/JamarDean1.png';
-import sjAtFre1Img from '../assets/images/SJatFREs4_1.png';
-import aMaraiS4_1Img from '../assets/images/AMaraiS4_1.png';
-import ajHintonS4_1Img from '../assets/images/AJHintonS4_1.png';
+import rjRush1Img from '../assets/images/RJRush1.webp';
+import hintonS4G1Img from '../assets/images/HintonS4G1.webp';
+import jamarDean1Img from '../assets/images/JamarDean1.webp';
+import sjAtFre1Img from '../assets/images/SJatFREs4_1.webp';
+import aMaraiS4_1Img from '../assets/images/AMaraiS4_1.webp';
+import ajHintonS4_1Img from '../assets/images/AJHintonS4_1.webp';
 
 interface OpeningDayRecapCardProps {
   onNavigateToNews: (articleId: string) => void;

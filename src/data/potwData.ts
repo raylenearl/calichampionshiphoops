@@ -1,10 +1,10 @@
-import jamarDean1Img from '../assets/images/JamarDean1.png';
-import aMaraiS4_1Img from '../assets/images/AMaraiS4_1.png';
-import ajHintonS4_1Img from '../assets/images/AJHintonS4_1.png';
-import hinton42Img from '../assets/images/Hinton42_s4vsCAL.png';
-import bowenPOTWImg from '../assets/images/BowenPOTW.png';
-import hintonPOTWImg from '../assets/images/HintonPOTW.png';
-import carltonDaughertyImg from '../assets/images/S4 Draft/Carlton Daugherty.png';
+import jamarDean1Img from '../assets/images/JamarDean1.webp';
+import aMaraiS4_1Img from '../assets/images/AMaraiS4_1.webp';
+import ajHintonS4_1Img from '../assets/images/AJHintonS4_1.webp';
+import hinton42Img from '../assets/images/Hinton42_s4vsCAL.webp';
+import bowenPOTWImg from '../assets/images/BowenPOTW.webp';
+import hintonPOTWImg from '../assets/images/HintonPOTW.webp';
+import carltonDaughertyImg from '../assets/images/S4 Draft/Carlton Daugherty.webp';
 
 export interface POTWStat {
   label: string;
@@ -101,7 +101,7 @@ export const SEASON_4_POTM: POTMMonth[] = [
       jersey: '#44',
       highlight: '3-time Weekly Winner in Oct/Nov; capped November by tying the all-time CCH single-game record with 21 rebounds (22 PTS) at SF.',
     },
-    screenshotUrl: '/assets/aistudio/NBA_2K26_2026-12-10_21-33-12_df7c2b8a.png',
+    screenshotUrl: '/assets/aistudio/NBA_2K26_2026-12-10_21-33-12_df7c2b8a.webp',
   },
 ];
 
