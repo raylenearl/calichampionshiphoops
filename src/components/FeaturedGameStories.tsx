@@ -1,16 +1,18 @@
 import React from 'react';
 import {
-  Headphones,
+  Flame,
   ChevronRight,
   Sparkles,
   Calendar,
   ExternalLink,
   Newspaper,
-  Radio,
+  Tv,
   BarChart3,
+  BookOpen,
 } from 'lucide-react';
 import { TeamBadge } from './TeamBadge';
-import aMaraiS4_1Img from '../assets/images/AMaraiS4_1.webp';
+import burksSfVsFreImg from '../assets/images/Burks_SF_vs_FRE_s4.webp';
+import mcMillianLbVsLaImg from '../assets/images/McMillian_LB_vs_LA_s4.webp';
 
 interface FeaturedGameStoriesProps {
   onNavigateToNews: (articleId: string) => void;
@@ -18,42 +20,117 @@ interface FeaturedGameStoriesProps {
   onNavigateToTab?: (tab: string) => void;
 }
 
-const PODCAST_COVER_STORY = {
-  id: 's4-podcast-updates-scores-stats-standings',
-  articleId: 's4-podcast-updates-scores-stats-standings',
-  badgeTag: 'CCH OFFICIAL PODCAST • COVER STORY',
-  date: 'Dec 15 • Season 4',
-  title: 'S4 Updates: Scores, Stats & Standings',
-  subtitle:
-    'Cali Championship Hoops breaks down the December 1–13 surge across the league—featuring California Reds star Andor Marai leading a 12-point comeback to move CAL to 8-5, unbeaten 8-0 runs by San Diego Strykers and Oakland Renegades, Sacramento’s 99-92 OT thriller amid Frank Hackett’s injury, and updated Season 4 playoff positioning.',
-  youtubeUrl: 'https://www.youtube.com/watch?v=x16ZvqdoVbA',
-  youtubeEmbedUrl: 'https://www.youtube.com/embed/x16ZvqdoVbA?si=4NTkYAHovMiSv1dR',
-  image: aMaraiS4_1Img,
-  imageCaption:
-    'California Reds center Andor Marai (#44) rises high in Season 4 action. Fresh off November Southern Cali Player of the Month honors and a 21-rebound record-tying showcase, Marai fueled California’s Dec 13 comeback victory over Long Beach.',
-  keyTopics: [
-    {
-      label: 'Unbeaten Leaders',
-      value: '8-0 / 8-0',
-      desc: 'San Diego Strykers (+22.4) & Oakland Renegades (+14.8)',
+const DOUBLE_HEADER_YOUTUBE_URL = 'https://www.youtube.com/watch?v=NgHN7SXTBLE';
+const DOUBLE_HEADER_YOUTUBE_EMBED = 'https://www.youtube.com/embed/NgHN7SXTBLE?si=XZJh2ZMds53HyiQx';
+
+interface FrontPageGameCard {
+  id: string;
+  articleId: string;
+  date: string;
+  badgeTag: string;
+  accentBorder: string;
+  accentBadge: string;
+  title: string;
+  subtitle: string;
+  image: string;
+  imageAlt: string;
+  awayTeam: { id: string; name: string; score: number; record: string; isWinner: boolean };
+  homeTeam: { id: string; name: string; score: number; record: string; isWinner: boolean };
+  quarters: { period: string; away: number; home: number }[];
+  potg: { name: string; meta: string; line: string; tag: string };
+  keyStats: { label: string; value: string }[];
+}
+
+const LATEST_TWO_GAMES: FrontPageGameCard[] = [
+  {
+    id: 's4-52',
+    articleId: 's4-g52-knights-snap-skid-mad-dogs',
+    date: 'Dec 17 • Season 4',
+    badgeTag: 'GAME 2 • FIRST S4 WIN',
+    accentBorder: 'border-amber-500/40 ring-1 ring-amber-500/15 hover:border-amber-400/70',
+    accentBadge: 'bg-amber-500/90 text-slate-950 border-amber-300/60',
+    title: 'Ed Burks Drops 21 (5 Threes) as Knights Beat Mad Dogs 65-54',
+    subtitle:
+      'San Francisco snaps a 9-game skid behind a 38-26 second half, 22-6 second-half paint edge, and just 4 turnovers. Lloyd Boomer scored 25 in Fresno’s 7th straight loss.',
+    image: burksSfVsFreImg,
+    imageAlt: 'San Francisco Knights guard Ed Burks shooting a jumper over Fresno',
+    awayTeam: {
+      id: 'san-francisco-knights',
+      name: 'San Francisco Knights',
+      score: 65,
+      record: '1-9 • Won 1',
+      isWinner: true,
     },
-    {
-      label: 'Reds Spotlight',
-      value: '8-5 (W3)',
-      desc: 'Andor Marai anchors Dec 13 60-59 comeback over Long Beach',
+    homeTeam: {
+      id: 'fresno-mad-dogs',
+      name: 'Fresno Mad Dogs',
+      score: 54,
+      record: '4-8 • Lost 7',
+      isWinner: false,
     },
-    {
-      label: 'OT Shootout',
-      value: '99 - 92',
-      desc: 'Sacramento outlasts Anaheim; Frank Hackett out 2–4 months',
+    quarters: [
+      { period: 'Q1', away: 16, home: 16 },
+      { period: 'Q2', away: 11, home: 12 },
+      { period: 'Q3', away: 19, home: 12 },
+      { period: 'Q4', away: 19, home: 14 },
+    ],
+    potg: {
+      name: 'Ed Burks (#23)',
+      meta: 'San Francisco Knights • SG',
+      line: '21 PTS (8-19 FG, 5 3PM) • 3 AST • 2 STL • 0 TO',
+      tag: 'POTG',
     },
-    {
-      label: 'Playoff Race',
-      value: '50 Games',
-      desc: 'LA (7-3), SD Sabrewolves (4-3) & San Jose (2-3) climbing',
+    keyStats: [
+      { label: '2nd Half', value: '38-26 SF' },
+      { label: '2H Paint', value: '22-6 SF' },
+      { label: 'Turnovers', value: '4 vs 8' },
+    ],
+  },
+  {
+    id: 's4-51',
+    articleId: 's4-g51-vipers-upset-dynamics-first-win',
+    date: 'Dec 14 • Season 4',
+    badgeTag: 'GAME 1 • ROAD UPSET',
+    accentBorder: 'border-emerald-500/40 ring-1 ring-emerald-500/15 hover:border-emerald-400/70',
+    accentBadge: 'bg-emerald-500/90 text-slate-950 border-emerald-300/60',
+    title: 'Vipers Shoot 69% From Three to Stun Dynamics 79-70',
+    subtitle:
+      'Long Beach explodes for a 28-13 second quarter and goes 11-of-16 from deep to claim its first win of Season 4. Grok Wilkens leads with 21 points and 6 rebounds.',
+    image: mcMillianLbVsLaImg,
+    imageAlt: 'Long Beach Vipers forward J.C. McMillian attacking past LA defender Steven Booker',
+    awayTeam: {
+      id: 'long-beach-vipers',
+      name: 'Long Beach Vipers',
+      score: 79,
+      record: '1-6 • Won 1',
+      isWinner: true,
     },
-  ],
-};
+    homeTeam: {
+      id: 'los-angeles-dynamics',
+      name: 'Los Angeles Dynamics',
+      score: 70,
+      record: '7-4 • Lost 1',
+      isWinner: false,
+    },
+    quarters: [
+      { period: 'Q1', away: 18, home: 21 },
+      { period: 'Q2', away: 28, home: 13 },
+      { period: 'Q3', away: 16, home: 20 },
+      { period: 'Q4', away: 17, home: 16 },
+    ],
+    potg: {
+      name: 'J.C. McMillian (#30)',
+      meta: 'Long Beach Vipers • PF • 86 OVR',
+      line: '10 PTS (3-3 3PT) • 8 REB • 4 STL • 3 BLK | POTG: Wilkens 21 PTS',
+      tag: 'FEATURED',
+    },
+    keyStats: [
+      { label: 'Q2 Blitz', value: '28-13 LB' },
+      { label: '3PT Shooting', value: '11/16 (69%)' },
+      { label: 'Rebounds', value: '35-28 LB' },
+    ],
+  },
+];
 
 export const FeaturedGameStories: React.FC<FeaturedGameStoriesProps> = ({
   onNavigateToNews,
@@ -67,14 +144,14 @@ export const FeaturedGameStories: React.FC<FeaturedGameStoriesProps> = ({
         <div className="space-y-1">
           <div className="flex items-center gap-2 flex-wrap">
             <span className="p-1.5 rounded-xl bg-amber-500/10 text-amber-400 border border-amber-500/20">
-              <Headphones size={18} />
+              <Flame size={18} />
             </span>
             <h2 className="text-xl sm:text-2xl font-black text-white tracking-tight">
-              Featured Cover Story
+              Latest Season 4 Results
             </h2>
             <span className="text-xs font-mono font-bold uppercase tracking-wider bg-amber-500/20 text-amber-300 px-2.5 py-0.5 rounded-full border border-amber-500/30 flex items-center gap-1.5">
-              <Radio size={11} className="text-red-400 animate-pulse" />
-              CCH PODCAST • SEASON 4
+              <Tv size={11} className="text-amber-300" />
+              DOUBLE HEADER • DEC 14 &amp; 17
             </span>
           </div>
         </div>
@@ -86,7 +163,7 @@ export const FeaturedGameStories: React.FC<FeaturedGameStoriesProps> = ({
             className="px-3.5 py-1.5 rounded-xl bg-slate-900 hover:bg-slate-800 text-slate-200 border border-slate-700 text-xs font-mono font-bold flex items-center gap-1.5 transition-colors cursor-pointer"
           >
             <Newspaper size={13} className="text-amber-400" />
-            <span>Past Games &amp; News Archives</span>
+            <span>Podcast &amp; News Archives</span>
           </button>
           <button
             onClick={() => onNavigateToTab && onNavigateToTab('standings')}
@@ -105,151 +182,214 @@ export const FeaturedGameStories: React.FC<FeaturedGameStoriesProps> = ({
         </div>
       </div>
 
-      {/* Main Podcast Cover Story Card */}
-      <div className="max-w-6xl mx-auto w-full">
-        <article className="bg-slate-900/95 border border-amber-500/40 rounded-3xl overflow-hidden shadow-2xl shadow-amber-500/5 ring-1 ring-amber-500/20 flex flex-col justify-between transition-all duration-200">
-          {/* Split Media Header: Embedded YouTube Podcast + Andor Marai Feature Photo */}
-          <div className="grid grid-cols-1 lg:grid-cols-12 border-b border-slate-800 bg-slate-950">
-            {/* Embedded YouTube Podcast Player */}
-            <div className="lg:col-span-7 flex flex-col border-b lg:border-b-0 lg:border-r border-slate-800">
-              <div className="flex items-center justify-between px-4 py-2.5 bg-slate-950 border-b border-slate-800/80">
-                <span className="text-[10px] sm:text-[11px] font-mono font-black uppercase tracking-wider text-amber-300 flex items-center gap-1.5">
-                  <Headphones size={13} className="text-amber-400" />
-                  {PODCAST_COVER_STORY.badgeTag}
+      {/* Latest Two Games Side-by-Side Showcase */}
+      <div className="grid grid-cols-1 lg:grid-cols-2 gap-6">
+        {LATEST_TWO_GAMES.map((game) => (
+          <article
+            key={game.id}
+            className={`bg-slate-900/95 border rounded-3xl overflow-hidden shadow-2xl flex flex-col justify-between transition-all duration-200 ${game.accentBorder}`}
+          >
+            {/* Cover Photo */}
+            <div className="relative aspect-[16/9] w-full overflow-hidden bg-slate-950 border-b border-slate-800">
+              <img
+                src={game.image}
+                alt={game.imageAlt}
+                className="w-full h-full object-cover object-center transition-transform duration-500 hover:scale-[1.03]"
+              />
+              <div className="absolute inset-0 bg-gradient-to-t from-slate-950 via-slate-950/35 to-transparent" />
+
+              <div className="absolute top-3 left-3 right-3 flex items-center justify-between gap-2">
+                <span className={`text-[10px] font-mono font-black uppercase tracking-wider px-2.5 py-1 rounded-full border backdrop-blur-md shadow ${game.accentBadge}`}>
+                  {game.badgeTag}
                 </span>
-                <span className="text-[10px] font-mono font-bold text-slate-400">
-                  {PODCAST_COVER_STORY.date}
+                <span className="text-[10px] font-mono font-bold px-2.5 py-1 rounded-full bg-slate-950/80 text-slate-200 border border-slate-700/80 backdrop-blur-md">
+                  {game.date}
                 </span>
               </div>
-              <div className="relative aspect-video w-full bg-black flex-1">
-                <iframe
-                  width="560"
-                  height="315"
-                  src={PODCAST_COVER_STORY.youtubeEmbedUrl}
-                  title="YouTube video player"
-                  frameBorder="0"
-                  allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-                  referrerPolicy="strict-origin-when-cross-origin"
-                  allowFullScreen
-                  className="w-full h-full"
-                />
-              </div>
-            </div>
 
-            {/* Andor Marai Story Photo Spotlight */}
-            <div className="lg:col-span-5 relative flex flex-col bg-slate-950">
-              <div className="relative flex-1 min-h-[260px] lg:min-h-0 overflow-hidden">
-                <img
-                  src={PODCAST_COVER_STORY.image}
-                  alt="Andor Marai (#44, California Reds)"
-                  className="w-full h-full object-cover object-top"
-                />
-                <div className="absolute inset-0 bg-gradient-to-t from-slate-950 via-slate-950/30 to-transparent" />
-
-                <div className="absolute top-3 left-3">
-                  <span className="text-[10px] font-mono font-black uppercase tracking-wider px-2.5 py-1 rounded-full bg-red-600/90 text-white border border-red-400/50 backdrop-blur-md shadow">
-                    FEATURED STAR • #44
+              {/* POTG Bottom Overlay */}
+              <div className="absolute bottom-3 left-3 right-3 bg-slate-950/90 backdrop-blur-md border border-slate-800/90 rounded-2xl px-3.5 py-2.5">
+                <div className="flex items-center justify-between gap-2">
+                  <div className="min-w-0">
+                    <div className="text-xs sm:text-sm font-black text-white truncate">
+                      {game.potg.name}
+                    </div>
+                    <div className="text-[10px] font-mono text-amber-400 font-bold truncate">
+                      {game.potg.meta}
+                    </div>
+                  </div>
+                  <span className="text-[10px] font-mono font-black uppercase text-emerald-300 bg-emerald-500/15 border border-emerald-500/30 px-2 py-0.5 rounded-lg shrink-0">
+                    {game.potg.tag}
                   </span>
                 </div>
+                <p className="text-[11px] font-mono text-slate-200 mt-1 truncate">
+                  {game.potg.line}
+                </p>
+              </div>
+            </div>
 
-                {/* Andor Marai Overlay Card */}
-                <div
-                  onClick={() => onSelectTeam && onSelectTeam('california-reds')}
-                  className="absolute bottom-3 left-3 right-3 bg-slate-950/90 backdrop-blur-md border border-slate-800 rounded-2xl p-3 cursor-pointer hover:border-amber-500/40 transition-colors"
-                >
-                  <div className="flex items-center justify-between gap-2">
-                    <div className="flex items-center gap-2.5 min-w-0">
-                      <TeamBadge teamId="california-reds" size="sm" />
-                      <div className="min-w-0">
-                        <div className="text-sm font-black text-white leading-tight truncate">
-                          Andor Marai
-                        </div>
-                        <div className="text-[10px] font-mono text-amber-400 font-bold truncate">
-                          California Reds • C • 93 OVR (8-5)
+            {/* Body */}
+            <div className="p-5 space-y-4 flex-1 flex flex-col justify-between">
+              <div className="space-y-3">
+                {/* Scoreboard */}
+                <div className="grid grid-cols-2 gap-2.5">
+                  {[game.awayTeam, game.homeTeam].map((team) => (
+                    <div
+                      key={team.id}
+                      onClick={() => onSelectTeam && onSelectTeam(team.id)}
+                      className={`flex items-center justify-between gap-2 px-3 py-2.5 rounded-2xl border cursor-pointer transition-colors ${
+                        team.isWinner
+                          ? 'bg-emerald-950/25 border-emerald-500/35 hover:border-amber-400'
+                          : 'bg-slate-950/70 border-slate-800 hover:border-slate-600'
+                      }`}
+                    >
+                      <div className="flex items-center gap-2 min-w-0">
+                        <TeamBadge teamId={team.id} size="sm" />
+                        <div className="min-w-0">
+                          <div className={`text-xs font-black truncate ${team.isWinner ? 'text-white' : 'text-slate-300'}`}>
+                            {team.name.split(' ').slice(-1)[0]}
+                          </div>
+                          <div className={`text-[9px] font-mono font-bold truncate ${team.isWinner ? 'text-emerald-400' : 'text-slate-500'}`}>
+                            {team.record}
+                          </div>
                         </div>
                       </div>
+                      <span className={`font-mono font-black text-lg shrink-0 ${team.isWinner ? 'text-amber-400' : 'text-slate-400'}`}>
+                        {team.score}
+                      </span>
                     </div>
-                    <span className="text-[10px] font-mono font-black uppercase text-emerald-400 bg-emerald-500/10 border border-emerald-500/30 px-2 py-0.5 rounded-lg shrink-0">
-                      NOV POTM
-                    </span>
+                  ))}
+                </div>
+
+                {/* Quarter Breakdown */}
+                <div className="bg-slate-950/70 border border-slate-800/80 rounded-xl px-3 py-2 overflow-x-auto">
+                  <div className="grid grid-cols-6 gap-1 text-center font-mono text-[10px] min-w-[260px]">
+                    <div className="text-left text-slate-500 font-bold uppercase">Team</div>
+                    {game.quarters.map((q) => (
+                      <div key={q.period} className="text-slate-500 font-bold">{q.period}</div>
+                    ))}
+                    <div className="text-amber-400 font-black">F</div>
+
+                    <div className="text-left text-white font-black truncate">{game.awayTeam.name.split(' ')[0]}</div>
+                    {game.quarters.map((q) => (
+                      <div key={`${q.period}-a`} className="text-slate-200 font-bold">{q.away}</div>
+                    ))}
+                    <div className="text-amber-400 font-black">{game.awayTeam.score}</div>
+
+                    <div className="text-left text-slate-400 font-bold truncate">{game.homeTeam.name.split(' ')[0]}</div>
+                    {game.quarters.map((q) => (
+                      <div key={`${q.period}-h`} className="text-slate-400">{q.home}</div>
+                    ))}
+                    <div className="text-slate-300 font-bold">{game.homeTeam.score}</div>
                   </div>
-                  <p className="text-[11px] text-slate-300 mt-2 leading-snug">
-                    14 PTS, 9 REB, 4 BLK in Dec 13 comeback vs. Long Beach • Tied CCH all-time 21-REB record.
+                </div>
+
+                {/* Headline & Summary */}
+                <div className="space-y-1.5">
+                  <h3
+                    onClick={() => onNavigateToNews(game.articleId)}
+                    className="text-lg sm:text-xl font-black text-white leading-snug hover:text-amber-400 transition-colors cursor-pointer"
+                  >
+                    {game.title}
+                  </h3>
+                  <p className="text-xs sm:text-sm text-slate-300 leading-relaxed">
+                    {game.subtitle}
                   </p>
                 </div>
-              </div>
-            </div>
-          </div>
 
-          {/* Story Details & Key Topics */}
-          <div className="p-5 sm:p-6 space-y-5">
-            <div className="space-y-2.5">
-              <div className="flex items-center gap-2 text-[11px] font-mono font-bold text-amber-400 uppercase tracking-wider">
-                <Sparkles size={13} />
-                <span>Cali Championship Hoops • Official Broadcast</span>
-              </div>
-              <h3
-                onClick={() => onNavigateToNews(PODCAST_COVER_STORY.articleId)}
-                className="text-xl sm:text-2xl font-black text-white leading-snug hover:text-amber-400 transition-colors cursor-pointer"
-              >
-                {PODCAST_COVER_STORY.title}
-              </h3>
-              <p className="text-xs sm:text-sm text-slate-300 leading-relaxed">
-                {PODCAST_COVER_STORY.subtitle}
-              </p>
-            </div>
-
-            {/* Key Episode Storylines */}
-            <div className="grid grid-cols-2 sm:grid-cols-4 gap-2.5">
-              {PODCAST_COVER_STORY.keyTopics.map((topic, idx) => (
-                <div
-                  key={idx}
-                  className="bg-slate-950/60 border border-slate-800/80 p-3 rounded-xl text-center space-y-1"
-                >
-                  <div className="text-[9px] font-mono text-slate-400 font-bold uppercase leading-tight">
-                    {topic.label}
-                  </div>
-                  <div className="text-sm sm:text-base font-black text-amber-400 font-mono">
-                    {topic.value}
-                  </div>
-                  <div className="text-[10px] text-slate-400 leading-tight">
-                    {topic.desc}
-                  </div>
+                {/* Key Stats */}
+                <div className="grid grid-cols-3 gap-2">
+                  {game.keyStats.map((stat, idx) => (
+                    <div
+                      key={idx}
+                      className="bg-slate-950/60 border border-slate-800/80 p-2.5 rounded-xl text-center"
+                    >
+                      <div className="text-[9px] font-mono text-slate-400 font-bold uppercase leading-tight">
+                        {stat.label}
+                      </div>
+                      <div className="text-xs sm:text-sm font-black text-amber-400 font-mono mt-0.5">
+                        {stat.value}
+                      </div>
+                    </div>
+                  ))}
                 </div>
-              ))}
-            </div>
+              </div>
 
-            {/* Action Buttons */}
-            <div className="pt-4 border-t border-slate-800/80 flex flex-wrap items-center justify-between gap-3">
-              <button
-                onClick={() => onNavigateToTab && onNavigateToTab('news')}
-                className="px-4 py-2 rounded-xl bg-slate-950 hover:bg-slate-800 text-slate-300 border border-slate-800 text-xs font-mono font-bold flex items-center gap-1.5 transition-colors cursor-pointer"
-              >
-                <Newspaper size={14} className="text-amber-400" />
-                <span>Browse Past Games in News Archives</span>
-              </button>
-
-              <div className="flex flex-wrap items-center gap-2.5">
+              {/* Action Row */}
+              <div className="pt-3 border-t border-slate-800/80 flex items-center justify-between gap-2.5">
                 <a
-                  href={PODCAST_COVER_STORY.youtubeUrl}
+                  href={DOUBLE_HEADER_YOUTUBE_URL}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="px-4 py-2.5 rounded-xl bg-red-600 hover:bg-red-500 text-white font-black text-xs sm:text-sm flex items-center justify-center gap-2 shadow-lg shadow-red-600/20 transition-all"
+                  className="px-3.5 py-2 rounded-xl bg-red-600/90 hover:bg-red-500 text-white font-black text-xs flex items-center gap-1.5 transition-all"
                 >
-                  <span>Watch on YouTube</span>
-                  <ExternalLink size={14} />
+                  <span>Watch</span>
+                  <ExternalLink size={13} />
                 </a>
                 <button
-                  onClick={() => onNavigateToNews(PODCAST_COVER_STORY.articleId)}
-                  className="px-5 py-2.5 rounded-xl bg-amber-500 hover:bg-amber-400 text-slate-950 font-black text-xs sm:text-sm flex items-center justify-center gap-2 shadow-lg shadow-amber-500/20 transition-all cursor-pointer"
+                  onClick={() => onNavigateToNews(game.articleId)}
+                  className="px-4 py-2 rounded-xl bg-amber-500 hover:bg-amber-400 text-slate-950 font-black text-xs flex items-center gap-1.5 shadow-lg shadow-amber-500/15 transition-all cursor-pointer"
                 >
-                  <span>Read Full Episode Story</span>
-                  <ChevronRight size={15} />
+                  <BookOpen size={13} />
+                  <span>Full Recap &amp; Box Score</span>
+                  <ChevronRight size={14} />
                 </button>
               </div>
             </div>
+          </article>
+        ))}
+      </div>
+
+      {/* Double Header YouTube Broadcast Strip */}
+      <div className="bg-slate-900/95 border border-slate-800 rounded-3xl overflow-hidden shadow-xl">
+        <div className="grid grid-cols-1 lg:grid-cols-12 items-center">
+          <div className="lg:col-span-5 p-5 sm:p-6 space-y-3">
+            <div className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-red-500/15 border border-red-500/30 text-red-300 text-[10px] font-mono font-black uppercase tracking-wider">
+              <Sparkles size={12} />
+              Official Double Header Broadcast
+            </div>
+            <h3 className="text-lg sm:text-xl font-black text-white leading-tight">
+              Watch Both Breakthrough Wins: LB @ LA &amp; SF @ FRE
+            </h3>
+            <p className="text-xs sm:text-sm text-slate-300 leading-relaxed">
+              Long Beach and San Francisco both captured their first wins of Season 4 in the same double header. Previous coverage—including the December 15 S4 Updates Podcast—is now archived in News Archives.
+            </p>
+            <div className="flex flex-wrap items-center gap-2.5 pt-1">
+              <a
+                href={DOUBLE_HEADER_YOUTUBE_URL}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="px-4 py-2 rounded-xl bg-red-600 hover:bg-red-500 text-white font-black text-xs flex items-center gap-1.5 shadow-lg shadow-red-600/20 transition-all"
+              >
+                <span>Open on YouTube</span>
+                <ExternalLink size={13} />
+              </a>
+              <button
+                onClick={() => onNavigateToTab && onNavigateToTab('news')}
+                className="px-4 py-2 rounded-xl bg-slate-950 hover:bg-slate-800 text-slate-200 border border-slate-700 font-bold text-xs flex items-center gap-1.5 transition-all cursor-pointer"
+              >
+                <Newspaper size={13} className="text-amber-400" />
+                <span>View News Archives</span>
+              </button>
+            </div>
           </div>
-        </article>
+
+          <div className="lg:col-span-7 bg-black border-t lg:border-t-0 lg:border-l border-slate-800">
+            <div className="relative aspect-video w-full">
+              <iframe
+                width="560"
+                height="315"
+                src={DOUBLE_HEADER_YOUTUBE_EMBED}
+                title="CCH Season 4 Double Header: LB @ LA and SF @ FRE"
+                frameBorder="0"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                referrerPolicy="strict-origin-when-cross-origin"
+                allowFullScreen
+                className="w-full h-full"
+              />
+            </div>
+          </div>
+        </div>
       </div>
     </section>
   );

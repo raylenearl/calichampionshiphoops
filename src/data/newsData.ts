@@ -63,6 +63,8 @@ import sRobertsImg from '../assets/images/SRoberts.webp';
 import wWalkerImg from '../assets/images/WWalker.webp';
 import wZimmermanImg from '../assets/images/WZimmerman.webp';
 import zRandleImg from '../assets/images/image6.webp';
+import mcMillianLbVsLaImg from '../assets/images/McMillian_LB_vs_LA_s4.webp';
+import burksSfVsFreImg from '../assets/images/Burks_SF_vs_FRE_s4.webp';
 
 export interface CoachProfileCard {
   name: string;
@@ -134,6 +136,104 @@ export interface CCHNewsArticle {
 
 export const CCH_NEWS_ARTICLES: CCHNewsArticle[] = [
   {
+    id: 's4-g52-knights-snap-skid-mad-dogs',
+    title: 'Ed Burks Drops 21 (5 Threes) as Knights Storm Past Mad Dogs 65-54 for First Season 4 Win',
+    subtitle:
+      'San Francisco snaps a nine-game losing streak behind a dominant 38-26 second half, 22-6 second-half paint advantage, and just four turnovers, while Lloyd Boomer scores 25 in Fresno’s seventh straight defeat.',
+    date: 'Season 4 Regular Season • Dec 17',
+    season: 4,
+    category: 'recap',
+    featured: true,
+    author: 'CCH Box Score & Game Recap Desk',
+    readTime: '5 min read',
+    youtubeUrl: 'https://www.youtube.com/watch?v=NgHN7SXTBLE',
+    imageUrl: burksSfVsFreImg,
+    imageCaption:
+      'San Francisco Knights guard Ed Burks (#23) rises for a perimeter jumper over Fresno’s defense. Burks scored 21 points with five threes, 3 assists, 2 steals, and 0 turnovers to lead SF to its first victory of Season 4.',
+    teams: {
+      team1: 'San Francisco Knights',
+      team1Id: 'san-francisco-knights',
+      score1: 65,
+      team2: 'Fresno Mad Dogs',
+      team2Id: 'fresno-mad-dogs',
+      score2: 54,
+    },
+    quarterScores: [
+      { period: 'Q1', team1: 16, team2: 16 },
+      { period: 'Q2', team1: 11, team2: 12 },
+      { period: 'Q3', team1: 19, team2: 12 },
+      { period: 'Q4', team1: 19, team2: 14 },
+    ],
+    headlineQuote:
+      'Deadlocked in a gritty 28-27 halftime slugfest, San Francisco unleashed a 38-26 second half—owning the paint 22-6 and committing only four turnovers—to break through for win #1.',
+    contentParagraphs: [
+      'FRESNO, CA — The drought is finally over in San Francisco. Behind sharp perimeter scoring from Ed Burks, tireless interior work from Marty Dunn, and spotless ball security, the San Francisco Knights (1-9) marched into Fresno on December 17 and defeated the Mad Dogs (4-8) 65-54 to snap a nine-game season-opening skid.',
+      'HOW THE GAME WAS WON — A 38-26 SECOND-HALF PAINT & DUNK SURGE:\nAfter trading blows in a tight opening half (tied 16-16 after Q1, Fresno ahead 28-27 at the break), the Knights seized total command out of the locker room. San Francisco outscored Fresno 19-12 in the third quarter and 19-14 in the fourth to stretch the lead as high as 15 points. The decisive swing came right at the rim: SF punished Fresno 22-6 in second-half paint points (including 14-2 in Q4) and threw down five second-half dunks to Fresno’s zero (4-0 in Q4). The Knights also won the rebounding battle 38-32 (12-7 offensive) and committed just 4 turnovers all night while forcing 8 Fresno giveaways for an 11-7 edge in points off turnovers.',
+      'SAN FRANCISCO KNIGHTS STANDOUTS:\n• Ed Burks (Player of the Game): 21 points (8-19 FG, 5 3PM), 3 assists, 2 steals, 1 rebound, and 0 turnovers in 23 minutes.\n• Marty Dunn: 13 points (5-8 FG), 5 rebounds, 1 assist, and 0 turnovers anchored the interior.\n• Lex McDaniels: 10 points (3-11 FG, 2-4 3PT), a game-high 6 assists, 5 rebounds, and 1 steal.\n• D. Cage (7 PTS, 2-4 FG, 1-1 3PT), Gheorghe Stefan (6 PTS on 3-3 FG, 1 STL, 1 BLK), Erik Higgins (4 PTS, team-high 7 REB, 2-2 FG, 1 STL, 1 BLK), Damian Gilmore (2 PTS, 6 REB), N. Battle (2 PTS), and M. Payton (5 REB, 1 BLK) delivered balanced two-way support.',
+      'FRESNO MAD DOGS STANDOUTS:\n• Lloyd Boomer did everything he could to stop the bleeding, pouring in a game-high 25 points (9-21 FG, 3-5 3PT), 3 blocks, 2 assists, 1 rebound, and 1 steal.\n• Luke Davidson (7 PTS, 3-5 FG, 1-3 3PT) and Carson Graham (7 PTS, 5 REB, 1 BLK) chipped in secondary scoring, while Louis Lucas grabbed a game-high 11 rebounds with 6 points (3-4 FG) and 1 block. C. Simms (4 PTS, 2 AST), Donnell Wingate (3 PTS, 3 AST), K. Izzet (2 PTS), and Geraldo Jones (3 REB, 2 AST, 2 STL) rounded out Fresno’s lineup as the Mad Dogs dropped their seventh consecutive game.',
+      'TEAM COMPARISON BREAKDOWN:\n• Field Goals: Knights 25-of-56 (45%) vs. Mad Dogs 20-of-50 (40%)\n• Three-Pointers: Knights 8-of-18 (44%) vs. Mad Dogs 6-of-16 (38%)\n• Free Throws: Knights 7-of-13 (54%) vs. Mad Dogs 8-of-10 (80%)\n• Paint, Fast Break & Glass: Paint 28-24 SF (22-6 2nd Half); Fast Break 12-7 SF; 2nd Chance 4-4; Bench 15-13 SF; Assists 15-10 SF; Rebounds 38-32 SF (12-7 OFF); Steals 5-3 SF; Blocks 6-3 FRE; Turnovers (Pts Off) 4 (11) SF vs. 8 (7) FRE; Fouls 7 SF vs. 9 FRE; Dunks 5-4 SF (5-0 2nd Half); Biggest Lead 15 SF vs. 5 FRE; Time of Possession 15:31 SF vs. 16:27 FRE.',
+    ],
+    playerStats: [
+      { player: 'Ed Burks', team: 'San Francisco Knights', stat: '21 PTS (8-19 FG, 5 3PM), 3 AST, 2 STL, 1 REB, 0 TO' },
+      { player: 'Marty Dunn', team: 'San Francisco Knights', stat: '13 PTS (5-8 FG), 5 REB, 1 AST, 0 TO' },
+      { player: 'Lex McDaniels', team: 'San Francisco Knights', stat: '10 PTS (3-11 FG, 2-4 3PT), 6 AST, 5 REB, 1 STL' },
+      { player: 'D. Cage', team: 'San Francisco Knights', stat: '7 PTS (2-4 FG, 1-1 3PT), 1 REB, 1 AST in 8 MIN' },
+      { player: 'Erik Higgins', team: 'San Francisco Knights', stat: '4 PTS (2-2 FG), 7 REB, 1 AST, 1 STL, 1 BLK' },
+      { player: 'Lloyd Boomer', team: 'Fresno Mad Dogs', stat: '25 PTS (9-21 FG, 3-5 3PT), 3 BLK, 2 AST, 1 STL' },
+      { player: 'Louis Lucas', team: 'Fresno Mad Dogs', stat: '6 PTS (3-4 FG), 11 REB, 1 AST, 1 BLK' },
+      { player: 'Luke Davidson', team: 'Fresno Mad Dogs', stat: '7 PTS (3-5 FG, 1-3 3PT), 2 REB' },
+    ],
+  },
+  {
+    id: 's4-g51-vipers-upset-dynamics-first-win',
+    title: 'Long Beach Vipers Shoot 69% From Three to Stun Los Angeles Dynamics 79-70 for First Win of Season 4',
+    subtitle:
+      'Grok Wilkens drops 21 points (3-5 3PT) and Long Beach detonates for a 28-13 second quarter while drilling 11-of-16 from beyond the arc to snap its six-game losing streak on the road.',
+    date: 'Season 4 Regular Season • Dec 14',
+    season: 4,
+    category: 'recap',
+    featured: true,
+    author: 'CCH Box Score & Game Recap Desk',
+    readTime: '5 min read',
+    youtubeUrl: 'https://www.youtube.com/watch?v=NgHN7SXTBLE',
+    imageUrl: mcMillianLbVsLaImg,
+    imageCaption:
+      'Long Beach Vipers forward J.C. McMillian (#30) attacks the rim past Los Angeles Dynamics forward Steven Booker (#39). McMillian went a perfect 3-of-3 from deep while posting 10 points, 8 rebounds, 4 steals, and 3 blocks.',
+    teams: {
+      team1: 'Long Beach Vipers',
+      team1Id: 'long-beach-vipers',
+      score1: 79,
+      team2: 'Los Angeles Dynamics',
+      team2Id: 'los-angeles-dynamics',
+      score2: 70,
+    },
+    quarterScores: [
+      { period: 'Q1', team1: 18, team2: 21 },
+      { period: 'Q2', team1: 28, team2: 13 },
+      { period: 'Q3', team1: 16, team2: 20 },
+      { period: 'Q4', team1: 17, team2: 16 },
+    ],
+    headlineQuote:
+      'After dropping back-to-back one-point heartbreakers, Long Beach erupted for 28 points in the second quarter and burned Los Angeles for 11-of-16 three-point shooting (69%) to knock off the Dynamics on their home floor.',
+    contentParagraphs: [
+      'LOS ANGELES, CA — Coming off agonizing one-point defeats to Anaheim (67-66) and California (60-59), the Long Beach Vipers (1-6) finally delivered a complete stunner on December 14. Blazing the nets from long range in front of a sold-out LA crowd, Long Beach upset the Los Angeles Dynamics (7-4) 79-70 to notch its first victory of Season 4.',
+      'HOW THE GAME WAS WON — A 28-13 SECOND-QUARTER AVALANCHE & 69% FROM DEEP:\nLos Angeles edged ahead 21-18 after the first quarter, but Long Beach caught absolute fire in the second. Behind sharp ball movement and scorching shooting (9-of-14 FG and 5-of-6 from deep in Q2 alone), the Vipers outscored the Dynamics 28-13 to grab a commanding 46-34 halftime lead (7-of-8 3PT in the first half). Though LA fought back with a 20-16 third quarter and held a 34-24 edge in paint points, Long Beach answered every run, won the rebounding battle 35-28 (9-7 offensive), doubled LA in second-chance points (10-5), and finished an electric 11-of-16 (69%) from three-point territory.',
+      'LONG BEACH VIPERS STANDOUTS:\n• Grok Wilkens (Player of the Game): 21 points (8-14 FG, 3-5 3PT, 2-2 FT), 6 rebounds (2 offensive), 2 assists, and 1 steal in 22 minutes.\n• Maxwell Mayo: 14 points (5-8 FG, 4-5 FT), 4 assists, and 2 rebounds.\n• Rickey Dunleavy: 11 points (4-8 FG, 1-2 3PT, 2-3 FT), 4 rebounds, 2 assists, 2 blocks, and 1 steal.\n• J.C. McMillian: All-around wrecking ball with 10 points (3-4 FG, 3-3 3PT, 1-2 FT), 8 rebounds, 4 steals, and 3 blocks.\n• Sean McMahon added 9 points (2-2 3PT), 4 rebounds, and 4 assists; R. Brady sparked the bench with 8 points (2-2 3PT, 2-2 FT) in 7 minutes; F. Elliott chipped in 4 points, W. Gibson scored 2 points in his Long Beach outing, and G. Henderson Sr. hauled in 3 boards.',
+      'LOS ANGELES DYNAMICS STANDOUTS:\n• R.J. Rush led Los Angeles with 17 points (5-12 FG, 1-3 3PT, 6-6 FT), 4 assists, 3 rebounds, 3 steals, and 0 turnovers.\n• Mo Alexander posted 15 points (6-8 FG, 1-1 3PT), a game-high 9 rebounds, 3 steals, and 2 blocks.\n• Jack McMichael Jr. tallied 14 points (4-4 FT), 4 assists, 3 steals, and 1 block but was forced into an uncharacteristic 4-of-18 shooting night (2-9 3PT). Steven Booker scored 8 points (4-5 FG), B. Humphries added 6 points, R. Forte and C. Miller scored 3 points each, and U. Kramer and J. Mullin added 2 apiece.',
+      'TEAM COMPARISON BREAKDOWN:\n• Field Goals: Vipers 27-of-53 (51%) vs. Dynamics 24-of-53 (45%)\n• Three-Pointers: Vipers 11-of-16 (69%) vs. Dynamics 6-of-15 (40%)\n• Free Throws: Vipers 14-of-18 (78%) vs. Dynamics 16-of-18 (89%)\n• Paint, Transition & Glass: Fast Break 17-9 LA; Paint 34-24 LA; 2nd Chance 10-5 LB; Bench 16-14 LA; Assists 16-13 LB; Rebounds 35-28 LB (9-7 OFF); Steals 10-7 LA; Blocks 8-6 LA; Turnovers (Pts Off) 12 (13) LB vs. 9 (17) LA; Fouls 10 LB vs. 11 LA; Dunks 6-1 LA; Biggest Lead 14 LB vs. 6 LA; Time of Possession 16:30 LB vs. 15:29 LA; Attendance 100%.',
+    ],
+    playerStats: [
+      { player: 'Grok Wilkens', team: 'Long Beach Vipers', stat: '21 PTS (8-14 FG, 3-5 3PT, 2-2 FT), 6 REB, 2 AST, 1 STL' },
+      { player: 'Maxwell Mayo', team: 'Long Beach Vipers', stat: '14 PTS (5-8 FG, 4-5 FT), 4 AST, 2 REB' },
+      { player: 'Rickey Dunleavy', team: 'Long Beach Vipers', stat: '11 PTS (4-8 FG, 1-2 3PT), 4 REB, 2 BLK, 1 STL' },
+      { player: 'J.C. McMillian', team: 'Long Beach Vipers', stat: '10 PTS (3-3 3PT), 8 REB, 4 STL, 3 BLK' },
+      { player: 'Sean McMahon', team: 'Long Beach Vipers', stat: '9 PTS (2-2 3PT), 4 REB, 4 AST' },
+      { player: 'R.J. Rush', team: 'Los Angeles Dynamics', stat: '17 PTS (5-12 FG, 6-6 FT), 4 AST, 3 STL, 0 TO' },
+      { player: 'Mo Alexander', team: 'Los Angeles Dynamics', stat: '15 PTS (6-8 FG, 1-1 3PT), 9 REB, 3 STL, 2 BLK' },
+      { player: 'Jack McMichael Jr.', team: 'Los Angeles Dynamics', stat: '14 PTS (4-18 FG, 2-9 3PT, 4-4 FT), 4 AST, 3 STL' },
+    ],
+  },
+  {
     id: 's4-podcast-updates-scores-stats-standings',
     title: 'S4 Updates Podcast: Scores, Stats & Standings Breakdown Through December 13',
     subtitle:
@@ -141,7 +241,7 @@ export const CCH_NEWS_ARTICLES: CCHNewsArticle[] = [
     date: 'Season 4 Podcast • Dec 15',
     season: 4,
     category: 'feature',
-    featured: true,
+    featured: false,
     author: 'Cali Championship Hoops Podcast Desk',
     readTime: 'Watch Episode',
     youtubeUrl: 'https://www.youtube.com/watch?v=x16ZvqdoVbA',

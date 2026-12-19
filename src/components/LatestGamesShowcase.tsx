@@ -48,6 +48,8 @@ import pognottiVsFresnoImg from '../assets/images/PognottiVSfresno.webp';
 import hintonVsJmjS4Img from '../assets/images/Hinton_vs_JMJs4.webp';
 import rjRush1Img from '../assets/images/RJRush1.webp';
 import cDaughertyVsSdImg from '../assets/images/CDaugherty_vs_SD.webp';
+import mcMillianLbVsLaImg from '../assets/images/McMillian_LB_vs_LA_s4.webp';
+import burksSfVsFreImg from '../assets/images/Burks_SF_vs_FRE_s4.webp';
 
 interface LatestGamesShowcaseProps {
   onNavigateToNews: (articleId: string) => void;
@@ -95,6 +97,114 @@ interface GameHighlight {
 }
 
 const HIGHLIGHT_GAMES: GameHighlight[] = [
+  {
+    id: 'game-52',
+    articleId: 's4-g52-knights-snap-skid-mad-dogs',
+    date: 'Dec 17 • Season 4',
+    headline: 'Knights Snap 9-Game Skid, Beat Mad Dogs 65-54 for First Win',
+    subheadline: 'Ed Burks (21 PTS, 5 3PM, 0 TO) & 38-26 2nd-half surge (22-6 paint) lift SF to 1-9 while Fresno drops 7th straight (4-8)',
+    narrative:
+      'Deadlocked in a gritty 28-27 halftime battle, San Francisco seized command after the break with a 38-26 second half—dominating the paint 22-6 and throwing down 5 second-half dunks to zero—while committing just 4 turnovers all game. Ed Burks sparked SF with 21 points (5 3PM, 3 AST, 2 STL, 0 TO), Marty Dunn added 13 points (5-8 FG), and Lex McDaniels dished 6 assists despite Lloyd Boomer’s game-high 25 points for Fresno.',
+    winner: {
+      id: 'san-francisco-knights',
+      name: 'San Francisco Knights',
+      score: 65,
+      record: '1-9 (12th)',
+      isHome: false,
+    },
+    loser: {
+      id: 'fresno-mad-dogs',
+      name: 'Fresno Mad Dogs',
+      score: 54,
+      record: '4-8 (10th)',
+      isHome: true,
+    },
+    quarters: [
+      { period: 'Q1', team1: 16, team2: 16 },
+      { period: 'Q2', team1: 11, team2: 12 },
+      { period: 'Q3', team1: 19, team2: 12 },
+      { period: 'Q4', team1: 19, team2: 14 },
+    ],
+    starPlayer: {
+      name: 'Ed Burks',
+      number: '#23',
+      team: 'San Francisco Knights',
+      position: 'SG • 79 OVR',
+      statline: '21 PTS (8-19 FG, 5 3PM) • 3 AST • 2 STL • 0 TO | Dunn: 13 PTS',
+      highlightPill: 'FIRST S4 WIN • SNAPS 9-GAME SKID',
+      image: burksSfVsFreImg,
+    },
+    keyStats: [
+      { label: '2nd Half Surge', value: '38 - 26 SF', desc: '19-12 Q3 & 19-14 Q4 powered by 22-6 paint edge' },
+      { label: 'Ball Security', value: '4 TO vs 8 TO', desc: 'SF turned clean possessions into 11-7 pts off TO' },
+      { label: 'Glass & Rim Finish', value: '38-32 / 5-0', desc: 'Knights won boards +6 and 2nd-half dunks 5-0' },
+    ],
+    secondaryPerformers: [
+      { name: 'Marty Dunn', team: 'SF', stat: '13 PTS (5-8 FG), 5 REB, 1 AST, 0 TO' },
+      { name: 'Lex McDaniels', team: 'SF', stat: '10 PTS (2-4 3PT), 6 AST, 5 REB, 1 STL' },
+      { name: 'Erik Higgins', team: 'SF', stat: '4 PTS (2-2 FG), 7 REB, 1 STL, 1 BLK' },
+      { name: 'Lloyd Boomer', team: 'FRE', stat: '25 PTS (9-21 FG, 3-5 3PT), 3 BLK, 2 AST' },
+      { name: 'Louis Lucas', team: 'FRE', stat: '6 PTS (3-4 FG), 11 REB, 1 BLK' },
+    ],
+    badgeColor: 'from-amber-500/30 to-yellow-500/20 border-amber-400/40 text-amber-200',
+    tagIcon: 'sparkles',
+    tagText: 'DEC 17 • DOUBLE HEADER • FIRST S4 WIN',
+    youtubeUrl: 'https://www.youtube.com/watch?v=NgHN7SXTBLE',
+  },
+  {
+    id: 'game-51',
+    articleId: 's4-g51-vipers-upset-dynamics-first-win',
+    date: 'Dec 14 • Season 4',
+    headline: 'Vipers Burn Nets (69% 3PT) to Upset Dynamics 79-70 for First Win',
+    subheadline: 'Grok Wilkens (21 PTS, 3-5 3PT) & 28-13 Q2 blitz carry Long Beach (1-6) past Los Angeles (7-4) to snap 6-game skid',
+    narrative:
+      'Long Beach shook off back-to-back one-point heartbreakers with an electric shooting display in Los Angeles, knocking down 11-of-16 three-pointers (69%) and exploding for a 28-13 second quarter. Grok Wilkens led with 21 points and 6 rebounds, Maxwell Mayo added 14 points and 4 assists, and J.C. McMillian stuffed the sheet (10 PTS, 3-3 3PT, 8 REB, 4 STL, 3 BLK) while LA’s Jack McMichael Jr. was held to 4-of-18 shooting.',
+    winner: {
+      id: 'long-beach-vipers',
+      name: 'Long Beach Vipers',
+      score: 79,
+      record: '1-6 (11th)',
+      isHome: false,
+    },
+    loser: {
+      id: 'los-angeles-dynamics',
+      name: 'Los Angeles Dynamics',
+      score: 70,
+      record: '7-4 (4th)',
+      isHome: true,
+    },
+    quarters: [
+      { period: 'Q1', team1: 18, team2: 21 },
+      { period: 'Q2', team1: 28, team2: 13 },
+      { period: 'Q3', team1: 16, team2: 20 },
+      { period: 'Q4', team1: 17, team2: 16 },
+    ],
+    starPlayer: {
+      name: 'J.C. McMillian',
+      number: '#30',
+      team: 'Long Beach Vipers',
+      position: 'PF • 86 OVR',
+      statline: '10 PTS (3-3 3PT) • 8 REB • 4 STL • 3 BLK | POTG: Wilkens 21 PTS',
+      highlightPill: 'ROAD UPSET • 11-16 3PT (69%)',
+      image: mcMillianLbVsLaImg,
+    },
+    keyStats: [
+      { label: 'Q2 Blitz', value: '28 - 13 LB', desc: 'LB went 9-14 FG & 5-6 3PT in decisive 2nd quarter' },
+      { label: '3-Point Shooting', value: '11/16 (69%)', desc: 'Vipers torched LA from deep (6/15, 40%)' },
+      { label: 'Glass & 2nd Chance', value: '35-28 / 10-5', desc: 'Long Beach doubled LA in second-chance points' },
+    ],
+    secondaryPerformers: [
+      { name: 'Grok Wilkens (POTG)', team: 'LB', stat: '21 PTS (8-14 FG, 3-5 3PT, 2-2 FT), 6 REB, 2 AST' },
+      { name: 'Maxwell Mayo', team: 'LB', stat: '14 PTS (5-8 FG, 4-5 FT), 4 AST, 2 REB' },
+      { name: 'Rickey Dunleavy', team: 'LB', stat: '11 PTS (4-8 FG), 4 REB, 2 BLK, 1 STL' },
+      { name: 'R.J. Rush', team: 'LA', stat: '17 PTS (6-6 FT), 4 AST, 3 STL, 0 TO' },
+      { name: 'Mo Alexander', team: 'LA', stat: '15 PTS (6-8 FG), 9 REB, 3 STL, 2 BLK' },
+    ],
+    badgeColor: 'from-emerald-600/30 to-teal-500/20 border-emerald-500/40 text-emerald-300',
+    tagIcon: 'zap',
+    tagText: 'DEC 14 • DOUBLE HEADER • ROAD UPSET',
+    youtubeUrl: 'https://www.youtube.com/watch?v=NgHN7SXTBLE',
+  },
   {
     id: 'game-50',
     articleId: 's4-g50-reds-comeback-edge-vipers-marai',
