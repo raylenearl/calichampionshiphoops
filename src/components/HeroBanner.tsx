@@ -134,7 +134,7 @@ export const HeroBanner: React.FC<HeroBannerProps> = ({ onNavigate, selectedSeas
             {/* Bottom Stream Info & Direct Watch Link */}
             <div className="flex items-center justify-between pt-1 text-[11px] text-slate-400 relative z-10 font-sans">
               <span className="truncate max-w-[190px] sm:max-w-[240px] text-slate-300 font-medium">
-                Official CCH 2K Broadcasts & Archives
+                Official CCH Broadcasts & Archives
               </span>
               <a
                 href="https://www.twitch.tv/cchoops2k"

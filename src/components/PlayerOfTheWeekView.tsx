@@ -539,7 +539,7 @@ export const PlayerOfTheWeekView: React.FC<PlayerOfTheWeekViewProps> = ({
         </div>
       )}
 
-      {/* Season 4 Player of the Week Master Ledger Table (Matching 2K Association Awards Screen) */}
+      {/* Season 4 Player of the Week Master Ledger Table */}
       <div className="bg-slate-900/90 border border-slate-800 rounded-3xl p-6 sm:p-8 space-y-5 shadow-2xl">
         <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3 border-b border-slate-800 pb-4">
           <div className="space-y-1">

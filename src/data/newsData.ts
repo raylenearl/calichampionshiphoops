@@ -3019,7 +3019,7 @@ export const CCH_NEWS_ARTICLES: CCHNewsArticle[] = [
     contentParagraphs: [
       'CALIFORNIA — The Oakland Renegades have officially taken the top spot in the standings, riding a massive scoring wave to a perfect 4-0 record. Meanwhile, the San Diego Strykers (3-0) and Fresno Mad Dogs (2-0) remain right on their heels, while the California Reds have hit a rough patch, dropping to 2-3.',
       'STANDINGS & CONFERENCE BREAKDOWN:\n1. Oakland Renegades (4-0, -- GB, 67.0 PPG, 50.3 OPP, +16.8 DIFF)\n2. San Diego Strykers (3-0, 0.5 GB, 80.0 PPG, 47.3 OPP, +32.7 DIFF)\n3. Fresno Mad Dogs (2-0, 1.0 GB, 61.5 PPG, 50.5 OPP, +11.0 DIFF)\n4. Los Angeles Dynamics (1-0, 1.5 GB, 77.0 PPG, 55.0 OPP, +22.0 DIFF)\n5. Golden State Enterprise (1-0, 1.5 GB, 65.0 PPG, 58.0 OPP, +7.0 DIFF)\n6. California Reds (2-3, 2.5 GB, 60.2 PPG, 68.2 OPP, -8.0 DIFF)\n7. San Jose Tigersharks (0-1, 2.5 GB, 53.0 PPG, 59.0 OPP, -6.0 DIFF)\n8. San Francisco Knights (0-1, 2.5 GB, 52.0 PPG, 66.0 OPP, -14.0 DIFF)\n9. San Diego Sabrewolves (0-1, 2.5 GB, 55.0 PPG, 77.0 OPP, -22.0 DIFF)\n10. Long Beach Vipers (0-2, 3.0 GB, 48.0 PPG, 60.5 OPP, -12.5 DIFF)\n11. Anaheim Admirals (0-2, 3.0 GB, 46.0 PPG, 78.0 OPP, -32.0 DIFF)\n12. Sacramento Stallions (0-3, 3.5 GB, 47.3 PPG, 60.0 OPP, -12.7 DIFF)',
-      'GAME RECAPS & HIGHLIGHTS:\n• Fresno Mad Dogs 64, Sacramento Stallions 48: Lloyd Boomer dropped a game-high 26 points on 9-for-14 shooting as Fresno dominated the paint 40-20 and forced 16 turnovers to keep Fresno undefeated at 2-0. Adrian Pognotti scored 16 points and Gemini Jackson blocked 6 shots for Sacramento (0-3).\n• Oakland Renegades 66, San Francisco Knights 52: Oakland deployed a 23-point second-quarter blitz to overpower San Francisco. Jamar Dean scored 22 points (5 AST) and newly signed rookie Jaycee Moon provided 13 points off the bench.\n• Oakland Renegades 74, California Reds 50: Jamar Dean put on a masterclass with 36 points on 13-of-18 shooting, while Joshua Bowen notched 20 points, 14 rebounds, and 5 assists.\n• Golden State Enterprise 65, California Reds 58: Enterprise opened their season with a statement win behind #1 overall pick Carlton Daugherty (20 PTS) and center Cameron Barkley.',
+      'GAME RECAPS & HIGHLIGHTS:\n• Fresno Mad Dogs 64, Sacramento Stallions 48: Lloyd Boomer dropped a game-high 26 points on 9-for-14 shooting as Fresno dominated the paint 40-20 and forced 16 turnovers to keep Fresno undefeated at 2-0. Adrian Pognotti scored 16 points (2 BLK) and Gemini Jackson dished 7 assists (1 BLK) for Sacramento (0-3).\n• Oakland Renegades 66, San Francisco Knights 52: Oakland deployed a 23-point second-quarter blitz to overpower San Francisco. Jamar Dean scored 22 points (5 AST) and newly signed rookie Jaycee Moon provided 13 points off the bench.\n• Oakland Renegades 74, California Reds 50: Jamar Dean put on a masterclass with 36 points on 13-of-18 shooting, while Joshua Bowen notched 20 points, 14 rebounds, and 5 assists.\n• Golden State Enterprise 65, California Reds 58: Enterprise opened their season with a statement win behind #1 overall pick Carlton Daugherty (20 PTS) and center Cameron Barkley.',
       'LEAGUE-WIDE TRANSACTIONS & SIGNINGS:\nFranchises across Cali Championship Hoops completed key depth moves this week:\n• Anaheim Admirals signed SF/SG Archie Hubbard (Louisiana-Monroe), SG/SF Theodore Dantley (Oklahoma State), and PF/SF Randy Christie (Vanderbilt).\n• Oakland Renegades signed PG/SG Rudy Theus (Bradley), SF Andrew Woods (UC Riverside), and PG Jaycee Moon (Kent State).\n• California Reds signed PG Ernest Cannady (Michigan State).\n• Long Beach Vipers signed PG Brevin McCloud (Virginia Tech), SG Felipe Lopez (Puerto Rico), and PG Sarunas Simunic (Lithuania).\n• Golden State Enterprise signed SG/SF Leslie Carlson (Connors State College) and PG/SG Alan Haywood (Duke).\n• San Diego Sabrewolves signed SF/PF Randolph May (Temple).'
     ],
     quotes: [
@@ -3046,7 +3046,7 @@ export const CCH_NEWS_ARTICLES: CCHNewsArticle[] = [
       { player: 'Joshua Bowen', team: 'Oakland Renegades', stat: '20 PTS, 14 REB, 5 AST vs California Reds' },
       { player: 'Carlton Daugherty', team: 'Golden State Enterprise', stat: '20 PTS in Debut • 65-58 Win Over California' },
       { player: 'Adrian Pognotti', team: 'Sacramento Stallions', stat: '16 PTS, 5 REB, 2 BLK vs Fresno Mad Dogs' },
-      { player: 'Gemini Jackson', team: 'Sacramento Stallions', stat: '11 PTS, 6 BLK, 4 AST vs Fresno Mad Dogs' },
+      { player: 'Gemini Jackson', team: 'Sacramento Stallions', stat: '5 PTS, 7 AST, 1 BLK (1-10 FG, 2-2 FT) vs Fresno Mad Dogs' },
       { player: 'Oakland Renegades', team: 'Team Record', stat: '4-0 Overall • #1 in CCH Standings' }
     ]
   },
@@ -3254,16 +3254,19 @@ export const CCH_NEWS_ARTICLES: CCHNewsArticle[] = [
       score2: 64,
     },
     quarterScores: [
-      { period: 'Q1', team1: 12, team2: 16 },
-      { period: 'Q2', team1: 10, team2: 18 },
-      { period: 'Q3', team1: 14, team2: 15 },
-      { period: 'Q4', team1: 12, team2: 15 },
+      { period: 'Q1', team1: 15, team2: 15 },
+      { period: 'Q2', team1: 8, team2: 12 },
+      { period: 'Q3', team1: 17, team2: 20 },
+      { period: 'Q4', team1: 8, team2: 17 },
     ],
     headlineQuote: 'Lloyd Boomer was unstoppable for the Mad Dogs, dropping a game-high 26 points on 9-for-14 shooting to keep Fresno undefeated.',
     contentParagraphs: [
-      'Fresno, CA – Lloyd Boomer was unstoppable for the Mad Dogs, dropping a game-high 26 points on 9-for-14 shooting to keep Fresno undefeated at 2-0 with a dominant 64-48 win over the Sacramento Stallions.',
-      'The Mad Dogs dominated the paint, outscoring the Stallions 40-20 inside and forcing 16 turnovers with relentless pressure. Carson Graham provided strong interior muscle with 14 points and 8 rebounds, while Geraldo Jones chipped in 10 points and 7 boards.',
-      'STALLIONS SLUMP CONTINUES:\nFor the struggling defending champion Stallions (0-3), Adrian Pognotti led the way with 16 points, 5 rebounds, and 2 blocks, while Gemini Jackson added a monstrous 6 blocks to go with 11 points and 4 assists. Frank Hackett contributed 10 points and 6 rebounds, but Sacramento was unable to find consistent perimeter offense, dropping their third straight road game.'
+      'Fresno, CA – Lloyd Boomer was unstoppable for the Mad Dogs, dropping a game-high 26 points on 9-for-14 shooting (1-2 3PT, 7-8 FT) to keep Fresno undefeated at 2-0 with a dominant 64-48 win over the Sacramento Stallions.',
+      'After a 15-15 opening quarter, Fresno pulled away behind a 17-8 fourth quarter, dominating the paint 40-20, fast-break points 16-9, and forcing 16 turnovers (14 steals). Geraldo Jones delivered 14 points (7-9 FG), 6 rebounds, and 4 steals, Donnell Wingate added 8 points, 4 assists, and 3 steals, and Carson Graham filled the stat sheet with 9 rebounds, 6 assists, 3 steals, and a block.',
+      'STALLIONS SLUMP CONTINUES:\nFor the struggling defending champion Stallions (0-3), Adrian Pognotti led the way with 16 points (6-9 FG, 1-2 3PT, 3-4 FT), 5 rebounds, and 2 blocks, while George Madsen added 10 points and 3 rebounds. Frank Hackett chipped in 6 points, 4 rebounds, and 4 steals, and Gemini Jackson dished a game-high 7 assists with 5 points and 1 block (1-10 FG, 6 TO), but Sacramento shot just 43% from the floor (18-42 FG) and 24% from deep (4-17 3PT) while losing the glass 31-18.',
+      'TEAM COMPARISON (SAC vs FRE):\n• Field Goals: SAC 18/42 (43%) | FRE 27/48 (56%)\n• 3-Pointers: SAC 4/17 (24%) | FRE 3/13 (23%)\n• Free Throws: SAC 8/11 (73%) | FRE 7/8 (88%)\n• Paint / Fast Break / 2nd Chance / Bench: SAC 20/9/0/8 | FRE 40/16/2/9\n• Rebounds: SAC 18 (0 OR, 18 DR) | FRE 31 (4 OR, 27 DR)\n• Assists / Steals / Blocks / Turnovers / Fouls: SAC 14/9/4/16/4 | FRE 18/14/3/13/7\n• Biggest Lead: SAC 6 | FRE 16  •  Time of Possession: SAC 17:05 | FRE 14:53',
+      'FRESNO MAD DOGS BOX SCORE:\n• Lloyd Boomer: 26 MIN, 26 PTS, 1 REB, 3 TO (9-14 FG, 1-2 3PT, 7-8 FT, 1 FLS)\n• Geraldo Jones: 24 MIN, 14 PTS, 6 REB, 4 STL, 1 TO (7-9 FG, 0-1 3PT)\n• Donnell Wingate: 25 MIN, 8 PTS, 2 REB, 4 AST, 3 STL, 1 BLK, 2 TO (4-8 FG, 0-3 3PT, 1 FLS)\n• J. Drew: 25 MIN, 4 PTS, 5 REB, 2 AST, 1 STL, 4 TO (2-5 FG, 0-1 3PT, 3 FLS)\n• Carson Graham: 25 MIN, 3 PTS, 9 REB, 6 AST, 3 STL, 1 BLK (1-4 FG, 1-3 3PT)\n• Charlie Simms: 8 MIN, 3 PTS, 1 AST (1-1 FG, 1-1 3PT, 1 FLS)\n• Kaya Izzet: 10 MIN, 2 PTS, 2 REB, 1 AST, 1 BLK (1-2 FG, 0-1 3PT, 1 FLS)\n• Chuck Sloan: 8 MIN, 2 PTS, 2 REB, 4 AST, 1 STL, 2 TO (1-2 FG)\n• Louis Lucas: 5 MIN, 2 PTS, 1 REB (1 OR), 1 STL, 1 TO (1-2 FG)\n• D. Paxson: 4 MIN, 0 PTS, 1 STL (0-1 FG, 0-1 3PT)',
+      'SACRAMENTO STALLIONS BOX SCORE:\n• Adrian Pognotti: 27 MIN, 16 PTS, 5 REB, 2 BLK (6-9 FG, 1-2 3PT, 3-4 FT, 1 FLS)\n• George Madsen: 25 MIN, 10 PTS, 3 REB, 1 STL, 1 TO (4-8 FG, 1-2 3PT, 1-2 FT)\n• Frank Hackett: 22 MIN, 6 PTS, 4 REB, 2 AST, 4 STL, 2 TO (3-7 FG, 1 FLS)\n• Gemini Jackson: 24 MIN, 5 PTS, 7 AST, 1 BLK, 6 TO (1-10 FG, 1-9 3PT, 2-2 FT, 2 FLS)\n• I. N\'dour: 26 MIN, 3 PTS, 3 REB, 1 AST, 1 STL, 1 BLK, 2 TO (1-1 FG, 1-1 FT)\n• Isaac Levingston: 10 MIN, 3 PTS, 1 REB, 1 STL, 1 TO (1-2 FG, 1-2 FT)\n• Randall Dunleavy Sr.: 8 MIN, 3 PTS, 1 AST, 1 STL (1-1 FG, 1-1 3PT)\n• Leo Bass: 5 MIN, 2 PTS, 1 REB (1-3 FG, 0-2 3PT)\n• Zac Dawson: 6 MIN, 0 PTS, 1 REB, 1 AST, 1 STL, 3 TO (0-1 FG, 0-1 3PT)\n• Jack Grady: 5 MIN, 0 PTS, 1 AST  •  Walter Yorke: 1 MIN, 0 PTS  •  B. Cole: 1 MIN, 0 PTS, 1 AST'
     ],
     quotes: [
       {
@@ -3283,14 +3286,16 @@ export const CCH_NEWS_ARTICLES: CCHNewsArticle[] = [
       }
     ],
     playerStats: [
-      { player: 'Lloyd Boomer', team: 'Fresno Mad Dogs', stat: '26 PTS, 5 REB, 3 AST (9-14 FG, 2-4 3PT, 6-7 FT)' },
-      { player: 'Carson Graham', team: 'Fresno Mad Dogs', stat: '14 PTS, 8 REB, 2 BLK (6-10 FG)' },
-      { player: 'Geraldo Jones', team: 'Fresno Mad Dogs', stat: '10 PTS, 7 REB (4-7 FG)' },
-      { player: 'Adrian Pognotti', team: 'Sacramento Stallions', stat: '16 PTS, 5 REB, 2 BLK (7-13 FG)' },
-      { player: 'Gemini Jackson', team: 'Sacramento Stallions', stat: '11 PTS, 6 BLK, 4 AST, 2 STL (5-10 FG)' },
-      { player: 'Frank Hackett', team: 'Sacramento Stallions', stat: '10 PTS, 6 REB (4-11 FG)' },
+      { player: 'Lloyd Boomer', team: 'Fresno Mad Dogs', stat: '26 PTS, 1 REB, 3 TO (9-14 FG, 1-2 3PT, 7-8 FT, 26 MIN)' },
+      { player: 'Geraldo Jones', team: 'Fresno Mad Dogs', stat: '14 PTS, 6 REB, 4 STL (7-9 FG, 0-1 3PT, 24 MIN)' },
+      { player: 'Donnell Wingate', team: 'Fresno Mad Dogs', stat: '8 PTS, 2 REB, 4 AST, 3 STL, 1 BLK (4-8 FG, 0-3 3PT, 25 MIN)' },
+      { player: 'Carson Graham', team: 'Fresno Mad Dogs', stat: '3 PTS, 9 REB, 6 AST, 3 STL, 1 BLK (1-4 FG, 1-3 3PT, 25 MIN)' },
+      { player: 'Adrian Pognotti', team: 'Sacramento Stallions', stat: '16 PTS, 5 REB, 2 BLK (6-9 FG, 1-2 3PT, 3-4 FT, 27 MIN)' },
+      { player: 'George Madsen', team: 'Sacramento Stallions', stat: '10 PTS, 3 REB, 1 STL (4-8 FG, 1-2 3PT, 1-2 FT, 25 MIN)' },
+      { player: 'Frank Hackett', team: 'Sacramento Stallions', stat: '6 PTS, 4 REB, 2 AST, 4 STL (3-7 FG, 22 MIN)' },
+      { player: 'Gemini Jackson', team: 'Sacramento Stallions', stat: '5 PTS, 7 AST, 1 BLK, 6 TO (1-10 FG, 1-9 3PT, 2-2 FT, 24 MIN)' },
       { player: 'Paint Scoring Battle', team: 'Team Stats', stat: 'Fresno 40 PTS in Paint • Sacramento 20 PTS in Paint' },
-      { player: 'Turnovers Forced', team: 'Team Defense', stat: 'Fresno Forced 16 Turnovers • +7 Turnover Margin' }
+      { player: 'Turnovers & Steals', team: 'Team Defense', stat: 'FRE 14 STL / 13 TO • SAC 9 STL / 16 TO (+3 Margin)' }
     ]
   },
   {

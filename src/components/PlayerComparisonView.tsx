@@ -840,7 +840,7 @@ export const PlayerComparisonView: React.FC<PlayerComparisonViewProps> = ({
           <div className="bg-slate-900 border border-slate-800 rounded-2xl p-6 shadow-xl space-y-5">
             <div className="flex items-center justify-between pb-3 border-b border-slate-800">
               <div className="text-sm font-bold text-amber-400">{player1.name}</div>
-              <div className="text-xs font-bold text-slate-400 uppercase tracking-wider">Skill Rating (2K Scale)</div>
+              <div className="text-xs font-bold text-slate-400 uppercase tracking-wider">Skill Rating (0–99 Scale)</div>
               <div className="text-sm font-bold text-cyan-400">{player2.name}</div>
             </div>
 

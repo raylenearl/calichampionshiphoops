@@ -486,7 +486,7 @@ export default function App() {
               <CCHLeagueLogo size={36} />
               <div>
                 <span className="font-extrabold text-slate-200">CALI CHAMPIONSHIP HOOPS</span>
-                <p className="text-[10px] text-slate-500">Official NBA 2K Custom League Encyclopedia & Record Book</p>
+                <p className="text-[10px] text-slate-500">Official League Encyclopedia & Record Book</p>
               </div>
             </div>
 
