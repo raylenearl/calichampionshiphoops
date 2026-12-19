@@ -47,15 +47,14 @@ export const Header: React.FC<HeaderProps> = ({
     id: string;
     label: string;
     icon: React.ComponentType<{ size?: number; className?: string }>;
-    highlight?: boolean;
   }
 
   const navItems: NavItem[] = [
     { id: 'hub', label: 'League Hub', icon: Trophy },
-    { id: 'rosters', label: 'S4 Rosters', icon: Users, highlight: true },
-    { id: 'statleaders', label: 'Stat Leaders', icon: BarChart2, highlight: true },
+    { id: 'rosters', label: 'S4 Rosters', icon: Users },
+    { id: 'statleaders', label: 'Stat Leaders', icon: BarChart2 },
     { id: 'news', label: 'News & Archives', icon: Newspaper },
-    { id: 'draft', label: 'S4 Draft', icon: Sparkles, highlight: true },
+    { id: 'draft', label: 'S4 Draft', icon: Sparkles },
     { id: 'standings', label: 'Standings', icon: Activity },
     { id: 'playoffs', label: 'Playoffs', icon: Trophy },
     { id: 'schedule', label: 'Schedule', icon: Calendar },
@@ -133,10 +132,10 @@ export const Header: React.FC<HeaderProps> = ({
               </button>
               <button
                 onClick={() => setSelectedSeason(4)}
-                className={`px-2 py-1 rounded-lg transition-all cursor-pointer font-bold ${
+                className={`px-2 py-1 rounded-lg transition-all cursor-pointer ${
                   selectedSeason === 4
                     ? 'bg-amber-500 text-slate-950 font-black shadow-sm'
-                    : 'text-amber-400 hover:text-white'
+                    : 'text-slate-400 hover:text-white'
                 }`}
               >
                 S4
@@ -254,12 +253,10 @@ export const Header: React.FC<HeaderProps> = ({
                   className={`flex items-center gap-1.5 px-3 sm:px-3.5 xl:px-4 py-1.5 rounded-xl text-[11px] xl:text-xs font-bold transition-all cursor-pointer whitespace-nowrap no-underline ${
                     isActive
                       ? 'bg-amber-500 text-slate-950 shadow-md font-black ring-1 ring-amber-400'
-                      : item.highlight
-                      ? 'bg-amber-950/40 text-amber-400 border border-amber-800/60 hover:bg-amber-900/50'
                       : 'bg-slate-900/60 text-slate-300 border border-slate-800/60 hover:text-white hover:bg-slate-800/80 hover:border-slate-700'
                   }`}
                 >
-                  <Icon size={14} className={isActive ? 'text-slate-950' : item.highlight ? 'text-amber-400' : 'text-slate-400'} />
+                  <Icon size={14} className={isActive ? 'text-slate-950' : 'text-slate-400'} />
                   <span>{item.label}</span>
                 </a>
               );
@@ -301,7 +298,7 @@ export const Header: React.FC<HeaderProps> = ({
                 <button
                   onClick={() => { setSelectedSeason(4); setMobileMenuOpen(false); }}
                   className={`px-3 py-1.5 rounded-xl font-black text-xs transition-all ${
-                    selectedSeason === 4 ? 'bg-amber-500 text-slate-950 shadow-md' : 'bg-slate-950 text-amber-400 border border-slate-800'
+                    selectedSeason === 4 ? 'bg-amber-500 text-slate-950 shadow-md' : 'bg-slate-950 text-slate-400 border border-slate-800'
                   }`}
                 >
                   Season 4
@@ -326,12 +323,10 @@ export const Header: React.FC<HeaderProps> = ({
                     className={`flex items-center gap-2 px-3.5 py-2.5 rounded-xl text-xs font-bold transition-all cursor-pointer no-underline ${
                       isActive
                         ? 'bg-amber-500 text-slate-950 font-black shadow-md'
-                        : item.highlight
-                        ? 'bg-amber-950/50 text-amber-300 border border-amber-800/60'
                         : 'bg-slate-900/80 text-slate-200 border border-slate-800/60 hover:border-slate-700'
                     }`}
                   >
-                    <Icon size={15} className={isActive ? 'text-slate-950' : 'text-amber-400'} />
+                    <Icon size={15} className={isActive ? 'text-slate-950' : 'text-slate-400'} />
                     <span className="truncate">{item.label}</span>
                   </a>
                 );
