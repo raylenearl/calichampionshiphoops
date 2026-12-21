@@ -311,6 +311,34 @@ export const TRANSACTIONS_DATA: Transaction[] = [
   },
   // --- SEASON 4 TRANSACTIONS & SIGNINGS (Latest on top) ---
   {
+    id: 's4-trade-mad-dogs-admirals',
+    season: 4,
+    date: '12/21/2029',
+    type: 'trade',
+    title: 'Mad Dogs & Admirals Complete Four-Player Swap (Clay May ↔ Donnell Wingate)',
+    teams: [
+      { id: 'fresno-mad-dogs', name: 'Fresno Mad Dogs' },
+      { id: 'anaheim-admirals', name: 'Anaheim Admirals' },
+    ],
+    description: 'The Fresno Mad Dogs traded shooting guard Donnell Wingate (73 OVR, 1 yr/$3.00M) and small forward Dean Paxson to the Anaheim Admirals in exchange for power forward Clay May (74 OVR, 1 yr/$1.45M) and shooting guard Steven Henderson Sr.',
+    impact: 'Fresno shakes up its rotation amid a 7-game slide to add frontcourt help, while Anaheim adds young wing depth behind Kirk Tinsley and Stephan Sirven.',
+    highlight: true,
+  },
+  {
+    id: 's4-trade-sabrewolves-enterprise',
+    season: 4,
+    date: '12/21/2029',
+    type: 'trade',
+    title: 'BLOCKBUSTER: Sabrewolves Acquire Cameron Barkley (88 OVR) for Tingus Atgusanas',
+    teams: [
+      { id: 'san-diego-sabrewolves', name: 'San Diego Sabrewolves' },
+      { id: 'golden-state-enterprise', name: 'Golden State Enterprise' },
+    ],
+    description: 'The San Diego Sabrewolves traded power forward Tingus Atgusanas (81 OVR, 1 yr/$37.00M expiring) and center Marc Cannady to Golden State Enterprise in exchange for former DPOY center Cameron Barkley (88 OVR, 4 yrs/$171.87M) and power forward Ralph Gilyard.',
+    impact: 'Pairs Barkley with 93 OVR Andre Creek and 93 OVR Kirk Barnes in San Diego while saving Golden State $2.97M in net salary and opening long-term cap flexibility.',
+    highlight: true,
+  },
+  {
     id: 's4-resigning-vipers-simunic',
     season: 4,
     date: '12/03/2029',

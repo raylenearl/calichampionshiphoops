@@ -104,8 +104,8 @@ export const TEAMS: Team[] = [
     secondaryColor: '#f59e0b', // Gold
     accentColor: '#60a5fa',
     iconName: 'Activity',
-    description: 'Franchise revitalized with the #1 overall pick Carlton Daugherty (85 OVR), veteran center Cameron Barkley (88 OVR), and sharp-shooting forward Chad Bryant (83 OVR).',
-    keyPlayers: ['Cameron Barkley (C, 88 OVR • 4th Season)', 'Carlton Daugherty (SF, 85 OVR • Rookie)', 'Chad Bryant (SF/SG, 83 OVR • 2nd Season)', 'Tommy Clayton (SF, 82 OVR • Free Agent)', 'Jud Thompson (PG/SG, 78 OVR • Rookie)'],
+    description: 'Franchise revitalized with #1 overall pick Carlton Daugherty (85 OVR), stretch forward Tingus Atgusanas (81 OVR, acquired from San Diego), and sharp-shooting wing Chad Bryant (83 OVR).',
+    keyPlayers: ['Carlton Daugherty (SF, 85 OVR • Rookie)', 'Chad Bryant (SF/SG, 83 OVR • 2nd Season)', 'Tommy Clayton (SF, 82 OVR • Free Agent)', 'Tingus Atgusanas (PF, 81 OVR • Rookie)', 'Jud Thompson (PG/SG, 78 OVR • Rookie)'],
     coach: 'Wyatt Zimmerman (1st Season)',
     titles: ['Season 1 Finals Runner-Up', 'Drafted #1 Overall Pick Carlton Daugherty'],
     s1Record: '11-11 (6th)',
@@ -183,8 +183,8 @@ export const TEAMS: Team[] = [
     secondaryColor: '#8c8c8c', // Sky Gray
     accentColor: '#000000',
     iconName: 'Swords',
-    description: 'A ferocious powerhouse featuring 56-point scoring king Kirk Barnes (93), 7\'4" rim protector Andre Creek (92), DPOY Wes Taylor (85), and rookie Tingus Atgusanas (80) alongside returning forward Garrison Iverson (78) under Coach Jacob Underwood.',
-    keyPlayers: ['Kirk Barnes (PG/SG, 93 OVR • 4th Season)', 'Andre Creek (C, 92 OVR • 4th Season)', 'Wes Taylor (SG/SF, 85 OVR • 3rd Season)', 'Tingus Atgusanas (PF, 80 OVR • Rookie)', 'Kurt Hood (PF, 79 OVR • Free Agent)'],
+    description: 'A ferocious powerhouse featuring 56-point scoring king Kirk Barnes (93), 7\'4" rim protector Andre Creek (93), newly acquired DPOY center Cameron Barkley (88), and wing defender Wes Taylor (85) under Coach Jacob Underwood.',
+    keyPlayers: ['Kirk Barnes (PG/SG, 93 OVR • 4th Season)', 'Andre Creek (C, 93 OVR • 4th Season)', 'Cameron Barkley (C, 88 OVR • 4th Season)', 'Wes Taylor (SG/SF, 85 OVR • 3rd Season)', 'Kurt Hood (PF, 79 OVR • Free Agent)'],
     coach: 'Jacob Underwood (1st Season)',
     titles: ['Season 3 DPOY (Wes Taylor)', 'All-Time Single Game Scoring Record (56 pts)'],
     s1Record: '12-10 (5th)',

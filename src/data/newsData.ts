@@ -136,6 +136,64 @@ export interface CCHNewsArticle {
 
 export const CCH_NEWS_ARTICLES: CCHNewsArticle[] = [
   {
+    id: 's4-blockbuster-trades-barkley-atgusanas-wingate-may',
+    title: 'BLOCKBUSTER TRADE WIRE: Sabrewolves Land Cameron Barkley (88 OVR) from Enterprise; Mad Dogs & Admirals Swap Wings',
+    subtitle:
+      'San Diego forms a towering Twin Towers frontcourt alongside 93 OVR Andre Creek by sending Tingus Atgusanas and Marc Cannady to Golden State, while Fresno and Anaheim execute a four-player perimeter-for-frontcourt deal.',
+    date: 'Season 4 Trade Wire • Dec 21',
+    season: 4,
+    category: 'feature',
+    featured: true,
+    author: 'CCH League Office & Trade Desk',
+    readTime: '4 min read',
+    imageUrl: '/assets/aistudio/8c751ac2-5f2b-4b77-88e9-f107be880704_37709494.webp',
+    imageCaption:
+      'BLOCKBUSTER DEAL: San Diego Sabrewolves acquire All-Star center Cameron Barkley (#43, 88 OVR, 4 YRS/$171.87M) and PF Ralph Gilyard from Golden State Enterprise for PF Tingus Atgusanas (#11, 81 OVR, 1 YR/$37.00M) and C Marc Cannady.',
+    secondaryImage: '/assets/aistudio/d04aabd4-1d4a-4564-a2c0-e7482b2d52a0_02e8135f.webp',
+    secondaryImageCaption:
+      'MAD DOGS – ADMIRALS SWAP: Fresno acquires PF Clay May (#17, 74 OVR, 1 YR/$1.45M) and SG Steven Henderson Sr. from Anaheim in exchange for SG Donnell Wingate (#21, 73 OVR, 1 YR/$3.00M) and SF Dean Paxson.',
+    galleryImages: [
+      {
+        url: '/assets/aistudio/8c751ac2-5f2b-4b77-88e9-f107be880704_37709494.webp',
+        caption: 'San Diego Sabrewolves receive C Cameron Barkley (88 OVR) & PF Ralph Gilyard; Golden State Enterprise receive PF Tingus Atgusanas (81 OVR) & C Marc Cannady.',
+        tag: 'BLOCKBUSTER',
+      },
+      {
+        url: '/assets/aistudio/d04aabd4-1d4a-4564-a2c0-e7482b2d52a0_02e8135f.webp',
+        caption: 'Fresno Mad Dogs receive PF Clay May (74 OVR) & SG Steven Henderson Sr.; Anaheim Admirals receive SG Donnell Wingate (73 OVR) & SF Dean Paxson.',
+        tag: 'TRADE CONFIRMED',
+      },
+      {
+        url: '/assets/aistudio/24ec9407-bb5f-4bbf-9d0d-0d5b1609fae6_2174ac61.webp',
+        caption: 'Official CCH Season 4 League Transaction Wire confirming both completed trades.',
+        tag: 'TRANSACTION WIRE',
+      },
+    ],
+    teams: {
+      team1: 'San Diego Sabrewolves',
+      team1Id: 'san-diego-sabrewolves',
+      team2: 'Golden State Enterprise',
+      team2Id: 'golden-state-enterprise',
+    },
+    headlineQuote:
+      'Two league-shaking trades hit the Season 4 wire: Cameron Barkley returns home to San Diego to pair with Andre Creek and Kirk Barnes, while Fresno shakes up its struggling 4-8 rotation with a four-player swap with Anaheim.',
+    contentParagraphs: [
+      'CALIFORNIA — The Season 4 trade market just exploded. With two completed four-player deals hitting the official league wire, four franchises across Northern and Southern California reshaped their rosters ahead of the midseason push. Previous front-page coverage—including the December 14 and December 17 Double Header recaps (Long Beach @ Los Angeles and San Francisco @ Fresno)—has moved into the News Archives.',
+      'TRADE 1 — SABREWOLVES LAND CAMERON BARKLEY (88 OVR) IN BLOCKBUSTER:\n• San Diego Sabrewolves Receive: C Cameron Barkley (#43, 88 OVR, $39.97M/yr • 4 YRS | $171.87M) and PF Ralph Gilyard.\n• Golden State Enterprise Receive: PF Tingus Atgusanas (#11, 81 OVR, $37.00M/yr • 1 YR | $37.00M) and C Marc Cannady.\n• Financial & Roster Impact: Net salary +$2.97M for San Diego / -$2.97M for Golden State (both clubs remain at 14 players; Hard Cap Room: $618.90M SD / $710.06M GS).\n• Why It Matters: San Diego (4-3, Won 3) reunites former Season 2 DPOY and Slam Dunk Champion Cameron Barkley with a franchise already boasting 93 OVR scoring guard Kirk Barnes and 93 OVR rim protector Andre Creek—instantly giving Coach Jacob Underwood the most imposing frontcourt tandem in CCH. Meanwhile, Golden State (3-4) clears long-term salary beyond this season with Atgusanas on an expiring $37M deal while pairing promising rookie frontcourt youth alongside #1 overall pick Carlton Daugherty.',
+      'TRADE 2 — MAD DOGS & ADMIRALS SWAP FOUR PLAYERS:\n• Fresno Mad Dogs Receive: PF Clay May (#17, 74 OVR, $1.45M/yr • 1 YR | $1.45M) and SG Steven Henderson Sr.\n• Anaheim Admirals Receive: SG Donnell Wingate (#21, 73 OVR, $3.00M/yr • 1 YR | $3.00M) and SF Dean Paxson.\n• Financial & Roster Impact: Both franchises remain at 14 players (Hard Cap Room: $797.36M FRE / $654.39M ANA).\n• Why It Matters: Mired in a seven-game losing streak (4-8), Fresno reshuffles its perimeter and adds inexpensive frontcourt depth with Clay May alongside Lloyd Boomer and Geraldo Jones. Anaheim (3-5) adds young wing scoring and perimeter defense in Donnell Wingate and Dean Paxson to bolster Kirk Tinsley and Stephan Sirven in Southern California.',
+    ],
+    playerStats: [
+      { player: 'Cameron Barkley', team: 'To SD Sabrewolves', stat: 'C • #43 • 88 OVR • 4 YRS / $171.87M ($39.97M/yr) • Ex-S2 DPOY' },
+      { player: 'Ralph Gilyard', team: 'To SD Sabrewolves', stat: 'PF • 75 OVR • Frontcourt Depth • Rookie' },
+      { player: 'Tingus Atgusanas', team: 'To GS Enterprise', stat: 'PF • #11 • 81 OVR • 1 YR / $37.00M (Expiring) • Stretch Big' },
+      { player: 'Marc Cannady', team: 'To GS Enterprise', stat: 'C • 73 OVR • 2-Star Prospect • Colgate' },
+      { player: 'Clay May', team: 'To Fresno Mad Dogs', stat: 'PF • #17 • 74 OVR • 1 YR / $1.45M • Frontcourt Help' },
+      { player: 'Steven Henderson Sr.', team: 'To Fresno Mad Dogs', stat: 'SG • 71 OVR • Backcourt Depth • TCU' },
+      { player: 'Donnell Wingate', team: 'To Anaheim Admirals', stat: 'SG • #21 • 73 OVR • 1 YR / $3.00M • Michigan State' },
+      { player: 'Dean Paxson', team: 'To Anaheim Admirals', stat: 'SF • 75 OVR • Wing Depth • UMass-Lowell' },
+    ],
+  },
+  {
     id: 's4-g52-knights-snap-skid-mad-dogs',
     title: 'Ed Burks Drops 21 (5 Threes) as Knights Storm Past Mad Dogs 65-54 for First Season 4 Win',
     subtitle:
@@ -143,7 +201,7 @@ export const CCH_NEWS_ARTICLES: CCHNewsArticle[] = [
     date: 'Season 4 Regular Season • Dec 17',
     season: 4,
     category: 'recap',
-    featured: true,
+    featured: false,
     author: 'CCH Box Score & Game Recap Desk',
     readTime: '5 min read',
     youtubeUrl: 'https://www.youtube.com/watch?v=NgHN7SXTBLE',
@@ -192,7 +250,7 @@ export const CCH_NEWS_ARTICLES: CCHNewsArticle[] = [
     date: 'Season 4 Regular Season • Dec 14',
     season: 4,
     category: 'recap',
-    featured: true,
+    featured: false,
     author: 'CCH Box Score & Game Recap Desk',
     readTime: '5 min read',
     youtubeUrl: 'https://www.youtube.com/watch?v=NgHN7SXTBLE',

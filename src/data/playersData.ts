@@ -699,8 +699,8 @@ export const PLAYERS: Player[] = [
   {
     id: 'p-cameron-barkley',
     name: 'Cameron Barkley',
-    teamId: 'golden-state-enterprise',
-    teamName: 'Golden State Enterprise',
+    teamId: 'san-diego-sabrewolves',
+    teamName: 'San Diego Sabrewolves',
     position: 'Center (C)',
     jersey: '43',
     height: '6\'10"',
