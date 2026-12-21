@@ -279,7 +279,7 @@ export default function App() {
             {/* Hero Showcase */}
             <HeroBanner onNavigate={(tab) => setActiveTab(tab)} selectedSeason={selectedSeason} />
 
-            {/* Lead Front Page Story (Latest Trade News & Archived Stories) */}
+            {/* Lead Front Page Story (Latest Trade News & Recent Game Recaps) */}
             <FeaturedGameStories
               onNavigateToNews={handleNavigateToNews}
               onSelectTeam={(teamId) => handleSelectTeamRecap(teamId, 4)}

@@ -6,7 +6,6 @@ import {
   Users,
   BookOpen,
   DollarSign,
-  Archive,
   Play,
 } from 'lucide-react';
 import { TeamBadge } from './TeamBadge';
@@ -127,13 +126,7 @@ const LATEST_TRADES: TradeCardData[] = [
   },
 ];
 
-const ARCHIVED_STORIES = [
-  {
-    id: 's4-g52-knights-snap-skid-mad-dogs',
-    date: 'Dec 17',
-    label: 'Knights 65, Mad Dogs 54',
-    detail: 'Ed Burks drops 21 (5 threes) as SF snaps 9-game skid',
-  },
+const RECENT_STORIES = [
   {
     id: 's4-g51-vipers-upset-dynamics-first-win',
     date: 'Dec 14',
@@ -145,6 +138,12 @@ const ARCHIVED_STORIES = [
     date: 'Dec 15',
     label: 'S4 Updates Podcast',
     detail: 'Scores, stats & standings breakdown through Dec 13',
+  },
+  {
+    id: 's4-g52-knights-snap-skid-mad-dogs',
+    date: 'Dec 17',
+    label: 'Knights 65, Mad Dogs 54',
+    detail: 'Ed Burks drops 21 (5 threes) as SF snaps 9-game skid',
   },
 ];
 
@@ -195,7 +194,7 @@ export const FeaturedGameStories: React.FC<FeaturedGameStoriesProps> = ({
             className="px-3.5 py-1.5 rounded-xl bg-slate-900 hover:bg-slate-800 text-slate-200 border border-slate-700 text-xs font-mono font-bold flex items-center gap-1.5 transition-colors cursor-pointer"
           >
             <Newspaper size={13} className="text-amber-400" />
-            <span>News Archives</span>
+            <span>All News</span>
           </button>
         </div>
       </div>
@@ -336,19 +335,19 @@ export const FeaturedGameStories: React.FC<FeaturedGameStoriesProps> = ({
         ))}
       </div>
 
-      {/* Moved to News Archives Strip */}
+      {/* Recent Game Recaps & Coverage */}
       <div className="bg-slate-900/90 border border-slate-800 rounded-3xl p-5 sm:p-6 shadow-xl space-y-4">
         <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3 border-b border-slate-800 pb-3">
           <div className="flex items-center gap-2.5">
             <span className="p-1.5 rounded-xl bg-slate-800 text-amber-400 border border-slate-700">
-              <Archive size={16} />
+              <Newspaper size={16} />
             </span>
             <div>
               <h3 className="text-sm sm:text-base font-black text-white">
-                Moved to News Archives
+                Recent Game Recaps &amp; Coverage
               </h3>
               <p className="text-[11px] text-slate-400">
-                Previous front-page double-header recaps (Dec 14 &amp; Dec 17) and the S4 Updates Podcast are now archived.
+                Dec 14 &amp; Dec 17 double-header recaps and the S4 Updates Podcast.
               </p>
             </div>
           </div>
@@ -357,13 +356,13 @@ export const FeaturedGameStories: React.FC<FeaturedGameStoriesProps> = ({
             className="px-3.5 py-1.5 rounded-xl bg-slate-950 hover:bg-slate-800 text-amber-400 border border-slate-700 text-xs font-mono font-bold flex items-center gap-1.5 transition-colors cursor-pointer shrink-0"
           >
             <Newspaper size={13} />
-            <span>Open News Archives</span>
+            <span>View All News</span>
             <ChevronRight size={13} />
           </button>
         </div>
 
         <div className="grid grid-cols-1 md:grid-cols-3 gap-3">
-          {ARCHIVED_STORIES.map((story) => (
+          {RECENT_STORIES.map((story) => (
             <button
               key={story.id}
               onClick={() => onNavigateToNews(story.id)}
@@ -371,7 +370,7 @@ export const FeaturedGameStories: React.FC<FeaturedGameStoriesProps> = ({
             >
               <div className="flex items-center justify-between gap-2 mb-1">
                 <span className="text-[10px] font-mono font-bold uppercase text-amber-400">
-                  {story.date} • Archived
+                  {story.date}
                 </span>
                 <Play size={12} className="text-slate-500 group-hover:text-amber-400 transition-colors" />
               </div>
