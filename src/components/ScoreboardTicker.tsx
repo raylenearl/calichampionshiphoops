@@ -152,14 +152,18 @@ export const ScoreboardTicker: React.FC<ScoreboardTickerProps> = ({
       }
     }
 
+    // Always organize completed FINAL games before unplayed UPCOMING games
+    const finals = rawGames.filter((g) => g.score1 > 0 || g.score2 > 0);
+    const upcoming = rawGames.filter((g) => g.score1 === 0 && g.score2 === 0);
+
     // Apply quick sub-filter
     if (filterMode === 'finals') {
-      return rawGames.filter((g) => g.score1 > 0 || g.score2 > 0);
+      return finals;
     }
     if (filterMode === 'upcoming') {
-      return rawGames.filter((g) => g.score1 === 0 && g.score2 === 0);
+      return upcoming;
     }
-    return rawGames;
+    return [...finals, ...upcoming];
   }, [activeSeasonFilter, filterMode]);
 
   // Find index of the latest played (FINAL) game in the active list
@@ -190,25 +194,43 @@ export const ScoreboardTicker: React.FC<ScoreboardTickerProps> = ({
     }
   }, [gamesList]);
 
-  // Position the scoreboard so the latest FINAL game is shown to the left before upcoming games
+  // Position the scoreboard so recent FINAL games show on the left before upcoming games
   const scrollToLatestFinal = (behavior: ScrollBehavior = 'smooth') => {
     if (scrollRef.current) {
+      const containerWidth = scrollRef.current.clientWidth;
+      const leadOffset =
+        containerWidth >= 900
+          ? Math.min(640, Math.floor(containerWidth * 0.55))
+          : containerWidth >= 640
+          ? 220
+          : 12;
       const latestEl = scrollRef.current.querySelector('[data-latest-final="true"]') as HTMLElement | null;
       if (latestEl) {
-        const targetLeft = Math.max(0, latestEl.offsetLeft - 12);
+        const targetLeft = Math.max(0, latestEl.offsetLeft - leadOffset);
         scrollRef.current.scrollTo({ left: targetLeft, behavior });
       } else if (latestPlayedIndex !== -1) {
         const cardWidth = 205;
-        const targetLeft = Math.max(0, latestPlayedIndex * cardWidth - 12);
+        const targetLeft = Math.max(0, latestPlayedIndex * cardWidth - leadOffset);
         scrollRef.current.scrollTo({ left: targetLeft, behavior });
       }
       setTimeout(checkScroll, 100);
     }
   };
 
-  // On mount or season change, show the latest FINAL game to the left before the upcoming games
+  // On mount or filter/season change, position Season 4 on recent FINALs before UPCOMING games
   useEffect(() => {
-    if (latestPlayedIndex !== -1 && latestPlayedIndex < gamesList.length - 1) {
+    if (filterMode === 'upcoming') {
+      if (scrollRef.current) {
+        scrollRef.current.scrollTo({ left: 0, behavior: 'auto' });
+      }
+      checkScroll();
+      return;
+    }
+
+    if (
+      latestPlayedIndex !== -1 &&
+      (latestPlayedIndex < gamesList.length - 1 || (activeSeasonFilter === 4 && filterMode === 'finals'))
+    ) {
       const timer = setTimeout(() => {
         scrollToLatestFinal('auto');
       }, 80);

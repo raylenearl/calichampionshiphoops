@@ -41,15 +41,22 @@ export const ScheduleBrowser: React.FC<ScheduleBrowserProps> = ({
     }
   };
 
-  // Combine schedule & playoffs for the selected season
+  // Combine schedule & playoffs for the selected season (finals always before unplayed games)
   const activeSchedule = useMemo(() => {
+    const orderFinalsFirst = (games: GameRecord[]) => [
+      ...games.filter((g) => g.score1 > 0 || g.score2 > 0),
+      ...games.filter((g) => g.score1 === 0 && g.score2 === 0),
+    ];
+
     let regSchedule: GameRecord[] = [];
     if (selectedSeason === 1) regSchedule = SEASON_1_SCHEDULE;
     else if (selectedSeason === 2) regSchedule = SEASON_2_SCHEDULE;
     else if (selectedSeason === 3) regSchedule = SEASON_3_SCHEDULE;
     else regSchedule = SEASON_4_SCHEDULE;
 
-    if (gameStage === 'regular') return regSchedule;
+    const orderedRegSchedule = orderFinalsFirst(regSchedule);
+
+    if (gameStage === 'regular') return orderedRegSchedule;
 
     // Convert playoff games to GameRecord format
     const playoffData = PLAYOFF_HISTORY.find((p) => p.season === selectedSeason);
@@ -105,10 +112,10 @@ export const ScheduleBrowser: React.FC<ScheduleBrowserProps> = ({
       }
     }
 
-    if (gameStage === 'playoffs') return playoffGames;
+    if (gameStage === 'playoffs') return orderFinalsFirst(playoffGames);
 
-    // 'all' stage: Regular season + Playoffs
-    return [...regSchedule, ...playoffGames];
+    // 'all' stage: Regular season + Playoffs, all finals strictly before unplayed games
+    return orderFinalsFirst([...orderedRegSchedule, ...playoffGames]);
   }, [selectedSeason, gameStage]);
 
   // Compute the latest completed game for highlighting
