@@ -84,6 +84,7 @@ const DEC_23_GAMES: Dec23Game[] = [
     headline: 'Creek (19/12/4/4) & Barkley’s Debut Lift Sabrewolves Past Reds 62-45',
     summary:
       'San Diego never trailed, pairing Andre Creek’s dominant two-way night with Cameron Barkley’s 12-rebound debut to beat California wire-to-wire and surge into #4 overall.',
+    youtubeEmbedUrl: 'https://www.youtube.com/embed/9Z15SHDkTig?si=SN8XshcmHJxnrXSJ',
     away: {
       id: 'california-reds',
       abbr: 'CAL',

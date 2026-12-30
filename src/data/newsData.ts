@@ -179,6 +179,7 @@ export const CCH_NEWS_ARTICLES: CCHNewsArticle[] = [
         tag: 'STARTING LINEUPS',
       },
     ],
+    youtubeUrl: 'https://www.youtube.com/embed/9Z15SHDkTig?si=SN8XshcmHJxnrXSJ',
     teams: {
       team1: 'California Reds',
       team1Id: 'california-reds',
