@@ -312,11 +312,11 @@ export const SINGLE_SEASON_TEAM: SingleSeasonTeamRecord[] = [
   },
   {
     category: 'Longest Winning Streak',
-    team: 'California Reds',
-    teamId: 'california-reds',
-    stat: '8',
-    season: 'Season 2',
-    previousRecord: 'Sacramento Stallions (7, S1)',
+    team: 'San Diego Strykers',
+    teamId: 'san-diego-strykers',
+    stat: '10 (Active)',
+    season: 'Season 4',
+    previousRecord: 'California Reds (8, S2) • Sacramento Stallions (7, S1)',
   },
   {
     category: 'Longest Losing Streak',

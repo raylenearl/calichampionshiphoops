@@ -72,7 +72,7 @@ export const STANDINGS_S4: StandingsRow[] = [
     powerRank: 1,
     clinchedPlayoffs: false,
     clinchedTopSeed: false,
-    notes: 'Atop the CCH Power Rankings (#1) at a perfect 10-0 (+23.5 DIFF, 77.0 PPG, 53.5 PAPG) after dominating San Francisco 74-53 on Dec 23 in camo alternates behind A.J. Hinton (23 PTS, 8-10 FG, 3-3 3PT), Ray Gamble (16 PTS, 4-8 3PT), DeAnte Gray (14/6/6), and a 19-0 fast-break edge.',
+    notes: 'Atop the CCH Power Rankings (#1) on an all-time CCH league-record 10-game winning streak (10-0, +23.5 DIFF, 77.0 PPG, 53.5 PAPG) after dominating San Francisco 74-53 on Dec 23 in camo alternates behind A.J. Hinton (23 PTS, 8-10 FG, 3-3 3PT), Ray Gamble (16 PTS, 4-8 3PT), DeAnte Gray (14/6/6), and a 19-0 fast-break edge.',
   },
   {
     rank: 2,
