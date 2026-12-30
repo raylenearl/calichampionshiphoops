@@ -98,6 +98,58 @@ interface GameHighlight {
 
 const HIGHLIGHT_GAMES: GameHighlight[] = [
   {
+    id: 'game-57',
+    articleId: 's4-g57-sabrewolves-stifle-reds-creek-barkley-debut',
+    date: 'Dec 23 • Season 4',
+    headline: 'Creek (19/12/4/4) & Barkley’s Debut Lift Sabrewolves Past Reds 62-45',
+    subheadline: 'San Diego never trails (19-pt peak lead), wins the glass 37-28, and extends its winning streak to 4 behind dominant rim protection',
+    narrative:
+      'Andre Creek dominated both ends with 19 points (8-10 FG), 12 rebounds, 4 steals, and 4 blocks while newly acquired Cameron Barkley hauled in 12 rebounds (6 PTS, 2 AST, 1 BLK) in his Sabrewolves debut. San Diego shot 49% FG, held California to 35% (1-11 3PT), and won bench scoring 27-14 to move past the Reds into #4 overall (5-3).',
+    winner: {
+      id: 'san-diego-sabrewolves',
+      name: 'San Diego Sabrewolves',
+      score: 62,
+      record: '5-3 (4th)',
+      isHome: true,
+    },
+    loser: {
+      id: 'california-reds',
+      name: 'California Reds',
+      score: 45,
+      record: '8-6 (5th)',
+      isHome: false,
+    },
+    quarters: [
+      { period: 'Q1', team1: 10, team2: 14 },
+      { period: 'Q2', team1: 10, team2: 15 },
+      { period: 'Q3', team1: 14, team2: 18 },
+      { period: 'Q4', team1: 11, team2: 15 },
+    ],
+    starPlayer: {
+      name: 'Andre Creek',
+      number: '#45',
+      team: 'San Diego Sabrewolves',
+      position: 'C • 93 OVR',
+      statline: '19 PTS (8-10 FG) • 12 REB • 4 STL • 4 BLK • 2 AST • 27 MIN',
+      highlightPill: '4TH STRAIGHT WIN • BARKLEY DEBUT',
+      image: '/assets/aistudio/NBA_2K26_for_Xbox_Series_X_S-2026_12_30-09_10_24_1de66171.png',
+    },
+    keyStats: [
+      { label: 'Twin Towers', value: '24 REB / 5 BLK', desc: 'Creek (12 REB) & Barkley (12 REB) ruled the paint' },
+      { label: 'Shooting Gap', value: '49% vs 35%', desc: 'Held Reds to 1-11 3PT (9%) & 0 leads' },
+      { label: 'Bench & Assists', value: '27-14 / 22-14', desc: 'Washington Jr. 9 PTS; SD led by as many as 19' },
+      { label: 'Marai Effort', value: '20 / 10 / 4 BLK', desc: 'Andor Marai double-double on 8-21 FG' },
+    ],
+    secondaryPerformers: [
+      { name: 'Cameron Barkley', team: 'San Diego Sabrewolves', stat: '6 PTS (2-3 FG), 12 REB, 2 AST, 1 BLK (SD Debut)' },
+      { name: 'L. Washington Jr.', team: 'San Diego Sabrewolves', stat: '9 PTS (4-6 FG, 1-1 3PT), 2 AST' },
+      { name: 'Andor Marai', team: 'California Reds', stat: '20 PTS (8-21 FG), 10 REB, 4 BLK' },
+    ],
+    badgeColor: 'from-slate-500 to-orange-500',
+    tagIcon: 'shield',
+    tagText: 'FINAL • DEC 23',
+  },
+  {
     id: 'game-56',
     articleId: 's4-g56-vipers-outlast-enterprise-dunleavy-daugherty-41',
     date: 'Dec 23 • Season 4',

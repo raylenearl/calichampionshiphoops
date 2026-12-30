@@ -136,6 +136,92 @@ export interface CCHNewsArticle {
 
 export const CCH_NEWS_ARTICLES: CCHNewsArticle[] = [
   {
+    id: 's4-g57-sabrewolves-stifle-reds-creek-barkley-debut',
+    title: 'Creek (19/12/4/4) & Barkley’s Debut Lift Sabrewolves Past Reds 62-45 for 4th Straight',
+    subtitle:
+      'San Diego never trails in a wire-to-wire win—building a 19-point peak lead, shooting 49% FG, and winning the glass 37-28—as Andre Creek dominates both ends and former DPOY Cameron Barkley grabs 12 boards in his Sabrewolves debut.',
+    date: 'Season 4 Regular Season • Dec 23',
+    season: 4,
+    category: 'recap',
+    featured: true,
+    author: 'CCH Box Score & Game Recap Desk',
+    readTime: '4 min read',
+    imageUrl: '/assets/aistudio/NBA_2K26_for_Xbox_Series_X_S-2026_12_30-09_10_24_1de66171.png',
+    imageCaption:
+      'Andre Creek (#45) hangs in midair past Andor Marai (#44) during a two-way masterpiece (19 PTS, 12 REB, 4 STL, 4 BLK on 8-10 FG) as San Diego moves to 5-3 and #4 overall.',
+    secondaryImage: '/assets/aistudio/NBA_2K26_for_Xbox_Series_X_S-2026_12_30-09_12_26_74414589.png',
+    secondaryImageCaption:
+      'Cameron Barkley (#43) throws down a two-handed slam in his San Diego Sabrewolves debut, finishing with 6 points, 12 rebounds, 2 assists, and 1 block.',
+    galleryImages: [
+      {
+        url: '/assets/aistudio/NBA_2K26_for_Xbox_Series_X_S-2026_12_30-09_10_24_1de66171.png',
+        caption: 'Andre Creek (#45) finishes around Andor Marai (#44) on his way to 19 points (8-10 FG), 12 rebounds, 4 steals, and 4 blocks.',
+        tag: 'POTG • 19/12/4/4',
+      },
+      {
+        url: '/assets/aistudio/NBA_2K26_for_Xbox_Series_X_S-2026_12_30-09_12_26_74414589.png',
+        caption: 'Cameron Barkley (#43) hammers home a dunk in his Sabrewolves debut alongside Creek, pulling down 12 boards.',
+        tag: 'BARKLEY DEBUT',
+      },
+      {
+        url: '/assets/aistudio/NBA_2K26_for_Xbox_Series_X_S-2026_12_30-09_11_14_335ff675.png',
+        caption: 'Kirk Barnes (#5) elevates for a jumper over Casey Gibson (#42). Barnes dished 4 assists with 7 points in the wire-to-wire win.',
+        tag: 'BARNES • 94 OVR',
+      },
+      {
+        url: '/assets/aistudio/NBA_2K26_for_Xbox_Series_X_S-2026_12_30-09_09_16_198be393.png',
+        caption: 'Andre Creek (#45) attacks the rim for a two-handed flush as San Diego dominated paint points 34-28.',
+        tag: '34-28 PAINT EDGE',
+      },
+      {
+        url: '/assets/aistudio/NBA_2K26_for_Xbox_Series_X_S-2026_12_30-08_17_39_b73b625a.png',
+        caption: 'Starting lineups: California Reds (Gibson, Roberts, Holman, Rodman, Marai) at San Diego Sabrewolves (Barnes, Taylor, Iverson, Barkley, Creek).',
+        tag: 'STARTING LINEUPS',
+      },
+    ],
+    teams: {
+      team1: 'California Reds',
+      team1Id: 'california-reds',
+      score1: 45,
+      team2: 'San Diego Sabrewolves',
+      team2Id: 'san-diego-sabrewolves',
+      score2: 62,
+    },
+    quarterScores: [
+      { period: 'Q1', team1: 10, team2: 14 },
+      { period: 'Q2', team1: 10, team2: 15 },
+      { period: 'Q3', team1: 14, team2: 18 },
+      { period: 'Q4', team1: 11, team2: 15 },
+    ],
+    headlineQuote:
+      'The new Twin Towers pairing of Andre Creek and Cameron Barkley immediately locked down the paint—combining for 24 rebounds and 5 blocks—as San Diego stretched its winning streak to four and climbed past California to #4 overall.',
+    contentParagraphs: [
+      'SAN DIEGO, CA — The San Diego Sabrewolves (5-3) rolled to a fourth consecutive victory on December 23, shutting down the California Reds (8-6) wire-to-wire for a 62-45 win that vaulted San Diego into #4 in the overall CCH standings. The Sabrewolves never trailed once all night, opening 14-10 after one quarter, extending the margin to 29-20 at halftime, and pushing the lead as high as 19 points behind crisp ball movement and suffocating rim protection.',
+      'Center Andre Creek turned in an unforgettable Player of the Game line: 19 points on 8-of-10 shooting, 12 rebounds, 4 steals, 4 blocks, and 2 assists in 27 minutes. Making his highly anticipated Sabrewolves debut after the blockbuster trade with Golden State, former DPOY Cameron Barkley slotted right next to Creek in the starting frontcourt and hauled in 12 rebounds with 6 points (2-3 FG), 2 assists, and 1 block in 21 minutes. Together, the duo matched California’s interior tenacity and helped San Diego win the rebounding battle 37-28.',
+      'San Diego’s depth overwhelmed California’s second unit 27-14. Lynwood Washington Jr. sparked the bench with 9 points (4-6 FG, 1-1 3PT), Kirk Barnes posted 7 points and a team-high 4 assists, and Kurt Hood (4 PTS, 4 REB, 3 AST) and M. Holland (4 PTS, 2 STL) made timely contributions as the Sabrewolves assisted on 22 of their 26 field goals.',
+      'California got 20 points, 10 rebounds, and 4 blocks from star center Andor Marai, though San Diego forced him into 8-of-21 shooting. Kyle Robinson scored 10 points in 13 minutes and Donald Rodman grabbed 10 boards (6 PTS), but the Reds shot just 35% from the floor and 1-of-11 (9%) from three-point range as Stan Roberts went 0-of-8 (0-7 3PT). Team Comparison — CAL vs SD: FG 18/52 (35%) vs 26/53 (49%) • 3PT 1/11 (9%) vs 5/16 (31%) • FT 8/10 (80%) vs 5/7 (71%) • Fast Break 8-12 • Paint 28-34 • 2nd Chance 2-2 • Bench 14-27 • AST 14-22 • REB 28-37 (OR 3-4, DR 25-33) • STL 7-8 • BLK 6-7 • TO (Pts Off) 8 (7) vs 9 (6) • Fouls 4-7 • Dunks 6-8 • Biggest Lead 0-19 • TOP 16:36 vs 15:23.',
+    ],
+    playerStats: [
+      { player: 'A. Creek', team: 'SD', stat: '19 PTS (8-10 FG), 12 REB, 2 AST, 4 STL, 4 BLK • POTG • 27 MIN' },
+      { player: 'L. Washington Jr.', team: 'SD', stat: '9 PTS (4-6 FG, 1-1 3PT), 1 REB, 2 AST • 15 MIN' },
+      { player: 'K. Barnes', team: 'SD', stat: '7 PTS (3-10 FG, 1-5 3PT), 4 AST, 1 STL • 21 MIN' },
+      { player: 'C. Barkley', team: 'SD', stat: '6 PTS (2-3 FG), 12 REB, 2 AST, 1 BLK • SD Debut • 21 MIN' },
+      { player: 'K. Hood', team: 'SD', stat: '4 PTS (2-4 FG), 4 REB, 3 AST • 15 MIN' },
+      { player: 'M. Holland', team: 'SD', stat: '4 PTS (2-3 FG), 1 REB, 2 STL • 10 MIN' },
+      { player: 'W. Taylor', team: 'SD', stat: '3 PTS (1-3 FG, 1-2 3PT), 3 AST, 1 STL • 19 MIN' },
+      { player: 'A. Perben', team: 'SD', stat: '3 PTS (1-4 FG, 1-3 3PT), 3 AST • 8 MIN' },
+      { player: 'W. Yorke', team: 'SD', stat: '3 PTS (1-1 FG, 1-1 3PT), 1 REB, 1 AST • 3 MIN' },
+      { player: 'A. Marai', team: 'CAL', stat: '20 PTS (8-21 FG), 10 REB, 1 AST, 4 BLK • 28 MIN' },
+      { player: 'K. Robinson', team: 'CAL', stat: '10 PTS (3-6 FG), 1 REB, 1 AST, 1 STL • 13 MIN' },
+      { player: 'D. Rodman', team: 'CAL', stat: '6 PTS (3-6 FG), 10 REB, 1 AST, 1 STL • 23 MIN' },
+      { player: 'C. Gibson', team: 'CAL', stat: '5 PTS (2-2 FG, 1-1 3PT), 1 REB, 1 AST, 2 STL • 20 MIN' },
+      { player: 'J. Gordon', team: 'CAL', stat: '2 PTS (1-3 FG), 1 REB, 1 AST • 13 MIN' },
+      { player: 'D. Irving', team: 'CAL', stat: '2 PTS (1-3 FG), 2 REB, 2 AST • 14 MIN' },
+      { player: 'S. Roberts', team: 'CAL', stat: '0 PTS (0-8 FG, 0-7 3PT), 4 AST, 2 STL, 1 BLK • 22 MIN' },
+      { player: 'M. Holman', team: 'CAL', stat: '0 PTS (0-2 FG), 1 REB, 1 AST, 1 BLK • 24 MIN' },
+    ],
+  },
+  {
     id: 's4-g56-vipers-outlast-enterprise-dunleavy-daugherty-41',
     title: 'Dunleavy (26) & Wilkens (20/9) Spoil Enterprise’s New-Look Debuts in 83-78 Road Win',
     subtitle:
@@ -143,7 +229,7 @@ export const CCH_NEWS_ARTICLES: CCHNewsArticle[] = [
     date: 'Season 4 Regular Season • Dec 23',
     season: 4,
     category: 'recap',
-    featured: true,
+    featured: false,
     author: 'CCH Box Score & Game Recap Desk',
     readTime: '4 min read',
     imageUrl: '/assets/aistudio/NBA_2K26_for_Xbox_Series_X_S-2026_12_30-02_17_47_01ed7517.png',
