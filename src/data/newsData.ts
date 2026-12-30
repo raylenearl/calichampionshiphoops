@@ -136,6 +136,87 @@ export interface CCHNewsArticle {
 
 export const CCH_NEWS_ARTICLES: CCHNewsArticle[] = [
   {
+    id: 's4-g56-vipers-outlast-enterprise-dunleavy-daugherty-41',
+    title: 'Dunleavy (26) & Wilkens (20/9) Spoil Enterprise’s New-Look Debuts in 83-78 Road Win',
+    subtitle:
+      'Long Beach notches its second straight victory—shooting 53% FG, hitting 22-of-26 free throws, and getting 21 bench points—to survive Carlton Daugherty’s 41-point eruption and ruin Tingus Atgusanas and Marc Cannady’s Golden State debuts.',
+    date: 'Season 4 Regular Season • Dec 23',
+    season: 4,
+    category: 'recap',
+    featured: true,
+    author: 'CCH Box Score & Game Recap Desk',
+    readTime: '4 min read',
+    imageUrl: '/assets/aistudio/NBA_2K26_for_Xbox_Series_X_S-2026_12_30-02_17_47_01ed7517.png',
+    imageCaption:
+      'Grok Wilkens (#36) rises over triple coverage during a dominant two-way night (20 PTS, 9 REB, 3 BLK) as Long Beach outlasted Golden State 83-78 for its second straight victory.',
+    secondaryImage: '/assets/aistudio/NBA_2K26_for_Xbox_Series_X_S-2026_12_30-02_21_30_6f68ee29.png',
+    secondaryImageCaption:
+      'Carlton Daugherty (#28) rises over Maxwell Mayo (#6) during a blistering 41-point night (15-27 FG, 7-16 3PT) in a narrow home defeat.',
+    galleryImages: [
+      {
+        url: '/assets/aistudio/NBA_2K26_for_Xbox_Series_X_S-2026_12_30-02_17_47_01ed7517.png',
+        caption: 'Grok Wilkens (#36) rises over triple coverage on his way to 20 points (8-13 FG, 2-3 3PT), 9 rebounds, and 3 blocks.',
+        tag: '20 PTS • 9 REB • 3 BLK',
+      },
+      {
+        url: '/assets/aistudio/NBA_2K26_for_Xbox_Series_X_S-2026_12_30-02_21_30_6f68ee29.png',
+        caption: 'Carlton Daugherty (#28) erupted for 41 points (15-27 FG, 7-16 3PT) against Long Beach’s perimeter defense.',
+        tag: '41 PTS • DAUGHERTY',
+      },
+      {
+        url: '/assets/aistudio/NBA_2K26_for_Xbox_Series_X_S-2026_12_30-02_19_24_ef53c418.png',
+        caption: 'Tingus Atgusanas (#11) debuted in Golden State pinstripes alongside fellow trade acquisition Marc Cannady.',
+        tag: 'GSE DEBUT • #11',
+      },
+      {
+        url: '/assets/aistudio/NBA_2K26_for_Xbox_Series_X_S-2026_12_30-01_13_49_3fab96cf.png',
+        caption: 'Starting lineups for Long Beach Vipers at Golden State Enterprise, featuring debuts for Atgusanas (81 PF) and Cannady (73 C).',
+        tag: 'STARTING LINEUPS',
+      },
+    ],
+    youtubeUrl: 'https://www.youtube.com/embed/kV19hZf5b_g?si=ydxV1QbERRYf_EUh',
+    teams: {
+      team1: 'Long Beach Vipers',
+      team1Id: 'long-beach-vipers',
+      score1: 83,
+      team2: 'Golden State Enterprise',
+      team2Id: 'golden-state-enterprise',
+      score2: 78,
+    },
+    quarterScores: [
+      { period: 'Q1', team1: 25, team2: 19 },
+      { period: 'Q2', team1: 20, team2: 18 },
+      { period: 'Q3', team1: 15, team2: 22 },
+      { period: 'Q4', team1: 23, team2: 19 },
+    ],
+    headlineQuote:
+      'Long Beach stayed composed after Golden State’s 22-15 third-quarter surge, knocking down 10-of-11 free throws in the fourth quarter to seal an 83-78 road win and extend its winning streak to two.',
+    contentParagraphs: [
+      'SAN FRANCISCO, CA — The surging Long Beach Vipers (2-6) made it two straight wins on December 23, spoiling the debut of Golden State Enterprise’s newly acquired frontcourt with an 83-78 road victory. Long Beach fired out of the gate to a 25-19 first quarter on 62% shooting and led 45-37 at halftime behind sharp ball movement (11 first-half assists) and clean shooting from Rickey Dunleavy.',
+      'Dunleavy powered the Vipers in just 19 minutes with a team-high 26 points (6-11 FG, 3-5 3PT, implied 11 FT made from team 22/26 FT) and zero turnovers, while Grok Wilkens delivered a dominant two-way effort with 20 points (8-13 FG, 2-3 3PT), 9 rebounds, 3 blocks, and 2 assists. Long Beach’s bench outscored Golden State 21-10—sparked by W. Gibson’s 10 points (3-4 FG, 2-3 3PT) in only 7 minutes—while Sean McMahon dished out 8 assists and J.C. McMillian added 8 rebounds and 3 steals.',
+      'Golden State (3-5) stormed back with a 22-15 third quarter to take control, fueled by a sensational scoring night from Carlton Daugherty. Daugherty poured in a game-high 41 points (15-27 FG, 7-16 3PT) after scoring 25 before halftime, including highlight dunks and contested jumpers. Trade acquisitions Tingus Atgusanas (3 PTS, team-high 8 REB, 3 AST, 1 STL) and Marc Cannady (8 PTS, 3-4 FG, 4 REB, 2 AST, 1 STL, 1 BLK) both started in Enterprise’s yellow pinstripes, and Jud Thompson added 9 points and 3 assists.',
+      'In the decisive fourth quarter, Long Beach flipped the script at the charity stripe, burying 10-of-11 free throws (22-of-26 overall, 85% vs 14-of-19, 74%) and holding Golden State to 39% shooting (2-9 3PT) down the stretch. Team Comparison — LB vs GSE: FG 26/49 (53%) vs 27/55 (49%) • 3PT 9/21 (43%) vs 10/25 (40%) • FT 22/26 (85%) vs 14/19 (74%) • Fast Break 4-6 • Paint 24-30 • 2nd Chance 7-6 • Bench 21-10 • AST 19-14 • REB 30-30 (OR 5-8, DR 25-22) • STL 4-4 • BLK 3-2 • TO (Pts Off) 6 (13) vs 6 (12) • Fouls 12-15 • Dunks 2-7 • Biggest Lead 8-5 • TOP 16:29 vs 15:30.',
+    ],
+    playerStats: [
+      { player: 'R. Dunleavy', team: 'LB', stat: '26 PTS (6-11 FG, 3-5 3PT), 2 AST, 0 TO • 19 MIN' },
+      { player: 'G. Wilkens', team: 'LB', stat: '20 PTS (8-13 FG, 2-3 3PT), 9 REB, 2 AST, 1 STL, 3 BLK • 25 MIN' },
+      { player: 'W. Gibson', team: 'LB', stat: '10 PTS (3-4 FG, 2-3 3PT), 1 REB, 1 AST • 7 MIN' },
+      { player: 'M. Mayo', team: 'LB', stat: '8 PTS (2-5 FG), 3 REB • 25 MIN' },
+      { player: 'J.C. McMillian', team: 'LB', stat: '5 PTS (1-2 FG, 1-1 3PT), 8 REB, 1 AST, 3 STL, 0 TO • 28 MIN' },
+      { player: 'S. McMahon', team: 'LB', stat: '3 PTS (1-3 FG), 2 REB, 8 AST • 24 MIN' },
+      { player: 'F. Elliott', team: 'LB', stat: '4 PTS (2-2 FG), 3 REB, 0 TO • 8 MIN' },
+      { player: 'R. Brady', team: 'LB', stat: '4 PTS (2-2 FG), 1 REB, 0 TO • 7 MIN' },
+      { player: 'D. Anderson', team: 'LB', stat: '3 PTS (1-5 3PT), 5 AST, 0 TO • 17 MIN' },
+      { player: 'C. Daugherty', team: 'GSE', stat: '41 PTS (15-27 FG, 7-16 3PT), 1 REB, 1 AST • 28 MIN' },
+      { player: 'J. Thompson', team: 'GSE', stat: '9 PTS (4-10 FG, 1-2 3PT), 2 REB, 3 AST • 24 MIN' },
+      { player: 'M. Cannady', team: 'GSE', stat: '8 PTS (3-4 FG), 4 REB, 2 AST, 1 STL, 1 BLK • 25 MIN' },
+      { player: 'K. Jordan', team: 'GSE', stat: '7 PTS (1-2 FG), 4 REB, 1 AST, 2 STL, 1 BLK • 22 MIN' },
+      { player: 'C. Bryant', team: 'GSE', stat: '7 PTS (2-5 FG, 1-3 3PT), 1 REB, 2 AST, 0 TO • 15 MIN' },
+      { player: 'T. Atgusanas', team: 'GSE', stat: '3 PTS (1-1 FG), 8 REB, 3 AST, 1 STL, 0 TO • 25 MIN' },
+      { player: 'T. Clayton', team: 'GSE', stat: '3 PTS (1-1 3PT), 2 REB • 6 MIN' },
+    ],
+  },
+  {
     id: 's4-g58-strykers-dominate-knights-hinton-23',
     title: 'Hinton Drops 23 in 18 Minutes as Strykers Roll to 10-0 Over Knights 74-53',
     subtitle:
@@ -143,7 +224,7 @@ export const CCH_NEWS_ARTICLES: CCHNewsArticle[] = [
     date: 'Season 4 Regular Season • Dec 23',
     season: 4,
     category: 'recap',
-    featured: true,
+    featured: false,
     author: 'CCH Box Score & Game Recap Desk',
     readTime: '4 min read',
     imageUrl: '/assets/aistudio/NBA_2K26_for_Xbox_Series_X_S-2026_12_27-08_03_00_6488c67b.png',

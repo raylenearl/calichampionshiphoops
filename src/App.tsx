@@ -279,7 +279,7 @@ export default function App() {
             {/* Hero Showcase */}
             <HeroBanner onNavigate={(tab) => setActiveTab(tab)} selectedSeason={selectedSeason} />
 
-            {/* Lead Front Page Story (Latest Game: Dec 23 San Francisco Knights @ San Diego Strykers) */}
+            {/* Lead Front Page Story (Latest Game: Dec 23 Long Beach Vipers @ Golden State Enterprise) */}
             <FeaturedGameStories
               onNavigateToNews={handleNavigateToNews}
               onSelectTeam={(teamId) => handleSelectTeamRecap(teamId, 4)}

@@ -98,6 +98,59 @@ interface GameHighlight {
 
 const HIGHLIGHT_GAMES: GameHighlight[] = [
   {
+    id: 'game-56',
+    articleId: 's4-g56-vipers-outlast-enterprise-dunleavy-daugherty-41',
+    date: 'Dec 23 • Season 4',
+    headline: 'Dunleavy (26) & Wilkens (20/9) Spoil Enterprise’s New-Look Debuts 83-78',
+    subheadline: 'Long Beach shoots 53% FG, goes 22-26 at the line, and rides a 21-10 bench edge past Carlton Daugherty’s 41-point night',
+    narrative:
+      'Long Beach made it two straight wins with an 83-78 road victory, spoiling the Golden State debuts of trade acquisitions Tingus Atgusanas (3 PTS, 8 REB, 3 AST) and Marc Cannady (8 PTS, 4 REB). Rickey Dunleavy poured in 26 points in 19 minutes (0 TO), Grok Wilkens added 20/9/3 BLK, and the Vipers hit 10-of-11 free throws in Q4 to survive Carlton Daugherty’s 41-point eruption (15-27 FG, 7-16 3PT).',
+    winner: {
+      id: 'long-beach-vipers',
+      name: 'Long Beach Vipers',
+      score: 83,
+      record: '2-6 (11th)',
+      isHome: false,
+    },
+    loser: {
+      id: 'golden-state-enterprise',
+      name: 'Golden State Enterprise',
+      score: 78,
+      record: '3-5 (7th)',
+      isHome: true,
+    },
+    quarters: [
+      { period: 'Q1', team1: 25, team2: 19 },
+      { period: 'Q2', team1: 20, team2: 18 },
+      { period: 'Q3', team1: 15, team2: 22 },
+      { period: 'Q4', team1: 23, team2: 19 },
+    ],
+    starPlayer: {
+      name: 'Rickey Dunleavy',
+      number: '31',
+      team: 'Long Beach Vipers',
+      position: 'SG / PG',
+      statline: '26 PTS (6-11 FG, 3-5 3PT) • 2 AST • 0 TO • 19 MIN',
+      highlightPill: '2nd Straight Win',
+      image: '/assets/aistudio/NBA_2K26_for_Xbox_Series_X_S-2026_12_30-02_17_47_01ed7517.png',
+    },
+    keyStats: [
+      { label: 'Free Throws', value: '22-26 (85%)', desc: '10-11 in Q4 vs 14-19 GSE' },
+      { label: 'Bench Points', value: '21 - 10', desc: 'Gibson 10 PTS in 7 MIN' },
+      { label: 'LB Shooting', value: '53% FG', desc: '9-21 3PT (43%) • 19 AST' },
+      { label: 'Daugherty', value: '41 PTS', desc: '15-27 FG, 7-16 3PT in loss' },
+    ],
+    secondaryPerformers: [
+      { name: 'Grok Wilkens', team: 'Long Beach Vipers', stat: '20 PTS (8-13 FG), 9 REB, 3 BLK' },
+      { name: 'Carlton Daugherty', team: 'Golden State Enterprise', stat: '41 PTS (15-27 FG, 7-16 3PT)' },
+      { name: 'Tingus Atgusanas', team: 'Golden State Enterprise', stat: '3 PTS, 8 REB, 3 AST (GSE Debut)' },
+    ],
+    badgeColor: 'from-emerald-500 to-amber-500',
+    tagIcon: 'flame',
+    tagText: 'FINAL • DEC 23',
+    youtubeUrl: 'https://www.youtube.com/watch?v=kV19hZf5b_g',
+  },
+  {
     id: 'game-58',
     articleId: 's4-g58-strykers-dominate-knights-hinton-23',
     date: 'Dec 23 • Season 4',

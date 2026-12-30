@@ -8,6 +8,7 @@ import {
   Trophy,
   Camera,
   Activity,
+  Play,
 } from 'lucide-react';
 import { TeamBadge } from './TeamBadge';
 
@@ -17,55 +18,62 @@ interface FeaturedGameStoriesProps {
   onNavigateToTab?: (tab: string) => void;
 }
 
-const LATEST_GAME_ARTICLE_ID = 's4-g58-strykers-dominate-knights-hinton-23';
+const LATEST_GAME_ARTICLE_ID = 's4-g56-vipers-outlast-enterprise-dunleavy-daugherty-41';
+const YOUTUBE_EMBED_URL = 'https://www.youtube.com/embed/kV19hZf5b_g?si=ydxV1QbERRYf_EUh';
 
 const GAME_PHOTOS = [
   {
-    url: '/assets/aistudio/NBA_2K26_for_Xbox_Series_X_S-2026_12_27-08_03_00_6488c67b.png',
-    label: 'A.J. Hinton • 23 PTS',
+    url: '/assets/aistudio/NBA_2K26_for_Xbox_Series_X_S-2026_12_30-02_17_47_01ed7517.png',
+    label: 'Wilkens • 20 & 9',
     caption:
-      'A.J. Hinton (#21) rises for a three-pointer in camo alternates—finishing with 23 points (8-10 FG, 3-3 3PT) in just 18 minutes.',
+      'Grok Wilkens (#36) shoots over triple coverage on his way to 20 points (8-13 FG, 2-3 3PT), 9 rebounds, and 3 blocks as Long Beach extends its winning streak to two.',
   },
   {
-    url: '/assets/aistudio/NBA_2K26_for_Xbox_Series_X_S-2026_12_27-08_03_56_93a770fb.png',
-    label: 'Ray Gamble • 16 PTS',
+    url: '/assets/aistudio/NBA_2K26_for_Xbox_Series_X_S-2026_12_30-02_21_30_6f68ee29.png',
+    label: 'Daugherty • 41 PTS',
     caption:
-      'Ray Gamble (#34) fires over San Francisco’s Damian Gilmore (#11), hitting 4-of-8 from deep with 4 assists and 0 turnovers.',
+      'Carlton Daugherty (#28) erupts for a game-high 41 points (15-27 FG, 7-16 3PT) over Maxwell Mayo (#6), but Long Beach rides balanced scoring and 22-26 FT shooting to an 83-78 win.',
   },
   {
-    url: '/assets/aistudio/NBA_2K26_for_Xbox_Series_X_S-2026_12_27-08_04_27_46b92f7f.png',
-    label: 'Strykers • 10-0 Start',
+    url: '/assets/aistudio/NBA_2K26_for_Xbox_Series_X_S-2026_12_30-02_19_24_ef53c418.png',
+    label: 'Atgusanas • Debut',
     caption:
-      'San Diego unveiled its orange-and-black camo alternates on its home floor, cruising wire-to-wire to a perfect 10-0 record.',
+      'Newly acquired Tingus Atgusanas (#11) slams it home in his Golden State Enterprise debut, grabbing a team-high 8 rebounds with 3 assists alongside starter Marc Cannady.',
+  },
+  {
+    url: '/assets/aistudio/NBA_2K26_for_Xbox_Series_X_S-2026_12_30-01_13_49_3fab96cf.png',
+    label: 'Starting Lineups',
+    caption:
+      'Pre-game starting five comparison: Long Beach Vipers (McMahon, Dunleavy, Mayo, McMillian, Wilkens) at Golden State Enterprise (Thompson, Jordan, Daugherty, Atgusanas, Cannady).',
   },
 ];
 
 const QUARTERS = [
-  { period: 'Q1', sf: 12, sds: 24 },
-  { period: 'Q2', sf: 11, sds: 21 },
-  { period: 'Q3', sf: 16, sds: 18 },
-  { period: 'Q4', sf: 14, sds: 11 },
+  { period: 'Q1', lb: 25, gse: 19 },
+  { period: 'Q2', lb: 20, gse: 18 },
+  { period: 'Q3', lb: 15, gse: 22 },
+  { period: 'Q4', lb: 23, gse: 19 },
 ];
 
 const KEY_METRICS = [
-  { label: 'Fast Break Pts', value: '19 - 0', note: 'SDS transition blitz' },
-  { label: '1st Half Shooting', value: '61% FG', note: '45-23 halftime lead' },
-  { label: 'Biggest Lead', value: '28 - 0', note: 'Wire-to-wire win' },
-  { label: 'Turnovers / Blocks', value: '5 TO • 7 BLK', note: 'Forced 10 SF TOs' },
+  { label: 'Free Throws', value: '22-26 (85%)', note: '10-11 in Q4 vs 14-19 GSE' },
+  { label: 'Bench Scoring', value: '21 - 10', note: 'W. Gibson 10 PTS (7 MIN)' },
+  { label: 'Vipers Offense', value: '53% FG • 19 AST', note: '9-21 3PT (43%) • 6 TO' },
+  { label: 'Biggest Lead', value: 'LB +8', note: 'Held off Q3 22-15 push' },
 ];
 
-const STRYKERS_LEADERS = [
-  { name: 'A.J. Hinton', tag: 'POTG', line: '23 PTS (8-10 FG, 3-3 3PT), 4 REB, 1 AST, 1 STL, 1 BLK • 18 MIN' },
-  { name: 'Ray Gamble', line: '16 PTS (6-12 FG, 4-8 3PT), 4 AST, 3 REB, 1 STL, 0 TO • 24 MIN' },
-  { name: 'DeAnte Gray', line: '14 PTS (6-11 FG), 6 REB, 6 AST, 2 BLK • 26 MIN' },
-  { name: 'J. Grantham', line: '7 PTS (3-4 FG), 4 AST, 3 STL, 2 BLK • 16 MIN' },
+const VIPERS_LEADERS = [
+  { name: 'Rickey Dunleavy', tag: 'POTG', line: '26 PTS (6-11 FG, 3-5 3PT), 2 AST, 0 TO • 19 MIN' },
+  { name: 'Grok Wilkens', line: '20 PTS (8-13 FG, 2-3 3PT), 9 REB, 3 BLK, 2 AST • 25 MIN' },
+  { name: 'W. Gibson', line: '10 PTS (3-4 FG, 2-3 3PT), 1 REB, 1 AST • 7 MIN' },
+  { name: 'J.C. McMillian', line: '5 PTS (1-1 3PT), 8 REB, 3 STL, 0 TO • 28 MIN' },
 ];
 
-const KNIGHTS_LEADERS = [
-  { name: 'Damian Gilmore', line: '13 PTS (6-11 FG, 1-2 3PT), 3 AST, 2 BLK, 1 STL • 27 MIN' },
-  { name: 'Erik Higgins', line: '9 PTS (4-4 FG, 1-1 3PT), 4 REB, 2 AST, 1 STL, 0 TO • 22 MIN' },
-  { name: 'Marty Dunn', line: '9 PTS (2-6 FG), 8 REB, 2 BLK, 1 STL • 23 MIN' },
-  { name: 'Gheorghe Stefan', line: '6 PTS (3-8 FG), 2 AST, 1 REB • 18 MIN' },
+const ENTERPRISE_LEADERS = [
+  { name: 'Carlton Daugherty', line: '41 PTS (15-27 FG, 7-16 3PT), 1 REB, 1 AST • 28 MIN' },
+  { name: 'Jud Thompson', line: '9 PTS (4-10 FG, 1-2 3PT), 2 REB, 3 AST • 24 MIN' },
+  { name: 'Marc Cannady', line: '8 PTS (3-4 FG), 4 REB, 2 AST, 1 STL, 1 BLK • 25 MIN' },
+  { name: 'Tingus Atgusanas', line: '3 PTS (1-1 FG), 8 REB, 3 AST, 1 STL, 0 TO • 25 MIN' },
 ];
 
 export const FeaturedGameStories: React.FC<FeaturedGameStoriesProps> = ({
@@ -74,6 +82,7 @@ export const FeaturedGameStories: React.FC<FeaturedGameStoriesProps> = ({
   onNavigateToTab,
 }) => {
   const [activePhotoIndex, setActivePhotoIndex] = useState(0);
+  const [showVideo, setShowVideo] = useState(false);
   const activePhoto = GAME_PHOTOS[activePhotoIndex];
 
   return (
@@ -86,14 +95,14 @@ export const FeaturedGameStories: React.FC<FeaturedGameStoriesProps> = ({
               <Flame size={18} />
             </span>
             <h2 className="text-xl sm:text-2xl font-black text-white tracking-tight">
-              Latest Game: Dec 23 San Francisco Knights @ San Diego Strykers
+              Latest Headline: Dec 23 Long Beach Vipers @ Golden State Enterprise
             </h2>
             <span className="text-xs font-mono font-bold uppercase tracking-wider bg-amber-500/20 text-amber-300 px-2.5 py-0.5 rounded-full border border-amber-500/30">
               FINAL • SEASON 4
             </span>
           </div>
           <p className="text-xs sm:text-sm text-slate-400">
-            Unbeaten San Diego rolls wire-to-wire to 10-0 behind A.J. Hinton’s 23 points in 18 minutes and a 19-0 fast-break showcase.
+            Rickey Dunleavy (26 PTS) and Grok Wilkens (20 PTS, 9 REB, 3 BLK) outlast Carlton Daugherty’s 41-point burst to spoil Enterprise’s new-look frontcourt debuts.
           </p>
         </div>
 
@@ -126,56 +135,103 @@ export const FeaturedGameStories: React.FC<FeaturedGameStoriesProps> = ({
       {/* Lead Game Card */}
       <article className="bg-slate-900/95 border border-amber-500/35 ring-1 ring-amber-500/15 rounded-3xl overflow-hidden shadow-2xl">
         <div className="grid grid-cols-1 lg:grid-cols-12">
-          {/* Left Column: Action Photography Showcase */}
+          {/* Left Column: Action Photography & YouTube Highlight Showcase */}
           <div className="lg:col-span-7 bg-slate-950 border-b lg:border-b-0 lg:border-r border-slate-800 flex flex-col justify-between">
-            <div
-              onClick={() => onNavigateToNews(LATEST_GAME_ARTICLE_ID)}
-              className="relative aspect-[16/10] w-full overflow-hidden bg-slate-950 cursor-pointer group"
-            >
-              <img
-                src={activePhoto.url}
-                alt={activePhoto.caption}
-                className="w-full h-full object-cover object-center transition-transform duration-500 group-hover:scale-[1.02]"
-              />
-              <div className="absolute inset-0 bg-gradient-to-t from-slate-950 via-slate-950/20 to-slate-950/35" />
-
-              {/* Top Overlay Tags */}
-              <div className="absolute top-3.5 left-3.5 right-3.5 flex items-center justify-between gap-2">
-                <span className="text-[10px] font-mono font-black uppercase tracking-wider px-2.5 py-1 rounded-full bg-amber-500 text-slate-950 shadow">
-                  DEC 23 • SAN DIEGO HOME WIN
-                </span>
-                <span className="text-[10px] font-mono font-bold px-2.5 py-1 rounded-full bg-slate-950/85 text-amber-300 border border-amber-500/40 shadow">
-                  STRYKERS 10-0
-                </span>
+            {showVideo ? (
+              <div className="relative aspect-[16/10] w-full bg-black">
+                <iframe
+                  className="w-full h-full"
+                  src={YOUTUBE_EMBED_URL}
+                  title="Long Beach Vipers vs Golden State Enterprise — YouTube Highlights"
+                  frameBorder="0"
+                  allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                  referrerPolicy="strict-origin-when-cross-origin"
+                  allowFullScreen
+                />
               </div>
+            ) : (
+              <div
+                onClick={() => onNavigateToNews(LATEST_GAME_ARTICLE_ID)}
+                className="relative aspect-[16/10] w-full overflow-hidden bg-slate-950 cursor-pointer group"
+              >
+                <img
+                  src={activePhoto.url}
+                  alt={activePhoto.caption}
+                  className="w-full h-full object-cover object-center transition-transform duration-500 group-hover:scale-[1.02]"
+                />
+                <div className="absolute inset-0 bg-gradient-to-t from-slate-950 via-slate-950/20 to-slate-950/35" />
 
-              {/* Bottom Caption */}
-              <div className="absolute bottom-3.5 left-4 right-4">
-                <p className="text-xs sm:text-sm text-slate-100 font-semibold leading-snug drop-shadow">
-                  {activePhoto.caption}
-                </p>
+                {/* Top Overlay Tags */}
+                <div className="absolute top-3.5 left-3.5 right-3.5 flex items-center justify-between gap-2">
+                  <span className="text-[10px] font-mono font-black uppercase tracking-wider px-2.5 py-1 rounded-full bg-amber-500 text-slate-950 shadow">
+                    DEC 23 • VIPERS ROAD WIN
+                  </span>
+                  <button
+                    type="button"
+                    onClick={(e) => {
+                      e.stopPropagation();
+                      setShowVideo(true);
+                    }}
+                    className="text-[10px] font-mono font-black px-2.5 py-1 rounded-full bg-red-600 hover:bg-red-500 text-white shadow flex items-center gap-1 transition-colors cursor-pointer"
+                  >
+                    <Play size={10} className="fill-white" />
+                    <span>Watch Game Video</span>
+                  </button>
+                </div>
+
+                {/* Bottom Caption */}
+                <div className="absolute bottom-3.5 left-4 right-4">
+                  <p className="text-xs sm:text-sm text-slate-100 font-semibold leading-snug drop-shadow">
+                    {activePhoto.caption}
+                  </p>
+                </div>
               </div>
-            </div>
+            )}
 
             {/* Thumbnail Strip */}
             <div className="p-3 sm:p-4 bg-slate-950/90 border-t border-slate-800/80">
-              <div className="flex items-center justify-between gap-2 mb-2.5">
+              <div className="flex items-center justify-between gap-2 mb-2.5 flex-wrap">
                 <span className="text-[10px] font-mono font-bold uppercase tracking-wider text-slate-400 flex items-center gap-1.5">
                   <Camera size={12} className="text-amber-400" />
-                  Game Photography (Camo Alternates)
+                  Game Photography &amp; Full Broadcast
                 </span>
-                <span className="text-[10px] font-mono text-slate-500">
-                  {activePhotoIndex + 1} / {GAME_PHOTOS.length}
-                </span>
+                <div className="flex items-center gap-1.5">
+                  <button
+                    type="button"
+                    onClick={() => setShowVideo(false)}
+                    className={`px-2 py-0.5 rounded-lg text-[10px] font-mono font-bold transition-colors cursor-pointer border ${
+                      !showVideo
+                        ? 'bg-amber-500/20 text-amber-300 border-amber-500/40'
+                        : 'bg-slate-900 text-slate-400 border-slate-800 hover:text-white'
+                    }`}
+                  >
+                    Photos ({activePhotoIndex + 1}/{GAME_PHOTOS.length})
+                  </button>
+                  <button
+                    type="button"
+                    onClick={() => setShowVideo(true)}
+                    className={`px-2 py-0.5 rounded-lg text-[10px] font-mono font-bold transition-colors cursor-pointer border flex items-center gap-1 ${
+                      showVideo
+                        ? 'bg-red-600 text-white border-red-500'
+                        : 'bg-slate-900 text-red-400 border-red-900/60 hover:bg-red-950/60'
+                    }`}
+                  >
+                    <Play size={9} className="fill-current" />
+                    <span>Video</span>
+                  </button>
+                </div>
               </div>
-              <div className="grid grid-cols-3 gap-2.5">
+              <div className="grid grid-cols-2 sm:grid-cols-4 gap-2">
                 {GAME_PHOTOS.map((photo, idx) => (
                   <button
                     key={photo.url}
                     type="button"
-                    onClick={() => setActivePhotoIndex(idx)}
+                    onClick={() => {
+                      setActivePhotoIndex(idx);
+                      setShowVideo(false);
+                    }}
                     className={`relative rounded-xl overflow-hidden border transition-all cursor-pointer group ${
-                      idx === activePhotoIndex
+                      !showVideo && idx === activePhotoIndex
                         ? 'border-amber-400 ring-2 ring-amber-400/30'
                         : 'border-slate-800 hover:border-slate-600 opacity-75 hover:opacity-100'
                     }`}
@@ -202,48 +258,48 @@ export const FeaturedGameStories: React.FC<FeaturedGameStoriesProps> = ({
               {/* Matchup Scoreboard */}
               <div className="bg-slate-950/85 border border-slate-800 rounded-2xl p-4 space-y-3.5">
                 <div className="flex items-center justify-between gap-2">
-                  {/* Away: San Francisco Knights */}
+                  {/* Away: Long Beach Vipers */}
                   <button
                     type="button"
-                    onClick={() => onSelectTeam && onSelectTeam('san-francisco-knights')}
+                    onClick={() => onSelectTeam && onSelectTeam('long-beach-vipers')}
                     className="flex items-center gap-2.5 text-left group cursor-pointer min-w-0"
                   >
-                    <TeamBadge teamId="san-francisco-knights" size="md" />
+                    <TeamBadge teamId="long-beach-vipers" size="md" />
                     <div className="min-w-0">
-                      <div className="text-[10px] font-mono font-bold uppercase text-slate-500">
-                        Away • 1-10
+                      <div className="text-[10px] font-mono font-bold uppercase text-amber-400">
+                        Away • 2-6 (W2)
                       </div>
-                      <div className="text-xs sm:text-sm font-black text-slate-300 group-hover:text-amber-300 transition-colors truncate">
-                        San Francisco Knights
+                      <div className="text-xs sm:text-sm font-black text-white group-hover:text-amber-300 transition-colors truncate">
+                        Long Beach Vipers
                       </div>
                     </div>
                   </button>
-                  <span className="text-2xl sm:text-3xl font-black font-mono text-slate-400 shrink-0">
-                    53
+                  <span className="text-2xl sm:text-3xl font-black font-mono text-amber-400 shrink-0">
+                    83
                   </span>
                 </div>
 
                 <div className="border-t border-slate-800/80" />
 
                 <div className="flex items-center justify-between gap-2">
-                  {/* Home: San Diego Strykers */}
+                  {/* Home: Golden State Enterprise */}
                   <button
                     type="button"
-                    onClick={() => onSelectTeam && onSelectTeam('san-diego-strykers')}
+                    onClick={() => onSelectTeam && onSelectTeam('golden-state-enterprise')}
                     className="flex items-center gap-2.5 text-left group cursor-pointer min-w-0"
                   >
-                    <TeamBadge teamId="san-diego-strykers" size="md" />
+                    <TeamBadge teamId="golden-state-enterprise" size="md" />
                     <div className="min-w-0">
-                      <div className="text-[10px] font-mono font-bold uppercase text-amber-400">
-                        Home • 10-0 (#1)
+                      <div className="text-[10px] font-mono font-bold uppercase text-slate-500">
+                        Home • 3-5 (L4)
                       </div>
-                      <div className="text-xs sm:text-sm font-black text-white group-hover:text-amber-300 transition-colors truncate">
-                        San Diego Strykers
+                      <div className="text-xs sm:text-sm font-black text-slate-300 group-hover:text-amber-300 transition-colors truncate">
+                        Golden State Enterprise
                       </div>
                     </div>
                   </button>
-                  <span className="text-2xl sm:text-3xl font-black font-mono text-amber-400 shrink-0">
-                    74
+                  <span className="text-2xl sm:text-3xl font-black font-mono text-slate-400 shrink-0">
+                    78
                   </span>
                 </div>
 
@@ -258,21 +314,21 @@ export const FeaturedGameStories: React.FC<FeaturedGameStoriesProps> = ({
                     ))}
                     <span className="text-amber-400">T</span>
                   </div>
-                  <div className="grid grid-cols-6 text-center text-xs font-mono text-slate-400 mt-1">
-                    <span className="text-left font-bold">SF</span>
+                  <div className="grid grid-cols-6 text-center text-xs font-mono text-white mt-1">
+                    <span className="text-left font-black text-amber-400">LB</span>
                     {QUARTERS.map((q) => (
-                      <span key={`sf-${q.period}`}>{q.sf}</span>
-                    ))}
-                    <span className="font-bold text-slate-300">53</span>
-                  </div>
-                  <div className="grid grid-cols-6 text-center text-xs font-mono text-white mt-0.5">
-                    <span className="text-left font-black text-amber-400">SDS</span>
-                    {QUARTERS.map((q) => (
-                      <span key={`sds-${q.period}`} className="font-bold">
-                        {q.sds}
+                      <span key={`lb-${q.period}`} className="font-bold">
+                        {q.lb}
                       </span>
                     ))}
-                    <span className="font-black text-amber-400">74</span>
+                    <span className="font-black text-amber-400">83</span>
+                  </div>
+                  <div className="grid grid-cols-6 text-center text-xs font-mono text-slate-400 mt-0.5">
+                    <span className="text-left font-bold">GSE</span>
+                    {QUARTERS.map((q) => (
+                      <span key={`gse-${q.period}`}>{q.gse}</span>
+                    ))}
+                    <span className="font-bold text-slate-300">78</span>
                   </div>
                 </div>
               </div>
@@ -283,10 +339,10 @@ export const FeaturedGameStories: React.FC<FeaturedGameStoriesProps> = ({
                   onClick={() => onNavigateToNews(LATEST_GAME_ARTICLE_ID)}
                   className="text-lg sm:text-xl font-black text-white leading-snug hover:text-amber-400 transition-colors cursor-pointer"
                 >
-                  Hinton Drops 23 in 18 Minutes as Strykers Roll to 10-0 Over Knights 74-53
+                  Dunleavy (26) &amp; Wilkens (20/9) Spoil Enterprise’s New-Look Debuts in 83-78 Road Win
                 </h3>
                 <p className="text-xs sm:text-sm text-slate-300 leading-relaxed">
-                  San Diego blitzed San Francisco 45-23 in the first half on 61% shooting, never trailed once, and dominated transition 19-0 behind A.J. Hinton (8-10 FG, 3-3 3PT), Ray Gamble (16 PTS, 4 3PM), and DeAnte Gray (14/6/6).
+                  Long Beach shot 53% from the field, won the bench battle 21-10, and buried 10-of-11 fourth-quarter free throws to hold off Carlton Daugherty’s 41 points in Tingus Atgusanas and Marc Cannady’s Golden State debuts.
                 </p>
               </div>
 
@@ -337,11 +393,11 @@ export const FeaturedGameStories: React.FC<FeaturedGameStoriesProps> = ({
           <div className="p-4 sm:p-5 border-b md:border-b-0 md:border-r border-slate-800 space-y-2.5">
             <div className="flex items-center justify-between">
               <span className="text-[11px] font-mono font-black uppercase tracking-wider text-amber-400">
-                San Diego Strykers Standouts (50% FG • 18 AST • 5 TO)
+                Long Beach Vipers Standouts (53% FG • 22-26 FT • 19 AST)
               </span>
             </div>
             <div className="space-y-1.5">
-              {STRYKERS_LEADERS.map((p) => (
+              {VIPERS_LEADERS.map((p) => (
                 <div key={p.name} className="flex flex-col sm:flex-row sm:items-baseline justify-between gap-1 text-xs">
                   <span className="font-bold text-white flex items-center gap-1.5 shrink-0">
                     {p.name}
@@ -362,11 +418,11 @@ export const FeaturedGameStories: React.FC<FeaturedGameStoriesProps> = ({
           <div className="p-4 sm:p-5 space-y-2.5">
             <div className="flex items-center justify-between">
               <span className="text-[11px] font-mono font-black uppercase tracking-wider text-slate-300">
-                San Francisco Knights Standouts (42% FG • 34 REB • 32 Paint)
+                Golden State Enterprise Standouts (49% FG • 10-25 3PT • 30 Paint)
               </span>
             </div>
             <div className="space-y-1.5">
-              {KNIGHTS_LEADERS.map((p) => (
+              {ENTERPRISE_LEADERS.map((p) => (
                 <div key={p.name} className="flex flex-col sm:flex-row sm:items-baseline justify-between gap-1 text-xs">
                   <span className="font-bold text-slate-200 shrink-0">{p.name}</span>
                   <span className="text-[11px] font-mono text-slate-400 sm:text-right">

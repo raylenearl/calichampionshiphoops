@@ -257,7 +257,7 @@ export const StatLeadersView: React.FC<StatLeadersViewProps> = ({
       // SEASON 4 (Reconciled with Official League BPG Report Dec 13 & Verified Box Scores Through Dec 23)
       4: {
         points: [
-          { rank: 1, name: 'Carlton Daugherty', team: 'Golden State Enterprise', teamId: 'golden-state-enterprise', position: 'SF', value: '23.9 PPG', subText: '7/7 GP • 167 PTS • 2.9 3PM/G • GSE Leading Scorer', playerId: getPlayerId('Carlton Daugherty'), badge: 'Scoring Leader' },
+          { rank: 1, name: 'Carlton Daugherty', team: 'Golden State Enterprise', teamId: 'golden-state-enterprise', position: 'SF', value: '26.0 PPG', subText: '8/8 GP • 208 PTS • 3.4 3PM/G (incl. 41 PTS Dec 23)', playerId: getPlayerId('Carlton Daugherty'), badge: 'Scoring Leader' },
           { rank: 2, name: 'Andor Marai', team: 'California Reds', teamId: 'california-reds', position: 'C', value: '21.0 PPG', subText: '13/13 GP • Official • 11.5 RPG • .663 FG% • 1.7 SPG', playerId: getPlayerId('Andor Marai'), badge: 'Official' },
           { rank: 3, name: 'A.J. Hinton', team: 'San Diego Strykers', teamId: 'san-diego-strykers', position: 'SG', value: '19.6 PPG', subText: '10/10 GP • 196 PTS • 3.4 3PM/G • 2.2 SPG (incl. 23 Dec 23)', playerId: getPlayerId('A.J. Hinton') },
           { rank: 4, name: 'Jamar Dean', team: 'Oakland Renegades', teamId: 'oakland-renegades', position: 'SG', value: '19.6 PPG', subText: '9/9 GP • 176 PTS • 3.9 APG • 1.8 SPG (incl. Dec 22)', playerId: getPlayerId('Jamar Dean') },
@@ -294,7 +294,7 @@ export const StatLeadersView: React.FC<StatLeadersViewProps> = ({
         ],
         fgm: [
           { rank: 1, name: 'Andor Marai', team: 'California Reds', teamId: 'california-reds', position: 'C', value: '8.5 FGM', subText: '13/13 GP • 111/179 FG logged • 21.0 PPG (Official)', playerId: getPlayerId('Andor Marai'), badge: 'FGM Leader' },
-          { rank: 2, name: 'Carlton Daugherty', team: 'Golden State Enterprise', teamId: 'golden-state-enterprise', position: 'SF', value: '7.0 FGM', subText: '7/7 GP • 49 FGM logged • 23.9 PPG', playerId: getPlayerId('Carlton Daugherty') },
+          { rank: 2, name: 'Carlton Daugherty', team: 'Golden State Enterprise', teamId: 'golden-state-enterprise', position: 'SF', value: '8.0 FGM', subText: '8/8 GP • 64 FGM logged • 26.0 PPG (incl. 15 FGM Dec 23)', playerId: getPlayerId('Carlton Daugherty') },
           { rank: 3, name: 'Jamar Dean', team: 'Oakland Renegades', teamId: 'oakland-renegades', position: 'SG', value: '6.8 FGM', subText: '9/9 GP • 61 FGM logged • 19.6 PPG (incl. Dec 22)', playerId: getPlayerId('Jamar Dean') },
           { rank: 4, name: 'Adrian Pognotti', team: 'Sacramento Stallions', teamId: 'sacramento-stallions', position: 'C', value: '6.8 FGM', subText: '10/10 GP • 68 FGM logged • 17.5 PPG (incl. Dec 18 & 22)', playerId: getPlayerId('Adrian Pognotti') },
           { rank: 5, name: 'Lloyd Boomer', team: 'Fresno Mad Dogs', teamId: 'fresno-mad-dogs', position: 'PG', value: '6.8 FGM', subText: '12/12 GP • 82 FGM logged • 18.0 PPG', playerId: getPlayerId('Lloyd Boomer') },
@@ -308,8 +308,8 @@ export const StatLeadersView: React.FC<StatLeadersViewProps> = ({
         ],
         threeMade: [
           { rank: 1, name: 'A.J. Hinton', team: 'San Diego Strykers', teamId: 'san-diego-strykers', position: 'SG', value: '3.4 3PM', subText: '10/10 GP • 34 3PM logged (.618 3PT% in 8g logged)', playerId: getPlayerId('A.J. Hinton'), badge: '3PM Leader' },
-          { rank: 2, name: 'Jack McMichael Jr.', team: 'Los Angeles Dynamics', teamId: 'los-angeles-dynamics', position: 'PG', value: '2.9 3PM', subText: '9/11 GP logged • 26 3PM logged', playerId: getPlayerId('Jack McMichael Jr.') },
-          { rank: 3, name: 'Carlton Daugherty', team: 'Golden State Enterprise', teamId: 'golden-state-enterprise', position: 'SF', value: '2.9 3PM', subText: '7/7 GP • 20 3PM logged (.476 3PT% in 5g logged)', playerId: getPlayerId('Carlton Daugherty') },
+          { rank: 2, name: 'Carlton Daugherty', team: 'Golden State Enterprise', teamId: 'golden-state-enterprise', position: 'SF', value: '3.4 3PM', subText: '8/8 GP • 27 3PM logged (.466 3PT% in 6g logged • incl. 7 Dec 23)', playerId: getPlayerId('Carlton Daugherty') },
+          { rank: 3, name: 'Jack McMichael Jr.', team: 'Los Angeles Dynamics', teamId: 'los-angeles-dynamics', position: 'PG', value: '2.9 3PM', subText: '9/11 GP logged • 26 3PM logged', playerId: getPlayerId('Jack McMichael Jr.') },
           { rank: 4, name: 'Kirk Barnes', team: 'San Diego Sabrewolves', teamId: 'san-diego-sabrewolves', position: 'PG', value: '2.6 3PM', subText: '7/7 GP • 18 3PM logged (.462 3PT% in 6g logged)', playerId: getPlayerId('Kirk Barnes') },
           { rank: 5, name: 'Stan Roberts', team: 'California Reds', teamId: 'california-reds', position: 'SG', value: '1.8 3PM', subText: '6/13 GP logged • 11 3PM logged', playerId: getPlayerId('Stan Roberts') },
         ],
@@ -326,7 +326,7 @@ export const StatLeadersView: React.FC<StatLeadersViewProps> = ({
           { rank: 3, name: 'A.J. Hinton', team: 'San Diego Strykers', teamId: 'san-diego-strykers', position: 'SG', value: '.618 3PT%', subText: '34/55 3PT (8/10 GP logged • incl. 3/3 Dec 23)', playerId: getPlayerId('A.J. Hinton') },
           { rank: 4, name: 'Stan Roberts', team: 'California Reds', teamId: 'california-reds', position: 'SG', value: '.579 3PT%', subText: '11/19 3PT (4/13 GP logged)', playerId: getPlayerId('Stan Roberts') },
           { rank: 5, name: 'Luke Davidson', team: 'Fresno Mad Dogs', teamId: 'fresno-mad-dogs', position: 'SF/PF', value: '.526 3PT%', subText: '10/19 3PT (6/12 GP logged)', playerId: getPlayerId('Luke Davidson') },
-          { rank: 6, name: 'Carlton Daugherty', team: 'Golden State Enterprise', teamId: 'golden-state-enterprise', position: 'SF', value: '.476 3PT%', subText: '20/42 3PT (5/7 GP logged)', playerId: getPlayerId('Carlton Daugherty') },
+          { rank: 6, name: 'Carlton Daugherty', team: 'Golden State Enterprise', teamId: 'golden-state-enterprise', position: 'SF', value: '.466 3PT%', subText: '27/58 3PT (6/8 GP logged • incl. 7/16 Dec 23)', playerId: getPlayerId('Carlton Daugherty') },
           { rank: 7, name: 'Kirk Barnes', team: 'San Diego Sabrewolves', teamId: 'san-diego-sabrewolves', position: 'PG', value: '.462 3PT%', subText: '18/39 3PT (6/7 GP logged)', playerId: getPlayerId('Kirk Barnes') },
         ],
         ftm: [
