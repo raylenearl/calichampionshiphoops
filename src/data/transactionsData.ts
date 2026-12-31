@@ -313,7 +313,7 @@ export const TRANSACTIONS_DATA: Transaction[] = [
   {
     id: 's4-trade-reds-mad-dogs',
     season: 4,
-    date: '12/25/2029',
+    date: '12/25/S4',
     type: 'trade',
     title: 'Christmas Day Swap: Reds Acquire Luke Davidson (79 OVR) for Jacob Gordon & Casey Gibson',
     teams: [
@@ -327,7 +327,7 @@ export const TRANSACTIONS_DATA: Transaction[] = [
   {
     id: 's4-trade-mad-dogs-admirals',
     season: 4,
-    date: '12/18/2029',
+    date: '12/18/S4',
     type: 'trade',
     title: 'Mad Dogs & Admirals Complete Four-Player Swap (Clay May ↔ Donnell Wingate)',
     teams: [
@@ -341,7 +341,7 @@ export const TRANSACTIONS_DATA: Transaction[] = [
   {
     id: 's4-trade-sabrewolves-enterprise',
     season: 4,
-    date: '12/18/2029',
+    date: '12/18/S4',
     type: 'trade',
     title: 'BLOCKBUSTER: Sabrewolves Acquire Cameron Barkley (88 OVR) for Tingus Atgusanas',
     teams: [
@@ -355,7 +355,7 @@ export const TRANSACTIONS_DATA: Transaction[] = [
   {
     id: 's4-resigning-vipers-simunic',
     season: 4,
-    date: '12/03/2029',
+    date: '12/03/S4',
     type: 'resigning',
     title: 'Long Beach Vipers Re-Sign PG Sarunas Simunic',
     teams: [{ id: 'long-beach-vipers', name: 'Long Beach Vipers' }],
@@ -365,7 +365,7 @@ export const TRANSACTIONS_DATA: Transaction[] = [
   {
     id: 's4-signing-enterprise-dantley',
     season: 4,
-    date: '12/03/2029',
+    date: '12/03/S4',
     type: 'signing',
     title: 'Golden State Enterprise Sign SG Theodore Dantley',
     teams: [{ id: 'golden-state-enterprise', name: 'Golden State Enterprise' }],
@@ -375,7 +375,7 @@ export const TRANSACTIONS_DATA: Transaction[] = [
   {
     id: 's4-signing-enterprise-mccloud',
     season: 4,
-    date: '12/03/2029',
+    date: '12/03/S4',
     type: 'signing',
     title: 'Golden State Enterprise Sign PG Brevin McCloud',
     teams: [{ id: 'golden-state-enterprise', name: 'Golden State Enterprise' }],
@@ -385,7 +385,7 @@ export const TRANSACTIONS_DATA: Transaction[] = [
   {
     id: 's4-signing-reds-morales',
     season: 4,
-    date: '12/03/2029',
+    date: '12/03/S4',
     type: 'signing',
     title: 'California Reds Sign SG Leandro Morales',
     teams: [{ id: 'california-reds', name: 'California Reds' }],
@@ -395,7 +395,7 @@ export const TRANSACTIONS_DATA: Transaction[] = [
   {
     id: 's4-signing-reds-morgan',
     season: 4,
-    date: '12/03/2029',
+    date: '12/03/S4',
     type: 'signing',
     title: 'California Reds Sign PG J.J. Morgan',
     teams: [{ id: 'california-reds', name: 'California Reds' }],
@@ -405,7 +405,7 @@ export const TRANSACTIONS_DATA: Transaction[] = [
   {
     id: 's4-signing-admirals-may',
     season: 4,
-    date: '12/03/2029',
+    date: '12/03/S4',
     type: 'signing',
     title: 'Anaheim Admirals Sign PF Clay May',
     teams: [{ id: 'anaheim-admirals', name: 'Anaheim Admirals' }],
@@ -415,7 +415,7 @@ export const TRANSACTIONS_DATA: Transaction[] = [
   {
     id: 's4-signing-admirals-udoh',
     season: 4,
-    date: '12/03/2029',
+    date: '12/03/S4',
     type: 'signing',
     title: 'Anaheim Admirals Sign SF Ekpe Udoh',
     teams: [{ id: 'anaheim-admirals', name: 'Anaheim Admirals' }],
@@ -425,7 +425,7 @@ export const TRANSACTIONS_DATA: Transaction[] = [
   {
     id: 's4-signing-admirals-carlson',
     season: 4,
-    date: '12/03/2029',
+    date: '12/03/S4',
     type: 'signing',
     title: 'Anaheim Admirals Sign SG Leslie Carlson',
     teams: [{ id: 'anaheim-admirals', name: 'Anaheim Admirals' }],
@@ -435,7 +435,7 @@ export const TRANSACTIONS_DATA: Transaction[] = [
   {
     id: 's4-signing-stallions-hubbard',
     season: 4,
-    date: '12/03/2029',
+    date: '12/03/S4',
     type: 'signing',
     title: 'Sacramento Stallions Sign SF Archie Hubbard',
     teams: [{ id: 'sacramento-stallions', name: 'Sacramento Stallions' }],
@@ -445,7 +445,7 @@ export const TRANSACTIONS_DATA: Transaction[] = [
   {
     id: 's4-signing-stallions-brooks',
     season: 4,
-    date: '12/03/2029',
+    date: '12/03/S4',
     type: 'signing',
     title: 'Sacramento Stallions Sign SF D.J. Brooks',
     teams: [{ id: 'sacramento-stallions', name: 'Sacramento Stallions' }],
@@ -456,7 +456,7 @@ export const TRANSACTIONS_DATA: Transaction[] = [
   {
     id: 's4-signing-knights-yi',
     season: 4,
-    date: '12/03/2029',
+    date: '12/03/S4',
     type: 'signing',
     title: 'San Francisco Knights Sign PF Tienchung Yi',
     teams: [{ id: 'san-francisco-knights', name: 'San Francisco Knights' }],
@@ -466,7 +466,7 @@ export const TRANSACTIONS_DATA: Transaction[] = [
   {
     id: 's4-signing-knights-christie',
     season: 4,
-    date: '12/03/2029',
+    date: '12/03/S4',
     type: 'signing',
     title: 'San Francisco Knights Sign PF Randy Christie',
     teams: [{ id: 'san-francisco-knights', name: 'San Francisco Knights' }],
@@ -476,7 +476,7 @@ export const TRANSACTIONS_DATA: Transaction[] = [
   {
     id: 's4-resigning-knights-tinsley',
     season: 4,
-    date: '12/03/2029',
+    date: '12/03/S4',
     type: 'resigning',
     title: 'San Francisco Knights Re-Sign PF Martin Tinsley',
     teams: [{ id: 'san-francisco-knights', name: 'San Francisco Knights' }],
@@ -486,7 +486,7 @@ export const TRANSACTIONS_DATA: Transaction[] = [
   {
     id: 's4-signing-strykers-akyel',
     season: 4,
-    date: '12/03/2029',
+    date: '12/03/S4',
     type: 'signing',
     title: 'San Diego Strykers Sign SG Hasan Akyel',
     teams: [{ id: 'san-diego-strykers', name: 'San Diego Strykers' }],
@@ -496,7 +496,7 @@ export const TRANSACTIONS_DATA: Transaction[] = [
   {
     id: 's4-signing-strykers-haywood',
     season: 4,
-    date: '12/03/2029',
+    date: '12/03/S4',
     type: 'signing',
     title: 'San Diego Strykers Sign PG Alan Haywood',
     teams: [{ id: 'san-diego-strykers', name: 'San Diego Strykers' }],
@@ -506,7 +506,7 @@ export const TRANSACTIONS_DATA: Transaction[] = [
   {
     id: 's4-signing-tigersharks-hanson',
     season: 4,
-    date: '12/01/2029',
+    date: '12/01/S4',
     type: 'signing',
     title: 'San Jose Tigersharks Sign PG Speedy Hanson',
     teams: [{ id: 'san-jose-tigersharks', name: 'San Jose Tigersharks' }],
@@ -517,7 +517,7 @@ export const TRANSACTIONS_DATA: Transaction[] = [
   {
     id: 's4-signing-enterprise-drew',
     season: 4,
-    date: '11/30/2029',
+    date: '11/30/S4',
     type: 'signing',
     title: 'Golden State Enterprise Sign C Jud Drew',
     teams: [{ id: 'golden-state-enterprise', name: 'Golden State Enterprise' }],
@@ -528,7 +528,7 @@ export const TRANSACTIONS_DATA: Transaction[] = [
   {
     id: 's4-signing-reds-gibson',
     season: 4,
-    date: '11/29/2029',
+    date: '11/29/S4',
     type: 'signing',
     title: 'California Reds Sign PG Casey Gibson',
     teams: [{ id: 'california-reds', name: 'California Reds' }],
@@ -539,7 +539,7 @@ export const TRANSACTIONS_DATA: Transaction[] = [
   {
     id: 's4-waiver-knights-sloan',
     season: 4,
-    date: '11/28/2029',
+    date: '11/28/S4',
     type: 'waiver',
     title: 'San Francisco Knights Waive PF Austin Sloan',
     teams: [{ id: 'san-francisco-knights', name: 'San Francisco Knights' }],
@@ -549,7 +549,7 @@ export const TRANSACTIONS_DATA: Transaction[] = [
   {
     id: 's4-waiver-stallions-yorke',
     season: 4,
-    date: '11/28/2029',
+    date: '11/28/S4',
     type: 'waiver',
     title: 'Sacramento Stallions Waive SF Walter Yorke',
     teams: [{ id: 'sacramento-stallions', name: 'Sacramento Stallions' }],
@@ -559,7 +559,7 @@ export const TRANSACTIONS_DATA: Transaction[] = [
   {
     id: 's4-waiver-mad-dogs-drew',
     season: 4,
-    date: '11/28/2029',
+    date: '11/28/S4',
     type: 'waiver',
     title: 'Fresno Mad Dogs Waive C Jud Drew',
     teams: [{ id: 'fresno-mad-dogs', name: 'Fresno Mad Dogs' }],
@@ -569,7 +569,7 @@ export const TRANSACTIONS_DATA: Transaction[] = [
   {
     id: 's4-signing-knights-coleman',
     season: 4,
-    date: '11/27/2029',
+    date: '11/27/S4',
     type: 'signing',
     title: 'San Francisco Knights Sign SG Rolando Coleman',
     teams: [{ id: 'san-francisco-knights', name: 'San Francisco Knights' }],
@@ -579,7 +579,7 @@ export const TRANSACTIONS_DATA: Transaction[] = [
   {
     id: 's4-waiver-dynamics-coleman',
     season: 4,
-    date: '11/26/2029',
+    date: '11/26/S4',
     type: 'waiver',
     title: 'Los Angeles Dynamics Waive SG Rolando Coleman',
     teams: [{ id: 'los-angeles-dynamics', name: 'Los Angeles Dynamics' }],
@@ -589,7 +589,7 @@ export const TRANSACTIONS_DATA: Transaction[] = [
   {
     id: 's4-signing-george',
     season: 4,
-    date: '11/26/2029',
+    date: '11/26/S4',
     type: 'signing',
     title: 'Los Angeles Dynamics Sign SG Ronnie George',
     teams: [{ id: 'los-angeles-dynamics', name: 'Los Angeles Dynamics' }],
@@ -600,7 +600,7 @@ export const TRANSACTIONS_DATA: Transaction[] = [
   {
     id: 's4-signing-reynolds',
     season: 4,
-    date: '11/26/2029',
+    date: '11/26/S4',
     type: 'signing',
     title: 'San Diego Strykers Sign C Edmond Reynolds',
     teams: [{ id: 'san-diego-strykers', name: 'San Diego Strykers' }],
@@ -610,7 +610,7 @@ export const TRANSACTIONS_DATA: Transaction[] = [
   {
     id: 's4-resigning-yorke',
     season: 4,
-    date: '11/25/2029',
+    date: '11/25/S4',
     type: 'resigning',
     title: 'Sacramento Stallions Re-Sign SF Walter Yorke',
     teams: [{ id: 'sacramento-stallions', name: 'Sacramento Stallions' }],
@@ -620,7 +620,7 @@ export const TRANSACTIONS_DATA: Transaction[] = [
   {
     id: 's4-signing-perry',
     season: 4,
-    date: '11/22/2029',
+    date: '11/22/S4',
     type: 'signing',
     title: 'Oakland Renegades Sign Center Shaun Perry',
     teams: [{ id: 'oakland-renegades', name: 'Oakland Renegades' }],
@@ -630,7 +630,7 @@ export const TRANSACTIONS_DATA: Transaction[] = [
   {
     id: 's4-signing-clayton',
     season: 4,
-    date: '11/19/2029',
+    date: '11/19/S4',
     type: 'signing',
     title: 'Golden State Enterprise Sign SF Tommy Clayton',
     teams: [{ id: 'golden-state-enterprise', name: 'Golden State Enterprise' }],
@@ -641,7 +641,7 @@ export const TRANSACTIONS_DATA: Transaction[] = [
   {
     id: 's4-signing-neal',
     season: 4,
-    date: '11/19/2029',
+    date: '11/19/S4',
     type: 'signing',
     title: 'San Jose Tigersharks Sign SG Alvin Neal',
     teams: [{ id: 'san-jose-tigersharks', name: 'San Jose Tigersharks' }],
@@ -651,7 +651,7 @@ export const TRANSACTIONS_DATA: Transaction[] = [
   {
     id: 's4-signing-hood',
     season: 4,
-    date: '11/19/2029',
+    date: '11/19/S4',
     type: 'signing',
     title: 'San Diego Sabrewolves Sign PF Kurt Hood',
     teams: [{ id: 'san-diego-sabrewolves', name: 'San Diego Sabrewolves' }],
@@ -661,7 +661,7 @@ export const TRANSACTIONS_DATA: Transaction[] = [
   {
     id: 's4-signing-best',
     season: 4,
-    date: '11/19/2029',
+    date: '11/19/S4',
     type: 'signing',
     title: 'San Diego Strykers Sign SG Ben Best',
     teams: [{ id: 'san-diego-strykers', name: 'San Diego Strykers' }],
@@ -671,7 +671,7 @@ export const TRANSACTIONS_DATA: Transaction[] = [
   {
     id: 's4-signing-franklin-winston',
     season: 4,
-    date: '11/19/2029',
+    date: '11/19/S4',
     type: 'signing',
     title: 'San Jose Tigersharks Sign PF/C Franklin Winston',
     teams: [{ id: 'san-jose-tigersharks', name: 'San Jose Tigersharks' }],
@@ -682,7 +682,7 @@ export const TRANSACTIONS_DATA: Transaction[] = [
   {
     id: 's4-waiver-brady',
     season: 4,
-    date: '11/19/2029',
+    date: '11/19/S4',
     type: 'waiver',
     title: 'Golden State Enterprise Waive Center Damian Brady',
     teams: [{ id: 'golden-state-enterprise', name: 'Golden State Enterprise' }],
@@ -692,7 +692,7 @@ export const TRANSACTIONS_DATA: Transaction[] = [
   {
     id: 's4-waiver-felder',
     season: 4,
-    date: '11/19/2029',
+    date: '11/19/S4',
     type: 'waiver',
     title: 'San Diego Strykers Waive Center Lowell Felder',
     teams: [{ id: 'san-diego-strykers', name: 'San Diego Strykers' }],
@@ -702,7 +702,7 @@ export const TRANSACTIONS_DATA: Transaction[] = [
   {
     id: 's4-waiver-miller',
     season: 4,
-    date: '11/19/2029',
+    date: '11/19/S4',
     type: 'waiver',
     title: 'Fresno Mad Dogs Waive PG Chucky Miller',
     teams: [{ id: 'fresno-mad-dogs', name: 'Fresno Mad Dogs' }],
@@ -712,7 +712,7 @@ export const TRANSACTIONS_DATA: Transaction[] = [
   {
     id: 's4-waiver-bates',
     season: 4,
-    date: '11/19/2029',
+    date: '11/19/S4',
     type: 'waiver',
     title: 'Fresno Mad Dogs Waive SG Ronny Bates',
     teams: [{ id: 'fresno-mad-dogs', name: 'Fresno Mad Dogs' }],
@@ -722,7 +722,7 @@ export const TRANSACTIONS_DATA: Transaction[] = [
   {
     id: 's4-waiver-akyel',
     season: 4,
-    date: '11/19/2029',
+    date: '11/19/S4',
     type: 'waiver',
     title: 'San Francisco Knights Waive SG Hasan Akyel',
     teams: [{ id: 'san-francisco-knights', name: 'San Francisco Knights' }],
@@ -732,7 +732,7 @@ export const TRANSACTIONS_DATA: Transaction[] = [
   {
     id: 's4-waiver-mad-dogs-washington',
     season: 4,
-    date: '11/09/2029',
+    date: '11/09/S4',
     type: 'waiver',
     title: 'Fresno Mad Dogs Waive PG Glen Washington Jr.',
     teams: [{ id: 'fresno-mad-dogs', name: 'Fresno Mad Dogs' }],
@@ -742,7 +742,7 @@ export const TRANSACTIONS_DATA: Transaction[] = [
   {
     id: 's4-waiver-knights-hicks',
     season: 4,
-    date: '11/09/2029',
+    date: '11/09/S4',
     type: 'waiver',
     title: 'San Francisco Knights Waive PG Irv Hicks',
     teams: [{ id: 'san-francisco-knights', name: 'San Francisco Knights' }],
@@ -752,7 +752,7 @@ export const TRANSACTIONS_DATA: Transaction[] = [
   {
     id: 's4-signing-hubbard',
     season: 4,
-    date: '10/30/2029',
+    date: '10/30/S4',
     type: 'signing',
     title: 'Anaheim Admirals Sign SF/SG Archie Hubbard',
     teams: [{ id: 'anaheim-admirals', name: 'Anaheim Admirals' }],
@@ -762,7 +762,7 @@ export const TRANSACTIONS_DATA: Transaction[] = [
   {
     id: 's4-signing-t-dantley',
     season: 4,
-    date: '10/30/2029',
+    date: '10/30/S4',
     type: 'signing',
     title: 'Anaheim Admirals Sign SG/SF Theodore Dantley',
     teams: [{ id: 'anaheim-admirals', name: 'Anaheim Admirals' }],
@@ -772,7 +772,7 @@ export const TRANSACTIONS_DATA: Transaction[] = [
   {
     id: 's4-signing-christie',
     season: 4,
-    date: '10/30/2029',
+    date: '10/30/S4',
     type: 'signing',
     title: 'Anaheim Admirals Sign PF/SF Randy Christie',
     teams: [{ id: 'anaheim-admirals', name: 'Anaheim Admirals' }],
@@ -782,7 +782,7 @@ export const TRANSACTIONS_DATA: Transaction[] = [
   {
     id: 's4-signing-theus',
     season: 4,
-    date: '10/29/2029',
+    date: '10/29/S4',
     type: 'signing',
     title: 'Oakland Renegades Sign PG/SG Rudy Theus',
     teams: [{ id: 'oakland-renegades', name: 'Oakland Renegades' }],
@@ -792,7 +792,7 @@ export const TRANSACTIONS_DATA: Transaction[] = [
   {
     id: 's4-signing-woods',
     season: 4,
-    date: '10/29/2029',
+    date: '10/29/S4',
     type: 'signing',
     title: 'Oakland Renegades Sign SF Andrew Woods',
     teams: [{ id: 'oakland-renegades', name: 'Oakland Renegades' }],
@@ -802,7 +802,7 @@ export const TRANSACTIONS_DATA: Transaction[] = [
   {
     id: 's4-signing-moon',
     season: 4,
-    date: '10/29/2029',
+    date: '10/29/S4',
     type: 'signing',
     title: 'Oakland Renegades Sign PG Jaycee Moon',
     teams: [{ id: 'oakland-renegades', name: 'Oakland Renegades' }],
@@ -812,7 +812,7 @@ export const TRANSACTIONS_DATA: Transaction[] = [
   {
     id: 's4-signing-cannady',
     season: 4,
-    date: '10/29/2029',
+    date: '10/29/S4',
     type: 'signing',
     title: 'California Reds Sign PG Ernest Cannady',
     teams: [{ id: 'california-reds', name: 'California Reds' }],
@@ -822,7 +822,7 @@ export const TRANSACTIONS_DATA: Transaction[] = [
   {
     id: 's4-signing-simunic',
     season: 4,
-    date: '10/28/2029',
+    date: '10/28/S4',
     type: 'signing',
     title: 'Long Beach Vipers Sign PG Sarunas Simunic',
     teams: [{ id: 'long-beach-vipers', name: 'Long Beach Vipers' }],
@@ -832,7 +832,7 @@ export const TRANSACTIONS_DATA: Transaction[] = [
   {
     id: 's4-signing-carlson',
     season: 4,
-    date: '10/28/2029',
+    date: '10/28/S4',
     type: 'signing',
     title: 'Golden State Enterprise Sign SG/SF Leslie Carlson',
     teams: [{ id: 'golden-state-enterprise', name: 'Golden State Enterprise' }],
@@ -842,7 +842,7 @@ export const TRANSACTIONS_DATA: Transaction[] = [
   {
     id: 's4-signing-haywood',
     season: 4,
-    date: '10/28/2029',
+    date: '10/28/S4',
     type: 'signing',
     title: 'Golden State Enterprise Sign PG/SG Alan Haywood',
     teams: [{ id: 'golden-state-enterprise', name: 'Golden State Enterprise' }],
@@ -852,7 +852,7 @@ export const TRANSACTIONS_DATA: Transaction[] = [
   {
     id: 's4-signing-may',
     season: 4,
-    date: '10/27/2029',
+    date: '10/27/S4',
     type: 'signing',
     title: 'San Diego Sabrewolves Sign SF Randolph May',
     teams: [{ id: 'san-diego-sabrewolves', name: 'San Diego Sabrewolves' }],
@@ -862,7 +862,7 @@ export const TRANSACTIONS_DATA: Transaction[] = [
   {
     id: 's4-signing-mccloud',
     season: 4,
-    date: '10/26/2029',
+    date: '10/26/S4',
     type: 'signing',
     title: 'Long Beach Vipers Sign PG Brevin McCloud',
     teams: [{ id: 'long-beach-vipers', name: 'Long Beach Vipers' }],
@@ -872,7 +872,7 @@ export const TRANSACTIONS_DATA: Transaction[] = [
   {
     id: 's4-signing-lopez',
     season: 4,
-    date: '10/26/2029',
+    date: '10/26/S4',
     type: 'signing',
     title: 'Long Beach Vipers Sign SG Felipe Lopez',
     teams: [{ id: 'long-beach-vipers', name: 'Long Beach Vipers' }],
@@ -882,7 +882,7 @@ export const TRANSACTIONS_DATA: Transaction[] = [
   {
     id: 's4-signing-jefferies',
     season: 4,
-    date: '10/23/2029',
+    date: '10/23/S4',
     type: 'signing',
     title: 'San Jose Tigersharks Sign SG Darnell Jefferies',
     teams: [{ id: 'san-jose-tigersharks', name: 'San Jose Tigersharks' }],
@@ -892,7 +892,7 @@ export const TRANSACTIONS_DATA: Transaction[] = [
   {
     id: 's4-signing-moor',
     season: 4,
-    date: '10/23/2029',
+    date: '10/23/S4',
     type: 'signing',
     title: 'San Jose Tigersharks Sign PG Cam Moor',
     teams: [{ id: 'san-jose-tigersharks', name: 'San Jose Tigersharks' }],
@@ -902,7 +902,7 @@ export const TRANSACTIONS_DATA: Transaction[] = [
   {
     id: 's4-signing-felder',
     season: 4,
-    date: '10/23/2029',
+    date: '10/23/S4',
     type: 'resigning',
     title: 'San Diego Strykers Re-Sign C Lowell Felder',
     teams: [{ id: 'san-diego-strykers', name: 'San Diego Strykers' }],
@@ -912,7 +912,7 @@ export const TRANSACTIONS_DATA: Transaction[] = [
   {
     id: 's4-signing-winston',
     season: 4,
-    date: '10/23/2029',
+    date: '10/23/S4',
     type: 'signing',
     title: 'San Diego Strykers Sign SG Alan Winston',
     teams: [{ id: 'san-diego-strykers', name: 'San Diego Strykers' }],
@@ -922,7 +922,7 @@ export const TRANSACTIONS_DATA: Transaction[] = [
   {
     id: 's4-signing-brooks',
     season: 4,
-    date: '10/22/2029',
+    date: '10/22/S4',
     type: 'signing',
     title: 'California Reds Sign PG Dan Brooks Jr.',
     teams: [{ id: 'california-reds', name: 'California Reds' }],
@@ -932,7 +932,7 @@ export const TRANSACTIONS_DATA: Transaction[] = [
   {
     id: 's4-signing-coleman',
     season: 4,
-    date: '10/21/2029',
+    date: '10/21/S4',
     type: 'signing',
     title: 'Los Angeles Dynamics Sign SG Rolando Coleman',
     teams: [{ id: 'los-angeles-dynamics', name: 'Los Angeles Dynamics' }],
@@ -942,7 +942,7 @@ export const TRANSACTIONS_DATA: Transaction[] = [
   {
     id: 's4-signing-morales',
     season: 4,
-    date: '10/21/2029',
+    date: '10/21/S4',
     type: 'signing',
     title: 'Los Angeles Dynamics Sign SG Leandro Morales',
     teams: [{ id: 'los-angeles-dynamics', name: 'Los Angeles Dynamics' }],
@@ -952,7 +952,7 @@ export const TRANSACTIONS_DATA: Transaction[] = [
   {
     id: 's4-signing-miller',
     season: 4,
-    date: '10/21/2029',
+    date: '10/21/S4',
     type: 'signing',
     title: 'Fresno Mad Dogs Sign PG Chucky Miller',
     teams: [{ id: 'fresno-mad-dogs', name: 'Fresno Mad Dogs' }],
@@ -962,7 +962,7 @@ export const TRANSACTIONS_DATA: Transaction[] = [
   {
     id: 's4-signing-chapman',
     season: 4,
-    date: '10/20/2029',
+    date: '10/20/S4',
     type: 'signing',
     title: 'Golden State Enterprise Sign PG Benjamin Chapman',
     teams: [{ id: 'golden-state-enterprise', name: 'Golden State Enterprise' }],
@@ -972,7 +972,7 @@ export const TRANSACTIONS_DATA: Transaction[] = [
   {
     id: 's4-signing-dunn',
     season: 4,
-    date: '10/19/2029',
+    date: '10/19/S4',
     type: 'signing',
     title: 'San Francisco Knights Sign C Marty Dunn',
     teams: [{ id: 'san-francisco-knights', name: 'San Francisco Knights' }],
@@ -982,7 +982,7 @@ export const TRANSACTIONS_DATA: Transaction[] = [
   {
     id: 's4-signing-yorke',
     season: 4,
-    date: '10/18/2029',
+    date: '10/18/S4',
     type: 'signing',
     title: 'Sacramento Stallions Sign SF Walter Yorke',
     teams: [{ id: 'sacramento-stallions', name: 'Sacramento Stallions' }],
@@ -992,7 +992,7 @@ export const TRANSACTIONS_DATA: Transaction[] = [
   {
     id: 's4-coach-terrell',
     season: 4,
-    date: '10/17/2029',
+    date: '10/17/S4',
     type: 'coaching',
     title: 'Golden State Enterprise Hire Assistant Head Coach Craig Terrell',
     teams: [{ id: 'golden-state-enterprise', name: 'Golden State Enterprise' }],
@@ -1002,7 +1002,7 @@ export const TRANSACTIONS_DATA: Transaction[] = [
   {
     id: 's4-signing-iverson',
     season: 4,
-    date: '10/17/2029',
+    date: '10/17/S4',
     type: 'resigning',
     title: 'Sabrewolves Lock Up SF Garrison Iverson on 4-Year Deal',
     teams: [{ id: 'san-diego-sabrewolves', name: 'San Diego Sabrewolves' }],
@@ -1013,7 +1013,7 @@ export const TRANSACTIONS_DATA: Transaction[] = [
   {
     id: 's4-signing-pognotti',
     season: 4,
-    date: '10/15/2029',
+    date: '10/15/S4',
     type: 'signing',
     title: 'Adrian Pognotti Signs 4-Year, $171.87M Mega-Deal with Sacramento Stallions',
     teams: [
@@ -1027,7 +1027,7 @@ export const TRANSACTIONS_DATA: Transaction[] = [
   {
     id: 's4-signing-galloway',
     season: 4,
-    date: '10/15/2029',
+    date: '10/15/S4',
     type: 'signing',
     title: 'Johnny Galloway Returns to San Diego Strykers on 4-Year, $171.87M Contract',
     teams: [{ id: 'san-diego-strykers', name: 'San Diego Strykers' }],
@@ -1038,7 +1038,7 @@ export const TRANSACTIONS_DATA: Transaction[] = [
   {
     id: 's4-coach-underwood',
     season: 4,
-    date: '10/10/2029',
+    date: '10/10/S4',
     type: 'coaching',
     title: 'Jacob Underwood Defects to San Diego Sabrewolves',
     teams: [
@@ -1052,7 +1052,7 @@ export const TRANSACTIONS_DATA: Transaction[] = [
   {
     id: 's4-coach-saunders',
     season: 4,
-    date: '10/10/2029',
+    date: '10/10/S4',
     type: 'coaching',
     title: 'Adam Saunders Named Head Coach of SD Strykers',
     teams: [{ id: 'san-diego-strykers', name: 'San Diego Strykers' }],
@@ -1062,7 +1062,7 @@ export const TRANSACTIONS_DATA: Transaction[] = [
   {
     id: 's4-coach-splitter',
     season: 4,
-    date: '10/08/2029',
+    date: '10/08/S4',
     type: 'coaching',
     title: 'Pooh Splitter Hired as Head Coach of Los Angeles Dynamics',
     teams: [
@@ -1076,7 +1076,7 @@ export const TRANSACTIONS_DATA: Transaction[] = [
   {
     id: 's4-coach-roberts',
     season: 4,
-    date: '10/06/2029',
+    date: '10/06/S4',
     type: 'coaching',
     title: 'Stretch Roberts Returns as Long Beach Vipers Head Coach',
     teams: [{ id: 'long-beach-vipers', name: 'Long Beach Vipers' }],
@@ -1086,7 +1086,7 @@ export const TRANSACTIONS_DATA: Transaction[] = [
   {
     id: 's4-coach-flores',
     season: 4,
-    date: '10/05/2029',
+    date: '10/05/S4',
     type: 'coaching',
     title: 'Ronnie Flores Named Head Coach of Fresno Mad Dogs',
     teams: [{ id: 'fresno-mad-dogs', name: 'Fresno Mad Dogs' }],
@@ -1096,7 +1096,7 @@ export const TRANSACTIONS_DATA: Transaction[] = [
   {
     id: 's4-coach-zimmerman',
     season: 4,
-    date: '10/04/2029',
+    date: '10/04/S4',
     type: 'coaching',
     title: 'Wyatt Zimmerman Hired by Golden State Enterprise',
     teams: [{ id: 'golden-state-enterprise', name: 'Golden State Enterprise' }],
@@ -1105,7 +1105,7 @@ export const TRANSACTIONS_DATA: Transaction[] = [
   {
     id: 's4-coach-goodwin',
     season: 4,
-    date: '10/03/2029',
+    date: '10/03/S4',
     type: 'coaching',
     title: 'Carson Goodwin Named Head Coach of Oakland Renegades',
     teams: [{ id: 'oakland-renegades', name: 'Oakland Renegades' }],
@@ -1114,7 +1114,7 @@ export const TRANSACTIONS_DATA: Transaction[] = [
   {
     id: 's4-coach-randle',
     season: 4,
-    date: '10/02/2029',
+    date: '10/02/S4',
     type: 'coaching',
     title: 'Zack Randle Hired by San Francisco Knights',
     teams: [{ id: 'san-francisco-knights', name: 'San Francisco Knights' }],

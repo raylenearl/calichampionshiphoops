@@ -1393,7 +1393,7 @@ export const CCH_NEWS_ARTICLES: CCHNewsArticle[] = [
     quotes: [
       {
         speaker: 'California Reds',
-        title: 'Official Team Statement • Nov 29, 2029',
+        title: 'Official Team Statement • Nov 29, Season 4',
         quote: 'It\'s a done deal, folks! Casey Gibson is joining us on a 1yr/$1.45M deal. Welcome!',
       },
       {
