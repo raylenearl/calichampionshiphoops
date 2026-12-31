@@ -311,9 +311,23 @@ export const TRANSACTIONS_DATA: Transaction[] = [
   },
   // --- SEASON 4 TRANSACTIONS & SIGNINGS (Latest on top) ---
   {
+    id: 's4-trade-reds-mad-dogs',
+    season: 4,
+    date: '12/25/2029',
+    type: 'trade',
+    title: 'Christmas Day Swap: Reds Acquire Luke Davidson (79 OVR) for Jacob Gordon & Casey Gibson',
+    teams: [
+      { id: 'california-reds', name: 'California Reds' },
+      { id: 'fresno-mad-dogs', name: 'Fresno Mad Dogs' },
+    ],
+    description: 'The California Reds traded power forward Jacob Gordon (77 OVR) and point guard Casey Gibson (76 OVR) to the Fresno Mad Dogs in exchange for small forward Luke Davidson (79 OVR) and shooting guard Steven Henderson Sr. (72 OVR).',
+    impact: 'Davidson steps straight into California’s starting small forward spot alongside Andor Marai and Donald Rodman, while Fresno gains a 3.0 APG playmaker in Gibson and frontcourt muscle in Gordon.',
+    highlight: true,
+  },
+  {
     id: 's4-trade-mad-dogs-admirals',
     season: 4,
-    date: '12/21/2029',
+    date: '12/18/2029',
     type: 'trade',
     title: 'Mad Dogs & Admirals Complete Four-Player Swap (Clay May ↔ Donnell Wingate)',
     teams: [
@@ -327,7 +341,7 @@ export const TRANSACTIONS_DATA: Transaction[] = [
   {
     id: 's4-trade-sabrewolves-enterprise',
     season: 4,
-    date: '12/21/2029',
+    date: '12/18/2029',
     type: 'trade',
     title: 'BLOCKBUSTER: Sabrewolves Acquire Cameron Barkley (88 OVR) for Tingus Atgusanas',
     teams: [
@@ -335,7 +349,7 @@ export const TRANSACTIONS_DATA: Transaction[] = [
       { id: 'golden-state-enterprise', name: 'Golden State Enterprise' },
     ],
     description: 'The San Diego Sabrewolves traded power forward Tingus Atgusanas (81 OVR, 1 yr/$37.00M expiring) and center Marc Cannady to Golden State Enterprise in exchange for former DPOY center Cameron Barkley (88 OVR, 4 yrs/$171.87M) and power forward Ralph Gilyard.',
-    impact: 'Pairs Barkley with 93 OVR Andre Creek and 93 OVR Kirk Barnes in San Diego while saving Golden State $2.97M in net salary and opening long-term cap flexibility.',
+    impact: 'Pairs Barkley with 93 OVR Andre Creek and 94 OVR Kirk Barnes in San Diego while saving Golden State $2.97M in net salary and opening long-term cap flexibility.',
     highlight: true,
   },
   {

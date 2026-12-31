@@ -22,6 +22,7 @@ import {
   Award,
   Hash,
   Quote,
+  BarChart3,
 } from 'lucide-react';
 
 interface OpeningDayRostersViewProps {
@@ -49,7 +50,7 @@ export const OpeningDayRostersView: React.FC<OpeningDayRostersViewProps> = ({
   const [selectedRatingTier, setSelectedRatingTier] = useState<string>('all');
   const [searchQuery, setSearchQuery] = useState<string>('');
   const [viewMode, setViewMode] = useState<'cards' | 'table' | 'spotlight'>('cards');
-  const [sortField, setSortField] = useState<'ovr' | 'name' | 'age' | 'number'>('ovr');
+  const [sortField, setSortField] = useState<'lineup' | 'ovr' | 'name' | 'age' | 'number'>('lineup');
   const [sortAsc, setSortAsc] = useState<boolean>(false);
 
   // Flatten all 132 Season 4 players into a searchable list
@@ -130,10 +131,15 @@ export const OpeningDayRostersView: React.FC<OpeningDayRostersViewProps> = ({
   ]);
 
   // Sorted players
+  const roleWeight = (role?: string) => (role === 'Starter' ? 0 : role === 'Bench' ? 1 : 2);
+
   const sortedPlayers = useMemo(() => {
     return [...filteredPlayers].sort((a, b) => {
       let comparison = 0;
-      if (sortField === 'ovr') {
+      if (sortField === 'lineup') {
+        const rw = roleWeight(a.role) - roleWeight(b.role);
+        comparison = rw !== 0 ? rw : (b.ovr || 0) - (a.ovr || 0);
+      } else if (sortField === 'ovr') {
         comparison = (b.ovr || 0) - (a.ovr || 0);
       } else if (sortField === 'name') {
         comparison = a.name.localeCompare(b.name);
@@ -194,20 +200,20 @@ export const OpeningDayRostersView: React.FC<OpeningDayRostersViewProps> = ({
 
         <div className="relative z-10 flex flex-col md:flex-row md:items-center justify-between gap-6">
           <div className="space-y-2">
-            <div className="flex items-center gap-2">
+            <div className="flex items-center gap-2 flex-wrap">
               <span className="px-3 py-1 bg-amber-500/20 text-amber-400 border border-amber-500/30 rounded-full text-xs font-black tracking-wider uppercase flex items-center gap-1.5 shadow-sm">
                 <Sparkles size={13} />
-                Official Season 4
+                Updated Dec 25 • Season 4
               </span>
               <span className="px-3 py-1 bg-slate-800 text-slate-300 rounded-full text-xs font-bold border border-slate-700">
                 12 Teams • {allS4Players.length} Players
               </span>
             </div>
             <h2 className="text-2xl sm:text-4xl font-black text-white tracking-tight">
-              Season 4 Opening Day Rosters
+              Season 4 Full Rosters &amp; Team Stat Leaders
             </h2>
             <p className="text-xs sm:text-sm text-slate-300 max-w-3xl leading-relaxed font-normal">
-              Complete official rosters, player ratings, jersey numbers, physical measurables, college origins, and coaching staffs for all 12 CCH franchises heading into the Season 4 tip-off.
+              Complete updated projected starting lineups, bench rotations, player ratings, injury designations, and official five-category team stat leaders (PPG, APG, RPG, BPG, SPG) for all 12 CCH franchises.
             </p>
           </div>
 
@@ -414,7 +420,8 @@ export const OpeningDayRostersView: React.FC<OpeningDayRostersViewProps> = ({
               value={`${sortField}-${sortAsc ? 'asc' : 'desc'}`}
               onChange={(e) => {
                 const val = e.target.value;
-                if (val === 'ovr-desc') { setSortField('ovr'); setSortAsc(false); }
+                if (val === 'lineup-desc') { setSortField('lineup'); setSortAsc(false); }
+                else if (val === 'ovr-desc') { setSortField('ovr'); setSortAsc(false); }
                 else if (val === 'ovr-asc') { setSortField('ovr'); setSortAsc(true); }
                 else if (val === 'number-asc') { setSortField('number'); setSortAsc(true); }
                 else if (val === 'number-desc') { setSortField('number'); setSortAsc(false); }
@@ -425,6 +432,7 @@ export const OpeningDayRostersView: React.FC<OpeningDayRostersViewProps> = ({
               }}
               className="w-full bg-slate-950 border border-amber-500/40 rounded-xl px-2.5 py-1.5 text-xs text-amber-300 focus:outline-none focus:border-amber-400 font-semibold"
             >
+              <option value="lineup-desc">Lineup: Starters First</option>
               <option value="ovr-desc">Rating: High to Low</option>
               <option value="ovr-asc">Rating: Low to High</option>
               <option value="number-asc">Jersey #: Low to High (#0 → #99)</option>
@@ -538,7 +546,9 @@ export const OpeningDayRostersView: React.FC<OpeningDayRostersViewProps> = ({
               })
               .sort((a, b) => {
                 let comparison = 0;
-                if (sortField === 'ovr') {
+                if (sortField === 'lineup') {
+                  return 0; // Preserve exact projected Starting 5 -> Bench -> Injured order
+                } else if (sortField === 'ovr') {
                   comparison = (b.ovr || 0) - (a.ovr || 0);
                 } else if (sortField === 'name') {
                   comparison = a.name.localeCompare(b.name);
@@ -638,6 +648,44 @@ export const OpeningDayRostersView: React.FC<OpeningDayRostersViewProps> = ({
                   </div>
                 </div>
 
+                {/* Official Team Stat Leaders Strip */}
+                {roster.teamStatLeaders && (
+                  <div className="px-4 sm:px-6 py-3 bg-slate-950/80 border-b border-slate-800/80">
+                    <div className="flex items-center gap-1.5 mb-2">
+                      <BarChart3 size={12} className="text-amber-400" />
+                      <span className="text-[10px] font-black uppercase tracking-widest text-slate-400">
+                        Season 4 Team Stat Leaders
+                      </span>
+                    </div>
+                    <div className="grid grid-cols-2 sm:grid-cols-5 gap-2">
+                      {[
+                        { label: 'PPG', entry: roster.teamStatLeaders.ppg, accent: 'text-amber-400' },
+                        { label: 'APG', entry: roster.teamStatLeaders.apg, accent: 'text-sky-400' },
+                        { label: 'RPG', entry: roster.teamStatLeaders.rpg, accent: 'text-emerald-400' },
+                        { label: 'BPG', entry: roster.teamStatLeaders.bpg, accent: 'text-purple-400' },
+                        { label: 'SPG', entry: roster.teamStatLeaders.spg, accent: 'text-rose-400' },
+                      ].map((stat) => (
+                        <div
+                          key={stat.label}
+                          className="bg-slate-900/90 border border-slate-800/90 rounded-xl px-2.5 py-1.5 flex items-center justify-between gap-2"
+                        >
+                          <div className="min-w-0">
+                            <span className="text-[9px] font-black uppercase tracking-wider text-slate-500 block">
+                              {stat.label}
+                            </span>
+                            <span className="text-[11px] font-bold text-slate-200 truncate block">
+                              {stat.entry.player}
+                            </span>
+                          </div>
+                          <span className={`text-sm font-black font-mono shrink-0 ${stat.accent}`}>
+                            {stat.entry.value}
+                          </span>
+                        </div>
+                      ))}
+                    </div>
+                  </div>
+                )}
+
                 {/* Player Grid inside Team Card */}
                 <div className="p-4 sm:p-6 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-3">
                   {matchingPlayers.map((player, idx) => {
@@ -645,17 +693,21 @@ export const OpeningDayRostersView: React.FC<OpeningDayRostersViewProps> = ({
                     const isSuperstar = (player.ovr || 0) >= 90;
                     const isAllStar = (player.ovr || 0) >= 80 && (player.ovr || 0) < 90;
                     const isWaived = player.status === 'Waived';
+                    const isInjured = player.role === 'Injured' || player.status === 'Injured';
+                    const isStarter = player.role === 'Starter';
 
                     return (
                       <div
                         key={idx}
                         className={`p-3.5 rounded-2xl border transition-all flex flex-col justify-between gap-2.5 shadow-sm hover:-translate-y-0.5 ${
-                          isWaived
-                            ? 'bg-rose-950/10 border-rose-500/30 opacity-80'
+                          isWaived || isInjured
+                            ? 'bg-rose-950/15 border-rose-500/35'
                             : isSuperstar
                             ? 'bg-gradient-to-br from-amber-950/40 via-slate-950 to-slate-900 border-amber-500/50 shadow-amber-500/5'
                             : isAllStar
                             ? 'bg-gradient-to-br from-emerald-950/30 via-slate-950 to-slate-900 border-emerald-500/30'
+                            : isStarter
+                            ? 'bg-slate-950 border-amber-500/25 hover:border-amber-500/40'
                             : 'bg-slate-950 border-slate-800/80 hover:border-slate-700'
                         }`}
                       >
@@ -667,17 +719,38 @@ export const OpeningDayRostersView: React.FC<OpeningDayRostersViewProps> = ({
                             </span>
                             <div className="min-w-0">
                               <h4 className="font-black text-white text-xs sm:text-sm truncate flex items-center gap-1.5">
-                                <span>{player.name}</span>
+                                <span className="truncate">{player.name}</span>
                                 {isWaived && (
                                   <span className="px-1.5 py-0.5 rounded text-[8px] font-black uppercase tracking-wider bg-rose-500/20 text-rose-300 border border-rose-500/40 shrink-0">
                                     WAIVED
                                   </span>
                                 )}
+                                {isInjured && (
+                                  <span className="px-1.5 py-0.5 rounded text-[8px] font-black uppercase tracking-wider bg-rose-500/20 text-rose-300 border border-rose-500/40 shrink-0">
+                                    INJ
+                                  </span>
+                                )}
                               </h4>
-                              <div className="flex items-center gap-1.5">
+                              <div className="flex items-center gap-1.5 flex-wrap">
                                 <span className="text-[10px] font-extrabold uppercase text-amber-400">
                                   {player.position}
                                 </span>
+                                {player.role && (
+                                  <>
+                                    <span className="text-slate-600">•</span>
+                                    <span
+                                      className={`text-[9px] font-black uppercase tracking-wider px-1.5 py-0.2 rounded border ${
+                                        isStarter
+                                          ? 'bg-amber-500/15 text-amber-300 border-amber-500/30'
+                                          : isInjured
+                                          ? 'bg-rose-500/15 text-rose-300 border-rose-500/30'
+                                          : 'bg-slate-800/80 text-slate-400 border-slate-700'
+                                      }`}
+                                    >
+                                      {player.role}
+                                    </span>
+                                  </>
+                                )}
                                 <span className="text-slate-600">•</span>
                                 <span
                                   className={`text-[10px] font-bold ${
@@ -917,6 +990,16 @@ export const OpeningDayRostersView: React.FC<OpeningDayRostersViewProps> = ({
                       <td className="py-2.5 px-3.5 font-bold text-white whitespace-nowrap">
                         <span className="flex items-center gap-1.5">
                           <span>{p.name}</span>
+                          {p.role === 'Starter' && (
+                            <span className="px-1.5 py-0.5 rounded text-[8px] font-black uppercase tracking-wider bg-amber-500/15 text-amber-300 border border-amber-500/30">
+                              STARTER
+                            </span>
+                          )}
+                          {(p.role === 'Injured' || p.status === 'Injured') && (
+                            <span className="px-1.5 py-0.5 rounded text-[8px] font-black uppercase tracking-wider bg-rose-500/20 text-rose-300 border border-rose-500/40">
+                              INJ
+                            </span>
+                          )}
                           {p.status === 'Waived' && (
                             <span className="px-1.5 py-0.5 rounded text-[8px] font-black uppercase tracking-wider bg-rose-500/20 text-rose-300 border border-rose-500/40">
                               WAIVED

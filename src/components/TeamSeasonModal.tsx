@@ -4,7 +4,7 @@ import { STANDINGS_S1, STANDINGS_S2, STANDINGS_S3, STANDINGS_S4 } from '../data/
 import { getTeamSeasonRecap } from '../data/teamRecapsData';
 import { SEASON_ROSTERS } from '../data/rostersData';
 import { TeamBadge } from './TeamBadge';
-import { X, Trophy, Award, Calendar, Users, CheckCircle2, Shield, Sparkles, UserCheck, Hash, ArrowUpDown, MapPin } from 'lucide-react';
+import { X, Trophy, Award, Calendar, Users, CheckCircle2, Shield, Sparkles, UserCheck, Hash, ArrowUpDown, MapPin, BarChart3 } from 'lucide-react';
 
 interface TeamSeasonModalProps {
   teamId: string | null;
@@ -18,7 +18,7 @@ export const TeamSeasonModal: React.FC<TeamSeasonModalProps> = ({
   onClose,
 }) => {
   const [selectedSeason, setSelectedSeason] = useState<1 | 2 | 3 | 4>(initialSeason);
-  const [rosterSort, setRosterSort] = useState<'ovr' | 'jersey-asc' | 'jersey-desc' | 'name'>('ovr');
+  const [rosterSort, setRosterSort] = useState<'lineup' | 'ovr' | 'jersey-asc' | 'jersey-desc' | 'name'>('lineup');
 
   useEffect(() => {
     setSelectedSeason(initialSeason);
@@ -80,6 +80,9 @@ export const TeamSeasonModal: React.FC<TeamSeasonModalProps> = ({
 
   const sortedRosterPlayers = useMemo(() => {
     if (!rosterData?.players) return [];
+    if (rosterSort === 'lineup') {
+      return [...rosterData.players];
+    }
     return [...rosterData.players].sort((a, b) => {
       if (rosterSort === 'ovr') {
         return (b.ovr || 0) - (a.ovr || 0);
@@ -267,16 +270,54 @@ export const TeamSeasonModal: React.FC<TeamSeasonModalProps> = ({
                 </div>
               </div>
 
+              {/* Season 4 Team Stat Leaders */}
+              {rosterData?.teamStatLeaders && (
+                <div className="bg-slate-950/90 border border-amber-500/25 p-4 rounded-2xl space-y-2.5">
+                  <div className="flex items-center gap-2 text-amber-400">
+                    <BarChart3 size={15} />
+                    <h4 className="text-xs font-black uppercase tracking-wider text-amber-400">
+                      Season 4 Team Stat Leaders
+                    </h4>
+                  </div>
+                  <div className="grid grid-cols-2 sm:grid-cols-5 gap-2">
+                    {[
+                      { label: 'PPG', entry: rosterData.teamStatLeaders.ppg, accent: 'text-amber-400' },
+                      { label: 'APG', entry: rosterData.teamStatLeaders.apg, accent: 'text-sky-400' },
+                      { label: 'RPG', entry: rosterData.teamStatLeaders.rpg, accent: 'text-emerald-400' },
+                      { label: 'BPG', entry: rosterData.teamStatLeaders.bpg, accent: 'text-purple-400' },
+                      { label: 'SPG', entry: rosterData.teamStatLeaders.spg, accent: 'text-rose-400' },
+                    ].map((stat) => (
+                      <div
+                        key={stat.label}
+                        className="bg-slate-900 border border-slate-800 rounded-xl px-3 py-2 flex items-center justify-between gap-2"
+                      >
+                        <div className="min-w-0">
+                          <span className="text-[9px] font-black uppercase tracking-wider text-slate-500 block">
+                            {stat.label}
+                          </span>
+                          <span className="text-xs font-bold text-slate-200 truncate block">
+                            {stat.entry.player}
+                          </span>
+                        </div>
+                        <span className={`text-sm font-black font-mono shrink-0 ${stat.accent}`}>
+                          {stat.entry.value}
+                        </span>
+                      </div>
+                    ))}
+                  </div>
+                </div>
+              )}
+
               {/* S4 Narrative Box */}
               <div className="bg-slate-950/90 border border-amber-500/20 p-4 sm:p-5 rounded-2xl space-y-2 relative overflow-hidden">
                 <div className="flex items-center gap-2 text-amber-400">
                   <Sparkles size={16} />
                   <h4 className="text-xs font-black uppercase tracking-wider text-amber-400">
-                    Season 4 Opening Day Outlook & Roster Architecture
+                    Season 4 Roster &amp; Rotation Overview
                   </h4>
                 </div>
                 <p className="text-xs sm:text-sm text-slate-300 leading-relaxed">
-                  The {team.name} enter Season 4 under {rosterData?.coach} ({rosterData?.coachTenure}) with an overhauled {rosterData?.players.length || 0}-man active roster. Featuring key franchise anchors and an influx of drafted rookie talent, the team is primed for the 22-game regular season campaign in the {team.conference} Conference.
+                  The {team.name} are led in Season 4 by Head Coach {rosterData?.coach} ({rosterData?.coachTenure}) with an updated {rosterData?.players.length || 0}-player active roster competing in the {team.conference} Conference.
                 </p>
               </div>
             </div>
@@ -421,6 +462,7 @@ export const TeamSeasonModal: React.FC<TeamSeasonModalProps> = ({
                       onChange={(e) => setRosterSort(e.target.value as any)}
                       className="bg-transparent text-xs font-bold text-amber-300 focus:outline-none cursor-pointer"
                     >
+                      <option value="lineup" className="bg-slate-900 text-slate-200">Lineup (Starters First)</option>
                       <option value="ovr" className="bg-slate-900 text-slate-200">Overall Rating (High → Low)</option>
                       <option value="jersey-asc" className="bg-slate-900 text-slate-200">Jersey # (Low → High)</option>
                       <option value="jersey-desc" className="bg-slate-900 text-slate-200">Jersey # (High → Low)</option>
@@ -438,15 +480,17 @@ export const TeamSeasonModal: React.FC<TeamSeasonModalProps> = ({
 
               <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-2.5">
                 {sortedRosterPlayers.map((p, idx) => {
-                  const isRookie = p.seasonYear?.toLowerCase().includes('rookie');
                   const isStar = (p.ovr || 0) >= 90;
                   const isHighOvr = (p.ovr || 0) >= 80 && (p.ovr || 0) < 90;
+                  const isInjured = p.role === 'Injured' || p.status === 'Injured';
 
                   return (
                     <div
                       key={idx}
                       className={`p-3 rounded-2xl border transition-all flex flex-col justify-between gap-2 shadow-sm ${
-                        isStar
+                        isInjured
+                          ? 'bg-rose-950/20 border-rose-500/40'
+                          : isStar
                           ? 'bg-gradient-to-br from-amber-950/40 via-slate-900 to-slate-900 border-amber-500/40 shadow-amber-500/5'
                           : isHighOvr
                           ? 'bg-gradient-to-br from-emerald-950/30 via-slate-900 to-slate-900 border-emerald-500/30'
@@ -461,8 +505,18 @@ export const TeamSeasonModal: React.FC<TeamSeasonModalProps> = ({
                             </span>
                           )}
                           <div className="min-w-0">
-                            <p className="font-black text-slate-100 text-xs flex items-center gap-1.5">
+                            <p className="font-black text-slate-100 text-xs flex items-center gap-1.5 flex-wrap">
                               <span>{p.name}</span>
+                              {p.role === 'Starter' && (
+                                <span className="px-1.5 py-0.2 rounded text-[8px] font-black uppercase tracking-wider bg-amber-500/15 text-amber-300 border border-amber-500/30 shrink-0">
+                                  STARTER
+                                </span>
+                              )}
+                              {isInjured && (
+                                <span className="px-1.5 py-0.2 rounded text-[8px] font-black uppercase tracking-wider bg-rose-500/20 text-rose-300 border border-rose-500/40 shrink-0">
+                                  INJ
+                                </span>
+                              )}
                               {p.status === 'Waived' && (
                                 <span className="px-1.5 py-0.2 rounded text-[8px] font-black uppercase tracking-wider bg-rose-500/20 text-rose-300 border border-rose-500/40 shrink-0">
                                   WAIVED
