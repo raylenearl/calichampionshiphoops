@@ -179,6 +179,7 @@ export const CCH_NEWS_ARTICLES: CCHNewsArticle[] = [
         tag: '38% OAK DEFENSE',
       },
     ],
+    youtubeUrl: 'https://www.youtube.com/embed/rB_OoIF_KRM?si=A0ac1QYfMiWqVaLR',
     teams: {
       team1: 'San Diego Sabrewolves',
       team1Id: 'san-diego-sabrewolves',

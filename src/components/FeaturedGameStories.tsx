@@ -84,6 +84,7 @@ const FEATURED_GAMES: FeaturedGame[] = [
     headline: 'Sabrewolves Hand Renegades First Loss 72-58 Behind Creek’s 21/11 Statement',
     summary:
       'San Diego never trailed in Oakland—shooting 51% FG, owning the glass 36-26, and blitzing Q3 24-17—to stretch its winning streak to five and jump to #3 overall.',
+    youtubeEmbedUrl: 'https://www.youtube.com/embed/rB_OoIF_KRM?si=A0ac1QYfMiWqVaLR',
     away: {
       id: 'san-diego-sabrewolves',
       abbr: 'SD',
