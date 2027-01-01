@@ -107,7 +107,161 @@ export const SEASON_4_POTM: POTMMonth[] = [
 
 export const POTW_WEEKS: POTWWeek[] = [
   // ==========================================
-  // SEASON 4 - WEEK 8 (DEC 3 - DEC 9) [CURRENT LATEST]
+  // SEASON 4 - WEEK 10 (DEC 17 - DEC 23) [CURRENT LATEST]
+  // ==========================================
+  {
+    id: 's4-week-10',
+    season: 4,
+    weekNumber: 10,
+    dateRange: 'Dec 17 – Dec 23',
+    headline: 'Players of the Week: Carlton Daugherty & Andre Creek Take Week 10 Honors',
+    subheadline: 'Golden State rookie Carlton Daugherty erupts for 41 points (7 3PM) for his 3rd S4 award, while San Diego center Andre Creek posts a 19/12/4/4 two-way clinic.',
+    overview: 'The CCH League Office has officially announced the Season 4 Week 10 Players of the Week (Dec 17 – Dec 23). In Northern Cali, Golden State Enterprise rookie phenom Carlton Daugherty captured his third weekly award of Season 4 after torching Long Beach for 41 points (15-27 FG, 7-16 3PT) on Dec 23. In Southern Cali, San Diego Sabrewolves center Andre Creek claimed Week 10 honors following a dominant 19-point (8-10 FG), 12-rebound, 4-steal, 4-block masterpiece in San Diego’s wire-to-wire 62-45 rout of California.',
+    status: 'awarded',
+    newsArticleId: 's4-g57-sabrewolves-stifle-reds-creek-barkley-debut',
+    northernWinner: {
+      player: 'Carlton Daugherty',
+      team: 'Golden State Enterprise',
+      teamId: 'golden-state-enterprise',
+      jersey: '#28',
+      position: 'SF',
+      ovr: 85,
+      conference: 'Northern',
+      record: '3rd S4 POTW',
+      statSummary: '41.0 PPG • 7 3PM • 55.6% FG',
+      keyGame: '41 PTS (15-27 FG, 7-16 3PT) vs Long Beach Vipers (Dec 23)',
+      imageUrl: carltonDaughertyImg,
+      blurb: 'Daugherty delivered his second 40-point eruption of his rookie campaign, pouring in 41 points on 15-of-27 shooting with seven three-pointers to earn his third Northern Cali Player of the Week honor.',
+      stats: [
+        { label: 'PPG', value: '41.0', sub: 'Points Per Game' },
+        { label: 'FG%', value: '55.6%', sub: '15/27 Field Goals' },
+        { label: '3PM', value: '7', sub: '7/16 From Deep' },
+        { label: 'S4 POTW', value: '3x', sub: 'Season 4 Honors' }
+      ]
+    },
+    southernWinner: {
+      player: 'Andre Creek',
+      team: 'San Diego Sabrewolves',
+      teamId: 'san-diego-sabrewolves',
+      jersey: '#45',
+      position: 'C',
+      ovr: 93,
+      conference: 'Southern',
+      record: '1-0 (4th Straight Win)',
+      statSummary: '19.0 PPG • 12.0 RPG • 4.0 SPG • 4.0 BPG • 80% FG',
+      keyGame: '19 PTS (8-10 FG), 12 REB, 4 STL, 4 BLK vs California Reds (62-45 W)',
+      imageUrl: '/assets/aistudio/NBA_2K26_for_Xbox_Series_X_S-2026_12_30-09_10_24_1de66171.png',
+      blurb: 'Creek authored one of the premier two-way stat lines of Season 4—shooting 80% from the floor with 19 points, 12 rebounds, 4 steals, and 4 blocks—to keep San Diego rolling wire-to-wire over California.',
+      stats: [
+        { label: 'PPG', value: '19.0', sub: '8/10 FG (80%)' },
+        { label: 'RPG', value: '12.0', sub: 'Rebounds Per Game' },
+        { label: 'SPG', value: '4.0', sub: 'Steals Per Game' },
+        { label: 'BPG', value: '4.0', sub: 'Blocks Per Game' }
+      ]
+    },
+    honorableMentions: [
+      {
+        player: 'A.J. Hinton',
+        team: 'San Diego Strykers',
+        teamId: 'san-diego-strykers',
+        conference: 'Southern',
+        stat: '23 PTS (8-10 FG, 3-3 3PT) in 18 MIN vs SF (10-0 Streak Record)'
+      },
+      {
+        player: 'Rickey Dunleavy',
+        team: 'Long Beach Vipers',
+        teamId: 'long-beach-vipers',
+        conference: 'Southern',
+        stat: '26 PTS (6-11 FG, 3-5 3PT, 11 FT) in 19 MIN at GSE (83-78 W)'
+      },
+      {
+        player: 'Adrian Pognotti',
+        team: 'Sacramento Stallions',
+        teamId: 'sacramento-stallions',
+        conference: 'Northern',
+        stat: '19 PTS (7-13 FG, 4-4 FT), 6 REB, 1 BLK vs Anaheim (62-53 W)'
+      },
+      {
+        player: 'Ed Burks',
+        team: 'San Francisco Knights',
+        teamId: 'san-francisco-knights',
+        conference: 'Northern',
+        stat: '21 PTS (5 3PM), 3 AST, 2 STL, 0 TO at Fresno (First SF Win)'
+      }
+    ]
+  },
+
+  // ==========================================
+  // SEASON 4 - WEEK 9 (DEC 10 - DEC 16)
+  // ==========================================
+  {
+    id: 's4-week-9',
+    season: 4,
+    weekNumber: 9,
+    dateRange: 'Dec 10 – Dec 16',
+    headline: 'Players of the Week: Adrian Pognotti & Kirk Barnes Dominate Week 9',
+    subheadline: 'Adrian Pognotti powers Sacramento to a 99-92 OT thriller in Northern Cali, while Kirk Barnes detonates for 40 points (8 3PM) in Southern Cali.',
+    overview: 'The CCH League Office named Sacramento Stallions center Adrian Pognotti (Northern Cali) and San Diego Sabrewolves guard Kirk Barnes (Southern Cali) as Season 4 Week 9 Players of the Week (Dec 10 – Dec 16). Pognotti earned his second weekly award of the season with 25 points (8-13 FG, 9-11 FT), 6 rebounds, and 2 steals in Sacramento’s 99-92 overtime victory at Anaheim, while Barnes erupted for 40 points (14-24 FG, 8-16 3PT, 4-4 FT), 9 rebounds, and 4 assists in San Diego’s 80-45 road demolition of Fresno.',
+    status: 'awarded',
+    newsArticleId: 's4-g49-sabrewolves-demolish-mad-dogs-third-straight',
+    northernWinner: {
+      player: 'Adrian Pognotti',
+      team: 'Sacramento Stallions',
+      teamId: 'sacramento-stallions',
+      jersey: '#44',
+      position: 'C',
+      ovr: 86,
+      conference: 'Northern',
+      record: '2nd S4 POTW',
+      statSummary: '25.0 PPG • 6.0 RPG • 2.0 SPG • 61.5% FG',
+      keyGame: '25 PTS (8-13 FG, 9-11 FT), 6 REB, 2 STL at Anaheim (99-92 OT W)',
+      blurb: 'Pognotti anchored the defending champions in Season 4’s highest-scoring contest (191 combined points), bullying the paint and living at the free-throw line (9-11 FT) to carry Sacramento past Anaheim in overtime.',
+      stats: [
+        { label: 'PPG', value: '25.0', sub: 'Points Per Game' },
+        { label: 'FG%', value: '61.5%', sub: '8/13 Field Goals' },
+        { label: 'FT', value: '9/11', sub: '81.8% Free Throws' },
+        { label: 'RPG', value: '6.0', sub: 'Rebounds Per Game' }
+      ]
+    },
+    southernWinner: {
+      player: 'Kirk Barnes',
+      team: 'San Diego Sabrewolves',
+      teamId: 'san-diego-sabrewolves',
+      jersey: '#5',
+      position: 'PG',
+      ovr: 94,
+      conference: 'Southern',
+      record: '6th Career POTW',
+      statSummary: '40.0 PPG • 9.0 RPG • 4.0 APG • 8 3PM • 100% FT',
+      keyGame: '40 PTS (14-24 FG, 8-16 3PT, 4-4 FT), 9 REB (6 OR), 4 AST at Fresno (80-45 W)',
+      blurb: 'Barnes lit up Fresno for 40 points with eight three-pointers, six offensive boards, and four assists as San Diego rolled wire-to-wire for its third straight victory.',
+      stats: [
+        { label: 'PPG', value: '40.0', sub: '14/24 FG (58.3%)' },
+        { label: '3PM', value: '8', sub: '8/16 From Deep' },
+        { label: 'RPG', value: '9.0', sub: '6 Offensive Boards' },
+        { label: 'APG', value: '4.0', sub: 'Assists Per Game' }
+      ]
+    },
+    honorableMentions: [
+      {
+        player: 'Grok Wilkens',
+        team: 'Long Beach Vipers',
+        teamId: 'long-beach-vipers',
+        conference: 'Southern',
+        stat: '21 PTS (8-14 FG, 3-5 3PT), 6 REB at LA (First LB Win, 79-70)'
+      },
+      {
+        player: 'A. Neal',
+        team: 'San Jose Tigersharks',
+        teamId: 'san-jose-tigersharks',
+        conference: 'Northern',
+        stat: '18 PTS (8-14 FG, 2-3 3PT) in 14 MIN vs Fresno (63-54 W)'
+      }
+    ]
+  },
+
+  // ==========================================
+  // SEASON 4 - WEEK 8 (DEC 3 - DEC 9)
   // ==========================================
   {
     id: 's4-week-8',
@@ -752,9 +906,9 @@ export const ALL_TIME_POTW_LEADERS: HistoricalPOTWLeader[] = [
     player: 'Kirk Barnes',
     team: 'San Diego Sabrewolves',
     teamId: 'san-diego-sabrewolves',
-    totalAwards: 5,
-    seasons: 'Season 2, Season 3',
-    highlights: 'CCH single-game scoring record (56 PTS); 2-time scoring leader.'
+    totalAwards: 6,
+    seasons: 'Season 2, Season 3, Season 4',
+    highlights: 'CCH single-game scoring record (56 PTS); S4 Week 9 POTW (40 PTS, 8 3PM at Fresno).'
   },
   {
     player: 'Andor Marai',

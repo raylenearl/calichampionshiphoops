@@ -136,6 +136,148 @@ export interface CCHNewsArticle {
 
 export const CCH_NEWS_ARTICLES: CCHNewsArticle[] = [
   {
+    id: 's4-g60-dynamics-rally-past-stallions-4th-quarter-comeback',
+    title: 'Dynamics Stun Stallions 61-56 With 21-9 Fourth-Quarter Blitz Behind R.J. Rush’s 20',
+    subtitle:
+      'Trailing 47-40 entering the final frame and outrebounded 44-25, Los Angeles holds Sacramento to 27% shooting in Q4—forcing 17 turnovers for 24 points and knocking down 18-of-22 free throws—to reclaim #3 overall (8-4).',
+    date: 'Season 4 Regular Season • Dec 26',
+    season: 4,
+    category: 'recap',
+    featured: true,
+    author: 'CCH Box Score & Game Recap Desk',
+    readTime: '4 min read',
+    imageUrl: '/assets/aistudio/NBA_2K26_2027-01-01_01-14-15_0683e46c.png',
+    imageCaption:
+      'R.J. Rush (#6) finishes at the rim over Gemini Jackson (#34) as Los Angeles erased a 10-point opening-quarter deficit behind Rush’s game-high 20 points (6-14 FG) and 3 steals.',
+    secondaryImage: '/assets/aistudio/NBA_2K26_2027-01-01_01-15-33_cd1156eb.png',
+    secondaryImageCaption:
+      'Mo Alexander (#48) and Jack McMichael Jr. (#14) lock down the paint against George Madsen (#12) as LA clamped Sacramento to 4-of-15 shooting (27%) in the fourth quarter.',
+    galleryImages: [
+      {
+        url: '/assets/aistudio/NBA_2K26_2027-01-01_01-14-15_0683e46c.png',
+        caption: 'R.J. Rush (#6) attacks the rim over Gemini Jackson (#34) during a game-high 20-point (6-14 FG), 3-steal performance.',
+        tag: 'RUSH • 20 PTS / 3 STL',
+      },
+      {
+        url: '/assets/aistudio/NBA_2K26_2027-01-01_01-14-26_dd8c367f.png',
+        caption: 'Jack McMichael Jr. (#14) rises over George Madsen (#12) at midcourt as LA committed only two turnovers across the entire second half.',
+        tag: 'MCMICHAEL JR. • 97 OVR',
+      },
+      {
+        url: '/assets/aistudio/NBA_2K26_2027-01-01_01-15-33_cd1156eb.png',
+        caption: 'Mo Alexander (#48) and Jack McMichael Jr. (#14) contest George Madsen (#12) in the lane during LA’s 21-9 fourth-quarter surge.',
+        tag: '21-9 Q4 LOCKDOWN',
+      },
+      {
+        url: '/assets/aistudio/NBA_2K26_2027-01-01_01-15-17_3e7c9755.png',
+        caption: 'Frank Hackett (#38) powers up in the paint for Sacramento, pacing the Stallions with 14 points (7-15 FG), 9 rebounds (3 OREB), and 2 assists.',
+        tag: 'HACKETT • 14 & 9',
+      },
+      {
+        url: '/assets/aistudio/NBA_2K26_2027-01-01_01-14-49_147cdcee.png',
+        caption: 'Adrian Pognotti (#44) secures one of Sacramento’s 44 boards (44-25 rebounding edge), posting 9 points (4-8 FG, 1-1 3PT), 9 rebounds, 3 assists, and 2 steals.',
+        tag: 'POGNOTTI • 9 & 9',
+      },
+      {
+        url: '/assets/aistudio/NBA_2K26_2027-01-01_01-15-26_0b3d9e43.png',
+        caption: 'George Madsen (#12) slices between Mo Alexander (#48) and Jack McMichael Jr. (#14). Madsen tallied 9 points and 3 assists in 26 minutes.',
+        tag: 'MADSEN • 9 PTS',
+      },
+      {
+        url: '/assets/aistudio/NBA_2K26_2027-01-01_01-15-06_a4565a1f.png',
+        caption: 'R.J. Rush (#6) elevates over Rickey Dunleavy Sr. (#18) as the Dynamics bounced back from a Dec 14 upset to reach 8-4.',
+        tag: 'LA MOVES TO 8-4',
+      },
+    ],
+    teams: {
+      team1: 'Los Angeles Dynamics',
+      team1Id: 'los-angeles-dynamics',
+      score1: 61,
+      team2: 'Sacramento Stallions',
+      team2Id: 'sacramento-stallions',
+      score2: 56,
+    },
+    quarterScores: [
+      { period: 'Q1', team1: 12, team2: 22 },
+      { period: 'Q2', team1: 16, team2: 11 },
+      { period: 'Q3', team1: 12, team2: 14 },
+      { period: 'Q4', team1: 21, team2: 9 },
+    ],
+    headlineQuote:
+      'Down 47-40 entering the fourth quarter despite shooting 1-for-18 from three all night, Los Angeles unleashed a 21-9 final frame—shooting 54% FG, throwing down 4 dunks, going 7-for-8 at the stripe, and turning 4 Stallions turnovers into 8 points.',
+    contentParagraphs: [
+      'SACRAMENTO, CA — It was a textbook fourth-quarter heist in the state capital. Playing their first game since Dec 14, the Los Angeles Dynamics (8-4) fell behind 22-12 after one quarter and still trailed 47-40 heading into the fourth before flipping the script with an electrifying 21-9 closing blitz to escape Sacramento with a gritty 61-56 road win. The victory vaulted LA back ahead of the San Diego Sabrewolves into #3 overall (.667, 3.0 GB) while dropping the defending champion Stallions to 4-7.',
+      'Sacramento looked poised to control the evening early, torching the nets at 62% FG (8-13) and 2-3 from deep in the opening frame to open a 22-12 lead, and carrying a 33-28 cushion into halftime behind 54% first-half shooting. Even in a gritty third quarter where Sacramento pounded the offensive glass for seven offensive boards to stretch its lead to 47-40, Los Angeles stayed within striking distance by protecting the rock—committing just ONE turnover in Q3 and ONE in Q4.',
+      'When crunch time arrived, the Dynamics defense suffocated Sacramento. LA held the Stallions to 4-of-15 shooting (27% FG, 0-4 3PT) and just nine points in the final frame while answering with 54% shooting (7-13 FG), four thunderous dunks, 7-of-8 free-throw shooting, and an 8-1 points-off-turnovers edge. R.J. Rush led the charge with a game-high 20 points (6-14 FG) and 3 steals as Los Angeles overcame a brutal 1-for-18 night from three-point range and a massive 44-25 rebounding deficit by owning the free-throw line (18-22 vs 8-11), fast-break scoring (14-6), and points off turnovers (24-11, including 14-1 in the second half).',
+      'For Sacramento, Frank Hackett led the Stallions with 14 points (7-15 FG), 9 rebounds (3 offensive), 2 assists, a steal, and a block in 25 minutes. Edgar Reynolds added 10 points (4-9 FG, 1-3 3PT), 4 rebounds, and 5 assists, while Adrian Pognotti posted 9 points (4-8 FG, 1-1 3PT), 9 rebounds, 3 assists, 2 steals, and a block, and George Madsen chipped in 9 points and 3 assists—but 17 Stallions turnovers (9 in the second half) proved fatal. Team Comparison — LA vs SAC: FG 21/50 (42%) vs 23/56 (41%) • 3PT 1/18 (6%) vs 2/11 (18%) • FT 18/22 (82%) vs 8/11 (73%) • Fast Break 14-6 • Paint 34-40 • 2nd Chance 0-6 • Bench 12-14 • AST 12-17 • REB 25-44 (OR 4-14, DR 21-30) • STL 11-9 • BLK 6-5 • TO (Pts Off) 10 (24) vs 17 (11) • Fouls 7-15 • Dunks 8-8.',
+    ],
+    playerStats: [
+      { player: 'R.J. Rush', team: 'LA', stat: '20 PTS (6-14 FG), 3 STL • Game-High Scorer • POTG' },
+      { player: 'LA Team Clutch Q4', team: 'LA', stat: '21-9 Q4 • 7-13 FG (54%), 7-8 FT (88%), 4 Dunks, 1 TO (8 Pts Off)' },
+      { player: 'LA Starting Five', team: 'LA', stat: 'R.J. Rush (83), J. McMichael Jr. (97), R. Riley (78), S. Booker (75), M. Alexander (94)' },
+      { player: 'F. Hackett', team: 'SAC', stat: '14 PTS (7-15 FG), 9 REB (3 OR), 2 AST, 1 STL, 1 BLK • 25 MIN' },
+      { player: 'E. Reynolds', team: 'SAC', stat: '10 PTS (4-9 FG, 1-3 3PT), 4 REB, 5 AST, 1 STL, 1 BLK • 23 MIN' },
+      { player: 'A. Pognotti', team: 'SAC', stat: '9 PTS (4-8 FG, 1-1 3PT), 9 REB, 3 AST, 2 STL, 1 BLK • 24 MIN' },
+      { player: 'G. Madsen', team: 'SAC', stat: '9 PTS (3-8 FG, 0-2 3PT), 3 AST, 1 STL • 26 MIN' },
+      { player: 'L. Bass', team: 'SAC', stat: '6 PTS (3-6 FG), 5 REB, 1 AST, 1 STL • 9 MIN' },
+      { player: 'D.J. Brooks', team: 'SAC', stat: '3 PTS (1-2 FG), 2 REB, 2 STL, 1 BLK • 14 MIN' },
+      { player: 'I. Levingston', team: 'SAC', stat: '3 PTS (1-1 FG), 2 REB • 8 MIN' },
+      { player: 'R. Dunleavy Sr.', team: 'SAC', stat: '2 PTS (0-1 FG), 2 REB, 1 STL • 15 MIN' },
+      { player: 'G. Jackson', team: 'SAC', stat: '0 PTS (0-2 FG), 4 REB, 2 AST, 1 BLK • 11 MIN' },
+    ],
+  },
+  {
+    id: 's4-g61-tigersharks-wire-to-wire-vipers-hardy-double-double',
+    title: 'Donald Hardy’s 18/10 Double-Double Powers Tigersharks Wire-to-Wire Past Vipers 68-55',
+    subtitle:
+      'San Jose never trails at home (14-point peak lead), dominating paint points 34-24, bench scoring 26-18, and steals 9-3 to snap Long Beach’s two-game streak and climb to #2 in Northern Cali (3-4).',
+    date: 'Season 4 Regular Season • Dec 27',
+    season: 4,
+    category: 'recap',
+    featured: false,
+    author: 'CCH Box Score & Game Recap Desk',
+    readTime: '3 min read',
+    imageUrl: sjVsFreImg,
+    imageCaption:
+      'San Jose stayed undefeated at home (2-0) with a wire-to-wire 68-55 win over Long Beach behind Donald Hardy’s 18-point, 10-rebound double-double.',
+    teams: {
+      team1: 'Long Beach Vipers',
+      team1Id: 'long-beach-vipers',
+      score1: 55,
+      team2: 'San Jose Tigersharks',
+      team2Id: 'san-jose-tigersharks',
+      score2: 68,
+    },
+    quarterScores: [
+      { period: 'Q1', team1: 13, team2: 20 },
+      { period: 'Q2', team1: 12, team2: 17 },
+      { period: 'Q3', team1: 9, team2: 9 },
+      { period: 'Q4', team1: 21, team2: 22 },
+    ],
+    headlineQuote:
+      'San Jose never gave Long Beach a single lead all night (14-0 biggest lead), riding Donald Hardy’s 7-of-10 double-double and 26 bench points to stay unbeaten at home (2-0).',
+    contentParagraphs: [
+      'SAN JOSE, CA — Protecting home court once again in front of a 99% capacity crowd, the San Jose Tigersharks (3-4) jumped ahead 20-13 after one quarter and 37-25 at halftime before cruising wire-to-wire past the Long Beach Vipers (2-7), 68-55. The victory snapped Long Beach’s two-game winning streak and propelled San Jose past Golden State and Sacramento into #6 overall (#2 Northern Cali).',
+      'Forward Donald Hardy spearheaded the Tigersharks with a dominant 18 points (7-10 FG, 1-2 3PT, 3-4 FT) and 10 rebounds in 23 minutes. San Jose’s bench blew the game open with a 26-18 edge led by P. Waters (10 PTS, 6 REB, 4 AST, 3 STL in 13 MIN) and Dell Gooden (9 PTS, 3 REB, 2 BLK in 11 MIN), while A. Neal added 8 points (4-6 FG), Al Sloan chipped in 7 points and 6 rebounds, and Malique Pierce directed the offense with 6 assists and 2 steals.',
+      'Rickey Dunleavy paced Long Beach with 18 points on efficient 7-of-10 shooting (4-6 FT), while Grok Wilkens grabbed 9 rebounds and dished 6 assists (4 PTS on 2-8 FG) and D. Anderson added 7 points. Team Comparison — LB vs SJ: FG 21/53 (40%) vs 26/57 (46%) • 3PT 4/16 (25%) vs 4/18 (22%) • FT 9/12 (75%) vs 12/18 (67%) • Fast Break 0-2 • Paint 24-34 • 2nd Chance 6-6 • Bench 18-26 • AST 17-14 • REB 32-38 (OR 4-7, DR 28-31) • STL 3-9 • BLK 3-3 • TO 12-8 • Fouls 13-9 • Biggest Lead 0-14 • TOP 14:51 vs 17:09.',
+    ],
+    playerStats: [
+      { player: 'D. Hardy', team: 'SJ', stat: '18 PTS (7-10 FG, 1-2 3PT, 3-4 FT), 10 REB, 1 STL • POTG • 23 MIN' },
+      { player: 'P. Waters', team: 'SJ', stat: '10 PTS (4-7 FG, 1-2 3PT), 6 REB, 4 AST, 3 STL • 13 MIN' },
+      { player: 'D. Gooden', team: 'SJ', stat: '9 PTS (3-7 FG, 3-3 FT), 3 REB, 1 AST, 1 STL, 2 BLK • 11 MIN' },
+      { player: 'A. Neal', team: 'SJ', stat: '8 PTS (4-6 FG), 1 STL • 18 MIN' },
+      { player: 'A. Sloan', team: 'SJ', stat: '7 PTS (3-8 FG, 1-6 3PT), 6 REB, 1 STL • 20 MIN' },
+      { player: 'F. Winston', team: 'SJ', stat: '5 PTS (2-7 FG, 1-5 3PT), 5 REB, 2 AST, 1 BLK • 19 MIN' },
+      { player: 'M. Pierce', team: 'SJ', stat: '4 PTS (1-2 FG, 2-2 FT), 2 REB, 6 AST, 2 STL • 19 MIN' },
+      { player: 'R. Dunleavy', team: 'LB', stat: '18 PTS (7-10 FG, 4-6 FT), 1 REB, 1 AST • 20 MIN' },
+      { player: 'D. Anderson', team: 'LB', stat: '7 PTS (3-5 FG, 1-1 FT), 2 REB, 2 AST • 15 MIN' },
+      { player: 'S. McMahon', team: 'LB', stat: '6 PTS (2-8 FG, 1-3 3PT), 1 REB, 5 AST • 18 MIN' },
+      { player: 'M. Mayo', team: 'LB', stat: '5 PTS (2-3 FG, 1-2 3PT), 3 REB, 2 AST, 1 STL • 20 MIN' },
+      { player: 'G. Wilkens', team: 'LB', stat: '4 PTS (2-8 FG), 9 REB, 6 AST, 1 STL • 20 MIN' },
+      { player: 'J.C. McMillian', team: 'LB', stat: '4 PTS (2-7 FG), 5 REB, 1 STL • 21 MIN' },
+    ],
+  },
+  {
     id: 's4-g59-sabrewolves-end-renegades-unbeaten-streak',
     title: 'Sabrewolves Hand Renegades First Loss 72-58 Behind Creek’s 21/11 Statement on Christmas Day',
     subtitle:
@@ -143,7 +285,7 @@ export const CCH_NEWS_ARTICLES: CCHNewsArticle[] = [
     date: 'Season 4 Regular Season • Dec 25',
     season: 4,
     category: 'recap',
-    featured: true,
+    featured: false,
     author: 'CCH Box Score & Game Recap Desk',
     readTime: '4 min read',
     imageUrl: '/assets/aistudio/NBA_2K26_2026-12-31_23-38-44_3983913c.png',

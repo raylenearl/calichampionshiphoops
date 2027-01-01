@@ -75,85 +75,84 @@ interface FeaturedGame {
 
 const FEATURED_GAMES: FeaturedGame[] = [
   {
-    key: 'sd-oak',
-    articleId: 's4-g59-sabrewolves-end-renegades-unbeaten-streak',
-    tabLabel: 'SD @ OAK',
-    tabBadge: 'DEC 25 • COVER',
-    heroTag: 'COVER STORY • DEC 25',
-    heroBadge: 'ENDS OAK UNBEATEN RUN',
-    headline: 'Sabrewolves Hand Renegades First Loss 72-58 Behind Creek’s 21/11 Statement',
+    key: 'la-sac',
+    articleId: 's4-g60-dynamics-rally-past-stallions-4th-quarter-comeback',
+    tabLabel: 'LA @ SAC',
+    tabBadge: 'DEC 26 • COVER',
+    heroTag: 'COVER STORY • DEC 26',
+    heroBadge: '21-9 FOURTH-QUARTER SURGE',
+    headline: 'Dynamics Stun Stallions 61-56 With 21-9 Fourth-Quarter Blitz Behind R.J. Rush’s 20',
     summary:
-      'San Diego never trailed in Oakland—shooting 51% FG, owning the glass 36-26, and blitzing Q3 24-17—to stretch its winning streak to five and jump to #3 overall.',
-    youtubeEmbedUrl: 'https://www.youtube.com/embed/rB_OoIF_KRM?si=A0ac1QYfMiWqVaLR',
+      'Trailing 47-40 entering the fourth quarter and outrebounded 44-25, Los Angeles locked Sacramento down to 27% shooting in Q4—turning 17 Stallion turnovers into 24 points and going 18-22 at the line to climb back to #3 overall (8-4).',
     away: {
-      id: 'san-diego-sabrewolves',
-      abbr: 'SD',
-      name: 'San Diego Sabrewolves',
-      record: '6-3 (W5 • #3 Overall)',
-      score: 72,
+      id: 'los-angeles-dynamics',
+      abbr: 'LA',
+      name: 'Los Angeles Dynamics',
+      record: '8-4 (W1 • #3 Overall)',
+      score: 61,
       won: true,
-      q: [16, 17, 24, 15],
+      q: [12, 16, 12, 21],
     },
     home: {
-      id: 'oakland-renegades',
-      abbr: 'OAK',
-      name: 'Oakland Renegades',
-      record: '9-1 (L1 • #2 Overall)',
-      score: 58,
+      id: 'sacramento-stallions',
+      abbr: 'SAC',
+      name: 'Sacramento Stallions',
+      record: '4-7 (L1 • #8 Overall)',
+      score: 56,
       won: false,
-      q: [16, 13, 17, 12],
+      q: [22, 11, 14, 9],
     },
     photos: [
       {
-        url: '/assets/aistudio/NBA_2K26_2026-12-31_23-38-44_3983913c.png',
-        label: 'Creek • 21 & 11',
+        url: '/assets/aistudio/NBA_2K26_2027-01-01_01-14-15_0683e46c.png',
+        label: 'Rush • 20 PTS, 3 STL',
         caption:
-          'Andre Creek (#45) throws down a thunderous slam over Jamar Dean (#10) and Joshua Bowen (#29) during a 21-point (9-10 FG, 2-3 3PT), 11-rebound showcase.',
+          'R.J. Rush (#6) rises over Gemini Jackson (#34) at the rim. Rush paced Los Angeles with a game-high 20 points (6-14 FG) and 3 steals as the Dynamics erased a 10-point first-quarter hole.',
       },
       {
-        url: '/assets/aistudio/NBA_2K26_2026-12-31_23-39-05_1dd73d56.png',
-        label: 'Creek • 9-10 FG',
+        url: '/assets/aistudio/NBA_2K26_2027-01-01_01-14-26_dd8c367f.png',
+        label: 'McMichael Jr. vs Madsen',
         caption:
-          'Andre Creek (#45) rises for a three-pointer in Oakland Arena (2-3 3PT) as San Diego shot 51% from the floor and won the second half 39-29.',
+          'Jack McMichael Jr. (#14) pulls up at center court against George Madsen (#12) as Los Angeles committed just 2 second-half turnovers while fueling a 33-23 second-half turnaround.',
       },
       {
-        url: '/assets/aistudio/NBA_2K26_2026-12-31_23-39-35_4f64b8ee.png',
-        label: 'SD • 5th Straight',
+        url: '/assets/aistudio/NBA_2K26_2027-01-01_01-15-33_cd1156eb.png',
+        label: 'LA Rim Defense',
         caption:
-          'Creek celebrates past Zaire Thompson (#7) as the Sabrewolves rolled to their fifth consecutive victory and jumped past LA to #3 overall.',
+          'Mo Alexander (#48) and Jack McMichael Jr. (#14) wall off George Madsen (#12) in the lane as LA held Sacramento to 4-of-15 (27%) shooting and just 9 points in the decisive fourth quarter.',
       },
       {
-        url: '/assets/aistudio/NBA_2K26_2026-12-31_23-38-03_ad29073d.png',
-        label: 'Dean • 17 PTS',
+        url: '/assets/aistudio/NBA_2K26_2027-01-01_01-15-17_3e7c9755.png',
+        label: 'Hackett • 14 & 9',
         caption:
-          'Jamar Dean (#10) attacks the basket against Wes Taylor (#19) and Cameron Barkley (#43). Dean led Oakland with 17 points and 3 assists.',
+          'Frank Hackett (#38) elevates for a close-range bucket in the paint. Hackett led Sacramento with 14 points (7-15 FG), 9 rebounds (3 OREB), 2 assists, 1 steal, and 1 block.',
       },
       {
-        url: '/assets/aistudio/NBA_2K26_2026-12-31_23-37-53_fc16273e.png',
-        label: '38% OAK Defense',
+        url: '/assets/aistudio/NBA_2K26_2027-01-01_01-14-49_147cdcee.png',
+        label: 'Pognotti • 9 & 9',
         caption:
-          'Jamar Dean (#10) shoots over Andre Creek (#45) as San Diego’s defense held previously unbeaten Oakland to 38% FG (6-21 3PT) and zero leads.',
+          'Adrian Pognotti (#44) hauls in one of Sacramento’s 44 rebounds (44-25 edge over LA), finishing with 9 points (4-8 FG, 1-1 3PT), 9 rebounds, 3 assists, 2 steals, and a block.',
       },
     ],
     metrics: [
-      { label: 'Wire-to-Wire', value: 'SD +14 • OAK 0', note: 'Oakland never held a lead all game' },
-      { label: 'Shooting & Paint', value: '51% • 38-26', note: '11-3 dunks & 17-8 fast break' },
-      { label: 'Q3 Explosion', value: '24 - 17 SD', note: '59% FG • 16-6 paint • 9-0 bench' },
-      { label: 'Glass & Passing', value: '36-26 • 20 AST', note: '6-6 FT (100%) vs 38% OAK FG' },
+      { label: 'Q4 Comeback', value: '21 - 9 LA', note: '54% FG & 7-8 FT vs 27% SAC FG' },
+      { label: 'Points Off TOs', value: '24 - 11 LA', note: 'Only 2 LA turnovers in 2nd half (14-1)' },
+      { label: 'Free Throw Edge', value: '18-22 vs 8-11', note: '82% FT (+10 pts at the stripe)' },
+      { label: 'Glass vs Speed', value: '44-25 SAC REB', note: 'LA countered with 14-6 fast break & 11 STL' },
     ],
-    leftStandoutsTitle: 'San Diego Sabrewolves Standouts (51% FG • 36 REB • 20 AST)',
+    leftStandoutsTitle: 'Los Angeles Dynamics Key Numbers (42% FG • 18-22 FT • 11 STL)',
     leftStandouts: [
-      { name: 'Andre Creek', tag: 'POTG', line: '21 PTS (9-10 FG, 2-3 3PT), 11 REB, 1 AST • 28 MIN' },
-      { name: 'Kirk Barnes', line: '16 PTS (5-15 FG, 4-9 3PT), 5 AST, 3 REB, 2 STL • 25 MIN' },
-      { name: 'Cameron Barkley', line: '6 PTS (3-5 FG), 6 REB, 2 AST, 2 BLK • 20 MIN' },
-      { name: 'Wes Taylor', line: '5 PTS (1-4 3PT), 5 AST, 4 REB, 3 STL, 1 BLK • 19 MIN' },
+      { name: 'R.J. Rush', tag: 'POTG', line: '20 PTS (6-14 FG), 3 STL • Game-High Scorer' },
+      { name: '4th Quarter Surge', line: '21-9 Q4 (7-13 FG, 54%, 7-8 FT, 4 Dunks, 1 TO)' },
+      { name: '2nd Half Lock-In', line: '33-23 2nd Half • 9-10 FT • Only 2 TO (14-1 Pts Off)' },
+      { name: 'Starting Five', line: 'Rush (83), McMichael Jr. (97), Riley (78), Booker (75), Alexander (94)' },
     ],
-    rightStandoutsTitle: 'Oakland Renegades Standouts (38% FG • 6-21 3PT • 12-13 FT)',
+    rightStandoutsTitle: 'Sacramento Stallions Standouts (41% FG • 44 REB • 17 TO)',
     rightStandouts: [
-      { name: 'Jamar Dean', line: '17 PTS (5-13 FG, 0-5 3PT), 3 AST, 1 REB, 1 STL • 25 MIN' },
-      { name: 'Alonzo Reece', line: '16 PTS (5-14 FG, 3-7 3PT), 5 AST, 3 REB, 1 BLK • 31 MIN' },
-      { name: 'Kenneth McLeod', line: '5 PTS (1-1 3PT), 4 REB, 1 STL, 1 BLK • 19 MIN' },
-      { name: 'Joshua Bowen', line: '4 PTS (2-3 FG), 5 REB, 1 AST, 1 STL, 1 BLK • 22 MIN' },
+      { name: 'Frank Hackett', line: '14 PTS (7-15 FG), 9 REB (3 OREB), 2 AST, 1 STL, 1 BLK • 25 MIN' },
+      { name: 'Edgar Reynolds', line: '10 PTS (4-9 FG, 1-3 3PT), 4 REB, 5 AST, 1 STL, 1 BLK • 23 MIN' },
+      { name: 'Adrian Pognotti', line: '9 PTS (4-8 FG, 1-1 3PT), 9 REB, 3 AST, 2 STL, 1 BLK • 24 MIN' },
+      { name: 'George Madsen', line: '9 PTS (3-8 FG), 3 AST, 1 STL • 26 MIN' },
     ],
   },
 ];
@@ -188,14 +187,14 @@ export const FeaturedGameStories: React.FC<FeaturedGameStoriesProps> = ({
               <Flame size={17} />
             </span>
             <h2 className="text-xl sm:text-2xl font-black text-white tracking-tight">
-              Latest Game Result • Dec 25
+              Latest Game Result • Dec 26
             </h2>
             <span className="text-xs font-mono font-bold uppercase tracking-wider bg-amber-500/20 text-amber-300 px-2.5 py-0.5 rounded-full border border-amber-500/30">
-              COVER STORY • DEC 25
+              COVER STORY • DEC 26
             </span>
           </div>
           <p className="text-xs sm:text-sm text-slate-400">
-            San Diego Sabrewolves @ Oakland Renegades — all Dec 23 recaps, galleries, and video are archived in News Archives.
+            Los Angeles Dynamics @ Sacramento Stallions — past recaps, galleries, and broadcasts are archived in News Archives.
           </p>
         </div>
 
