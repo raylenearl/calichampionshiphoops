@@ -237,9 +237,29 @@ export const CCH_NEWS_ARTICLES: CCHNewsArticle[] = [
     featured: false,
     author: 'CCH Box Score & Game Recap Desk',
     readTime: '3 min read',
-    imageUrl: sjVsFreImg,
+    imageUrl: '/assets/aistudio/NBA_2K26_2027-01-01_01-16-47_9f13d9f2.png',
     imageCaption:
-      'San Jose stayed undefeated at home (2-0) with a wire-to-wire 68-55 win over Long Beach behind Donald Hardy’s 18-point, 10-rebound double-double.',
+      'Official Dec 27 box score & matchup graphic — San Jose Tigersharks 68, Long Beach Vipers 55, led by Donald Hardy’s 18-point, 10-rebound double-double.',
+    secondaryImage: '/assets/aistudio/NBA_2K26_2027-01-01_01-16-52_401493ec.png',
+    secondaryImageCaption:
+      'Team comparison from San Jose’s wire-to-wire 68-55 home victory over Long Beach (46% FG, 34-24 paint, 26-18 bench, 38-32 rebounds).',
+    galleryImages: [
+      {
+        url: '/assets/aistudio/NBA_2K26_2027-01-01_01-16-47_9f13d9f2.png',
+        caption: 'San Jose Tigersharks full box score — Donald Hardy (18 PTS, 10 REB), P. Waters (10 PTS, 6 REB, 4 AST, 3 STL), and Dell Gooden (9 PTS, 2 BLK).',
+        tag: 'SJ BOX SCORE • 68 PTS',
+      },
+      {
+        url: '/assets/aistudio/NBA_2K26_2027-01-01_01-16-50_8e1f9ab7.png',
+        caption: 'Long Beach Vipers full box score — Rickey Dunleavy (18 PTS on 7-10 FG) and Grok Wilkens (9 REB, 6 AST).',
+        tag: 'LB BOX SCORE • 55 PTS',
+      },
+      {
+        url: '/assets/aistudio/NBA_2K26_2027-01-01_01-16-52_401493ec.png',
+        caption: 'Long Beach vs San Jose team comparison — Tigersharks controlled paint points (34-24), bench scoring (26-18), steals (9-3), and never trailed.',
+        tag: 'TEAM COMPARISON',
+      },
+    ],
     teams: {
       team1: 'Long Beach Vipers',
       team1Id: 'long-beach-vipers',

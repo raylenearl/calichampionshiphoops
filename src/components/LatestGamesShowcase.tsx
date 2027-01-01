@@ -184,7 +184,7 @@ const HIGHLIGHT_GAMES: GameHighlight[] = [
       position: 'PF • 76 OVR',
       statline: '18 PTS (7-10 FG, 1-2 3PT, 3-4 FT) • 10 REB • 1 STL • 23 MIN',
       highlightPill: 'WIRE-TO-WIRE • 2-0 AT HOME',
-      image: sjAtFre1Img,
+      image: '/assets/aistudio/NBA_2K26_2027-01-01_01-16-47_9f13d9f2.png',
     },
     keyStats: [
       { label: 'Wire-to-Wire', value: 'SJ +14 / LB 0', desc: 'Long Beach never held a lead all game' },
