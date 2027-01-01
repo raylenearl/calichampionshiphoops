@@ -136,6 +136,93 @@ export interface CCHNewsArticle {
 
 export const CCH_NEWS_ARTICLES: CCHNewsArticle[] = [
   {
+    id: 's4-g59-sabrewolves-end-renegades-unbeaten-streak',
+    title: 'Sabrewolves Hand Renegades First Loss 72-58 Behind Creek’s 21/11 Statement on Christmas Day',
+    subtitle:
+      'San Diego never trails in Oakland—shooting 51% FG, owning the glass 36-26, throwing down 11 dunks, and holding the previously unbeaten Renegades to 38% shooting—to extend its win streak to five and jump to #3 overall.',
+    date: 'Season 4 Regular Season • Dec 25',
+    season: 4,
+    category: 'recap',
+    featured: true,
+    author: 'CCH Box Score & Game Recap Desk',
+    readTime: '4 min read',
+    imageUrl: '/assets/aistudio/NBA_2K26_2026-12-31_23-38-44_3983913c.png',
+    imageCaption:
+      'Andre Creek (#45) skies above Jamar Dean (#10) and Joshua Bowen (#29) for a rim-rocking slam during a 21-point (9-10 FG, 2-3 3PT), 11-rebound showcase as San Diego ended Oakland’s unbeaten run 72-58.',
+    secondaryImage: '/assets/aistudio/NBA_2K26_2026-12-31_23-39-05_1dd73d56.png',
+    secondaryImageCaption:
+      'Andre Creek (#45) stretches the floor from deep (2-3 3PT) as the Sabrewolves shot 51% from the field and outscored Oakland 39-29 after halftime.',
+    galleryImages: [
+      {
+        url: '/assets/aistudio/NBA_2K26_2026-12-31_23-38-44_3983913c.png',
+        caption: 'Andre Creek (#45) jams over Jamar Dean (#10) and Joshua Bowen (#29). San Diego dominated dunks 11-3 and paint points 38-26.',
+        tag: 'POTG • 21 PTS / 11 REB',
+      },
+      {
+        url: '/assets/aistudio/NBA_2K26_2026-12-31_23-39-05_1dd73d56.png',
+        caption: 'Andre Creek (#45) knocks down one of his two three-pointers on a ruthless 9-of-10 shooting performance.',
+        tag: '9-10 FG • 2-3 3PT',
+      },
+      {
+        url: '/assets/aistudio/NBA_2K26_2026-12-31_23-39-35_4f64b8ee.png',
+        caption: 'Creek celebrates after draining a triple as San Diego surged to a 24-17 third quarter and its fifth straight victory (6-3).',
+        tag: '5TH STRAIGHT WIN',
+      },
+      {
+        url: '/assets/aistudio/NBA_2K26_2026-12-31_23-38-03_ad29073d.png',
+        caption: 'Jamar Dean (#10) attacks the rim past Wes Taylor (#19) with Cameron Barkley (#43) trailing. Dean paced Oakland with 17 points.',
+        tag: 'DEAN • 17 PTS',
+      },
+      {
+        url: '/assets/aistudio/NBA_2K26_2026-12-31_23-37-53_fc16273e.png',
+        caption: 'Jamar Dean (#10) rises for a perimeter jumper against Andre Creek (#45) as San Diego locked Oakland down to 38% FG and 29% 3PT.',
+        tag: '38% OAK DEFENSE',
+      },
+    ],
+    teams: {
+      team1: 'San Diego Sabrewolves',
+      team1Id: 'san-diego-sabrewolves',
+      score1: 72,
+      team2: 'Oakland Renegades',
+      team2Id: 'oakland-renegades',
+      score2: 58,
+    },
+    quarterScores: [
+      { period: 'Q1', team1: 16, team2: 16 },
+      { period: 'Q2', team1: 17, team2: 13 },
+      { period: 'Q3', team1: 24, team2: 17 },
+      { period: 'Q4', team1: 15, team2: 12 },
+    ],
+    headlineQuote:
+      'San Diego never let Oakland hold a single lead all night (0 biggest lead), riding Andre Creek’s near-perfect 9-of-10 double-double and a 24-17 third-quarter blitz to leave the San Diego Strykers (10-0) as CCH’s lone undefeated team.',
+    contentParagraphs: [
+      'OAKLAND, CA — Christmas Day delivered a seismic shift atop the Season 4 standings. Visiting the previously unbeaten Oakland Renegades (9-1), the red-hot San Diego Sabrewolves (6-3) controlled the game from the opening tip and pulled away for a commanding 72-58 road victory. San Diego never trailed once (Oakland’s biggest lead: 0), stretching its winning streak to five games and leaping past Los Angeles into #3 overall while leaving the 10-0 San Diego Strykers as the league’s last unbeaten team.',
+      'Center Andre Creek delivered a dominant Player of the Game masterpiece against Oakland’s frontcourt, pouring in a game-high 21 points on 9-of-10 shooting (2-3 3PT, 1-1 FT) with 11 rebounds in 28 minutes. All-Star guard Kirk Barnes backed him up with 16 points (4-9 3PT), 5 assists, and 2 steals, while Kurt Hood added 7 points (1-1 3PT), Cameron Barkley anchored the rim with 6 points, 6 rebounds, and 2 blocks, and Wes Taylor stuffed the box score with 5 points, 4 rebounds, 5 assists, 3 steals, and a block.',
+      'After knotting the opening frame at 16-16 and taking a 33-29 edge into halftime, the Sabrewolves blew the doors open with a dazzling 24-17 third quarter—shooting 59% (10-17 FG), outscoring Oakland 16-6 in the paint, 11-2 in transition, and 9-0 off the bench while throwing down six third-quarter dunks. San Diego’s second unit outscored Oakland’s reserves 13-2 in the second half (17-14 overall), led by R. Glover (5 PTS on 2-2 FG in 4 minutes), Garrison Iverson (4 PTS, 2 STL, 1 BLK), Lynwood Washington Jr. (4 PTS, 3 AST), and M. Holland (6 REB).',
+      'Oakland’s potent backcourt was forced to work for every inch: Jamar Dean finished with 17 points (5-13 FG, 0-5 3PT, 7 FT) and 3 assists, while Alonzo Reece posted 16 points (5-14 FG, 3-7 3PT) and 5 assists, but the rest of the Renegades combined for just 25 points as Joshua Bowen (4 PTS, 5 REB) and Carl Marks (2 PTS, 3 REB) were bottled up by San Diego’s Twin Towers. Team Comparison — SD vs OAK: FG 29/57 (51%) vs 20/52 (38%) • 3PT 8/22 (36%) vs 6/21 (29%) • FT 6/6 (100%) vs 12/13 (92%) • Fast Break 17-8 • Paint 38-26 • 2nd Chance 4-4 • Bench 17-14 • AST 20-14 • REB 36-26 (OR 7-4, DR 29-22) • STL 8-7 • BLK 5-3 • TO (Pts Off) 10 (11) vs 9 (10) • Fouls 9-4 • Dunks 11-3 • Biggest Lead 14-0 • TOP 16:57 vs 15:02.',
+    ],
+    playerStats: [
+      { player: 'A. Creek', team: 'SD', stat: '21 PTS (9-10 FG, 2-3 3PT), 11 REB, 1 AST • POTG • 28 MIN' },
+      { player: 'K. Barnes', team: 'SD', stat: '16 PTS (5-15 FG, 4-9 3PT), 3 REB, 5 AST, 2 STL • 25 MIN' },
+      { player: 'K. Hood', team: 'SD', stat: '7 PTS (2-4 FG, 1-1 3PT), 1 REB, 2 AST • 19 MIN' },
+      { player: 'C. Barkley', team: 'SD', stat: '6 PTS (3-5 FG), 6 REB, 2 AST, 2 BLK • 20 MIN' },
+      { player: 'W. Taylor', team: 'SD', stat: '5 PTS (2-6 FG, 1-4 3PT), 4 REB, 5 AST, 3 STL, 1 BLK • 19 MIN' },
+      { player: 'R. Glover', team: 'SD', stat: '5 PTS (2-2 FG), 1 REB • 4 MIN' },
+      { player: 'G. Iverson', team: 'SD', stat: '4 PTS (2-5 FG), 2 STL, 1 BLK • 14 MIN' },
+      { player: 'L. Washington Jr.', team: 'SD', stat: '4 PTS (2-5 FG), 1 REB, 3 AST, 1 STL, 1 BLK • 14 MIN' },
+      { player: 'M. Holland', team: 'SD', stat: '2 PTS (1-2 FG), 6 REB • 11 MIN' },
+      { player: 'J. Dean', team: 'OAK', stat: '17 PTS (5-13 FG, 0-5 3PT), 1 REB, 3 AST, 1 STL • 25 MIN' },
+      { player: 'A. Reece', team: 'OAK', stat: '16 PTS (5-14 FG, 3-7 3PT), 3 REB, 5 AST, 1 STL, 1 BLK • 31 MIN' },
+      { player: 'K. McLeod', team: 'OAK', stat: '5 PTS (1-3 FG, 1-1 3PT), 4 REB, 1 STL, 1 BLK • 19 MIN' },
+      { player: 'J. Moon', team: 'OAK', stat: '5 PTS (2-5 FG, 1-4 3PT), 1 AST, 1 STL • 9 MIN' },
+      { player: 'J. Bowen', team: 'OAK', stat: '4 PTS (2-3 FG), 5 REB, 1 AST, 1 STL, 1 BLK • 22 MIN' },
+      { player: 'Z. Thompson', team: 'OAK', stat: '4 PTS (2-4 FG), 3 REB, 1 AST, 1 STL • 11 MIN' },
+      { player: 'A. Woods', team: 'OAK', stat: '3 PTS (1-4 FG, 1-2 3PT), 2 REB • 14 MIN' },
+      { player: 'C. Marks', team: 'OAK', stat: '2 PTS (1-3 FG), 3 REB, 1 AST • 19 MIN' },
+      { player: 'S. Perry', team: 'OAK', stat: '2 PTS (1-3 FG), 3 REB, 1 AST, 1 STL • 11 MIN' },
+    ],
+  },
+  {
     id: 's4-g57-sabrewolves-stifle-reds-creek-barkley-debut',
     title: 'Creek (19/12/4/4) & Barkley’s Debut Lift Sabrewolves Past Reds 62-45 for 4th Straight',
     subtitle:
@@ -143,7 +230,7 @@ export const CCH_NEWS_ARTICLES: CCHNewsArticle[] = [
     date: 'Season 4 Regular Season • Dec 23',
     season: 4,
     category: 'recap',
-    featured: true,
+    featured: false,
     author: 'CCH Box Score & Game Recap Desk',
     readTime: '4 min read',
     imageUrl: '/assets/aistudio/NBA_2K26_for_Xbox_Series_X_S-2026_12_30-09_10_24_1de66171.png',

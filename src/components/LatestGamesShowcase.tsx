@@ -98,6 +98,58 @@ interface GameHighlight {
 
 const HIGHLIGHT_GAMES: GameHighlight[] = [
   {
+    id: 'game-59',
+    articleId: 's4-g59-sabrewolves-end-renegades-unbeaten-streak',
+    date: 'Dec 25 • Season 4',
+    headline: 'Sabrewolves Hand Renegades First Loss 72-58 Behind Creek’s 21/11 Statement',
+    subheadline: 'San Diego never trails in Oakland—shooting 51% FG, winning the glass 36-26, and blitzing Q3 24-17—to stretch its winning streak to five',
+    narrative:
+      'Andre Creek torched Oakland for 21 points on 9-of-10 shooting (2-3 3PT) and 11 rebounds while Kirk Barnes added 16 points (4-9 3PT) and 5 assists as the Sabrewolves handed the Renegades their first loss of Season 4 without ever trailing. San Diego dominated paint points 38-26 and dunks 11-3 to move to 6-3 (#3 overall).',
+    winner: {
+      id: 'san-diego-sabrewolves',
+      name: 'San Diego Sabrewolves',
+      score: 72,
+      record: '6-3 (3rd)',
+      isHome: false,
+    },
+    loser: {
+      id: 'oakland-renegades',
+      name: 'Oakland Renegades',
+      score: 58,
+      record: '9-1 (2nd)',
+      isHome: true,
+    },
+    quarters: [
+      { period: 'Q1', team1: 16, team2: 16 },
+      { period: 'Q2', team1: 17, team2: 13 },
+      { period: 'Q3', team1: 24, team2: 17 },
+      { period: 'Q4', team1: 15, team2: 12 },
+    ],
+    starPlayer: {
+      name: 'Andre Creek',
+      number: '#45',
+      team: 'San Diego Sabrewolves',
+      position: 'C • 93 OVR',
+      statline: '21 PTS (9-10 FG, 2-3 3PT) • 11 REB • 1 AST • 28 MIN',
+      highlightPill: '5TH STRAIGHT WIN • ENDS OAK UNBEATEN RUN',
+      image: '/assets/aistudio/NBA_2K26_2026-12-31_23-38-44_3983913c.png',
+    },
+    keyStats: [
+      { label: 'Wire-to-Wire', value: 'SD +14 / OAK 0', desc: 'Oakland never held a single lead all night' },
+      { label: 'Shooting & Paint', value: '51% / 38-26', desc: '11-3 dunks & 17-8 fast-break advantage' },
+      { label: 'Q3 Blitz', value: '24 - 17 SD', desc: '59% FG, 16-6 paint, and 9-0 bench edge in Q3' },
+      { label: 'Glass & Passing', value: '36-26 / 20 AST', desc: '6-6 FT (100%) while holding OAK to 38% FG' },
+    ],
+    secondaryPerformers: [
+      { name: 'Kirk Barnes', team: 'San Diego Sabrewolves', stat: '16 PTS (4-9 3PT), 5 AST, 3 REB, 2 STL' },
+      { name: 'Cameron Barkley', team: 'San Diego Sabrewolves', stat: '6 PTS (3-5 FG), 6 REB, 2 AST, 2 BLK' },
+      { name: 'Jamar Dean', team: 'Oakland Renegades', stat: '17 PTS (5-13 FG, 0-5 3PT), 3 AST, 1 STL' },
+    ],
+    badgeColor: 'from-slate-500 to-orange-500',
+    tagIcon: 'flame',
+    tagText: 'FINAL • DEC 25',
+  },
+  {
     id: 'game-57',
     articleId: 's4-g57-sabrewolves-stifle-reds-creek-barkley-debut',
     date: 'Dec 23 • Season 4',
