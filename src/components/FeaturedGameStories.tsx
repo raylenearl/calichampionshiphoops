@@ -84,6 +84,7 @@ const FEATURED_GAMES: FeaturedGame[] = [
     headline: 'Dynamics Stun Stallions 61-56 With 21-9 Fourth-Quarter Blitz Behind R.J. Rush’s 20',
     summary:
       'Trailing 47-40 entering the fourth quarter and outrebounded 44-25, Los Angeles locked Sacramento down to 27% shooting in Q4—turning 17 Stallion turnovers into 24 points and going 18-22 at the line to climb back to #3 overall (8-4).',
+    youtubeEmbedUrl: 'https://www.youtube.com/embed/Zslvp8H3HmY?si=1sq0bS6sqP9nmJOG',
     away: {
       id: 'los-angeles-dynamics',
       abbr: 'LA',

@@ -148,6 +148,7 @@ const HIGHLIGHT_GAMES: GameHighlight[] = [
     badgeColor: 'from-blue-500 to-sky-400',
     tagIcon: 'flame',
     tagText: 'FINAL • DEC 26',
+    youtubeUrl: 'https://www.youtube.com/watch?v=Zslvp8H3HmY',
   },
   {
     id: 'game-61',

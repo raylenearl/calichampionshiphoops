@@ -189,6 +189,7 @@ export const CCH_NEWS_ARTICLES: CCHNewsArticle[] = [
         tag: 'LA MOVES TO 8-4',
       },
     ],
+    youtubeUrl: 'https://www.youtube.com/embed/Zslvp8H3HmY?si=1sq0bS6sqP9nmJOG',
     teams: {
       team1: 'Los Angeles Dynamics',
       team1Id: 'los-angeles-dynamics',
